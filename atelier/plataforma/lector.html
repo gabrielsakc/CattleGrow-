@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atelier Lector</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday con alma de museo: preciso, sereno
+   IDEA la cartela de museo y el muro de sala: cada pintura cuelga y recibe su ficha
+   PICTURE un marco vacío en el muro azul ultramar donde se cuelga la obra subida, con su cartela al lado
+   COLOUR blanco de plomo, tinta negra, ultramar #1f35a6 dominante, bermellón #e2462b como acento
+   TYPE Gloock (display, rótulo de sala) + Public Sans (cartela y texto)
+   LAYOUT laptop: muro full-bleed con título arriba-izquierda y marco+cartela; teléfono: título, marco, cartela */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1017);--ink:light-dark(#14161c,#eceef4);--mute:light-dark(#5b6070,#a3a8b8);--wall:light-dark(#1f35a6,#16236e);--wallink:#f3f4fb;--ver:light-dark(#d63b20,#ff6a4d);--line:light-dark(#dfe1e8,#2a2e3a);--card:light-dark(#f5f6fa,#161925)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.02em;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.wall{background:var(--wall);color:var(--wallink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.brand{font-family:Gloock,serif;font-size:20px}
+.top nav a{color:var(--wallink);opacity:.85;text-decoration:none;margin-left:18px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hero h1{font-size:clamp(36px,5vw,56px);margin-bottom:16px}
+.lede{font-size:18px;max-width:34ch;opacity:.92;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;font:600 16px "Public Sans",sans-serif;cursor:pointer;background:var(--ver);color:#fff}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn[disabled]{opacity:.5;cursor:wait}
+.note{font-size:14px;opacity:.8;margin-top:14px;max-width:40ch}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:22px;align-items:end}
+.frame{position:relative;aspect-ratio:4/3;background:#0d1550;border:14px solid #e9e4d6;box-shadow:0 0 0 2px #b8b09a,inset 0 0 0 1px #0006,0 18px 30px -18px #000c;display:grid;place-items:center;cursor:pointer;overflow:hidden}
+.frame.drag{outline:4px dashed var(--ver);outline-offset:6px}
+.frame img{width:100%;height:100%;object-fit:contain;background:#0a0f3a}
+.frame svg{position:absolute;inset:0;width:100%;height:100%}
+.drop{position:relative;text-align:center;padding:20px;color:#dfe3ff}
+.drop b{display:block;font-family:Gloock,serif;font-weight:400;font-size:24px;margin-bottom:6px}
+.label{background:#fbfaf6;color:#17181d;padding:16px 16px 14px;font-size:14px;line-height:1.45;box-shadow:0 10px 20px -14px #000a}
+.label .who{font-weight:800;font-size:15px}
+.label .tit{font-style:italic;font-size:16px;margin:4px 0}
+.label .meta{color:#4b4f5c}
+.conf{margin-top:10px;font-size:13px}
+.meter{height:6px;background:#e3e1da;border-radius:3px;margin-top:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--ver)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#1f35a6;color:#fff;margin-bottom:8px}
+.status{margin-top:14px;font-size:15px;min-height:1.5em}
+.status.err{color:#ffd2c8}
+.result h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:10px}
+.sum{font-size:19px;max-width:62ch;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,44px)}
+.sec{border-top:1.5px solid var(--ink);padding-top:12px;margin-bottom:26px}
+.sec h3{font-size:24px;margin-bottom:8px}
+.sec p{margin:0 0 10px;max-width:68ch}
+.sec ul{margin:0;padding-left:20px}.sec li{margin-bottom:6px}
+.kind{font-size:13px;font-weight:600;color:var(--ver)}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.tl .y{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
+.sw{background:var(--card);border-radius:6px;overflow:hidden;font-size:14px}
+.sw i{display:block;height:54px}
+.sw div{padding:8px 10px}
+.warn{background:var(--card);border-left:4px solid var(--ver);padding:12px 14px;font-size:15px}
+.chat{background:var(--card);border-radius:10px;padding:18px}
+.msgs{display:grid;gap:10px;margin:10px 0 14px;max-height:420px;overflow:auto}
+.m{padding:10px 12px;border-radius:8px;white-space:pre-wrap;font-size:15px}
+.m.u{background:var(--wall);color:#fff;justify-self:end;max-width:85%}
+.m.a{background:var(--bg);border:1px solid var(--line)}
+form.ask{display:flex;gap:8px;flex-wrap:wrap}
+form.ask input{flex:1 1 220px;font:16px "Public Sans",sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.how h3{font-size:24px;margin:10px 0 6px}
+.how p{margin:0;color:var(--mute)}
+.how svg{width:56px;height:56px}
+.cover{background:var(--card)}
+.cover .row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,56px);align-items:start}
+.big{font-family:Gloock,serif;font-size:clamp(52px,7vw,84px);line-height:1;color:var(--wall)}
+:root[data-theme=dark] .big{color:#8fa0ff}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.stats b{display:block;font-family:Gloock,serif;font-size:36px;font-weight:400}
+.names{columns:3 12em;column-gap:24px;font-size:15px;color:var(--mute);margin:0;padding:0;list-style:none}
+.names li{break-inside:avoid;padding:2px 0}
+.cta{background:var(--wall);color:var(--wallink);text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{font-size:clamp(30px,4vw,46px);max-width:18ch}
+footer{font-size:14px;color:var(--mute)}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stage{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}.cover .row{grid-template-columns:minmax(0,1fr)}.top nav{display:none}.stats b{font-size:28px}}
+@media(prefers-reduced-motion:no-preference){.frame img{animation:hang .6s ease-out}@keyframes hang{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+
+<section class="band wall">
+  <div class="in">
+    <div class="top"><span class="brand">Atelier Lector</span><nav><a href="#obra">La obra</a><a href="#metodo">Método</a><a href="#alcance">Alcance</a></nav></div>
+    <div class="hero">
+      <div>
+        <h1>Subí una pintura. Te contamos su historia.</h1>
+        <p class="lede">Quién la pintó, cuándo, cómo está construida, qué se sabe con certeza y qué todavía se discute. De Altamira a la pintura de hoy.</p>
+        <button class="btn" id="pick" type="button">Elegir una imagen</button>
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif" hidden>
+        <p class="note" id="avail">También podés arrastrarla al marco. La analiza Claude con tu propia cuenta; la primera vez te pide permiso.</p>
+        <p class="status" id="status" aria-live="polite"></p>
+        <form class="ask" id="codef" hidden style="margin-top:10px"><input id="codigo" type="password" placeholder="Código de acceso" autocomplete="off" style="flex:0 1 220px"><button class="btn ghost" type="submit">Usar código</button></form>
+      </div>
+      <div class="stage">
+        <div class="frame" id="frame" tabindex="0" role="button" aria-label="Colgar una pintura: elegir o arrastrar una imagen">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="ex">
+            <rect width="400" height="300" fill="#2b2a24"/>
+            <polygon points="0,0 150,0 230,300 0,300" fill="#5a5644" opacity=".55"/>
+            <rect x="60" y="30" width="70" height="95" fill="#d9d2b0" opacity=".85"/>
+            <path d="M190 70 q30-30 60 0 l14 60 q-44 18-88 0z" fill="#e9dcae"/>
+            <path d="M170 130 h110 l20 170 h-150z" fill="#26457f"/>
+            <path d="M175 135 h100 l-6 70 h-88z" fill="#d6b43a"/>
+            <rect x="120" y="215" width="120" height="85" fill="#3d3a2b"/>
+            <ellipse cx="215" cy="210" rx="26" ry="10" fill="#8a5a2e"/>
+            <path d="M212 160 q4 30 0 48" stroke="#f2ead0" stroke-width="3" fill="none"/>
+          </svg>
+          <img id="pic" alt="" hidden>
+          <div class="drop" id="dropmsg" hidden><b>Colgá tu pintura acá</b>JPG, PNG o WebP · hasta 20 MB</div>
+        </div>
+        <aside class="label" id="label">
+          <span class="tag" id="ltag">Ejemplo</span>
+          <div class="who" id="lwho">Johannes Vermeer</div>
+          <div class="tit" id="ltit">La lechera</div>
+          <div class="meta" id="lmeta">c. 1658 · óleo sobre lienzo<br>Rijksmuseum, Ámsterdam</div>
+          <div class="conf"><span id="lconf">Identificación: obra conocida</span><div class="meter"><i id="lbar" style="width:95%"></i></div></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band result" id="obra">
+  <div class="in">
+    <p class="kind" id="rkind">Ejemplo de lectura · subí tu pintura para reemplazarlo</p>
+    <h2 id="rtitle">La luz que entra por la izquierda</h2>
+    <p class="sum" id="rsum">Una sirvienta vierte leche en un cuenco junto a una ventana. Vermeer hace de un gesto cotidiano un acontecimiento de luz: el chorro blanco, apenas una línea, es el centro de toda la pintura.</p>
+    <div class="grid">
+      <div id="rmain">
+        <div class="sec"><h3>Lo que se ve</h3><ul><li>La figura ocupa el centro y la mitad derecha; la ventana, arriba a la izquierda, es la única fuente de luz.</li><li>El amarillo del corpiño y el azul del delantal son las dos masas de color más saturadas.</li><li>El pan y el cesto, abajo a la izquierda, están tratados con pequeños toques de color claro que parecen brillar.</li></ul></div>
+        <div class="sec"><h3>Recorrido de la mirada</h3><p>Entra por la ventana, baja por el brazo iluminado hasta la jarra y se detiene en el hilo de leche, el borde más preciso del cuadro.</p></div>
+        <div class="sec"><h3>Contexto</h3><p>Delft, en la República de los Países Bajos del siglo XVII: un mercado de pintura de interiores para compradores particulares, donde la escena doméstica tenía valor propio.</p></div>
+      </div>
+      <div id="rside">
+        <div class="sec"><h3>Paleta</h3><div class="pal"><div class="sw"><i style="background:#d6b43a"></i><div>Amarillo · masa cálida</div></div><div class="sw"><i style="background:#26457f"></i><div>Azul · contrapeso frío</div></div><div class="sw"><i style="background:#e9dcae"></i><div>Blanco cálido · luz</div></div></div></div>
+        <div class="sec"><h3>Qué es seguro y qué no</h3><p class="warn">En el análisis real, cada dato se marca como observado, interpretado o documentado. La autenticidad nunca se afirma a partir de una fotografía.</p></div>
+      </div>
+    </div>
+    <div class="chat" id="chat" hidden>
+      <h3>Preguntale al Atelier sobre esta obra</h3>
+      <div class="msgs" id="msgs"></div>
+      <form class="ask" id="ask"><input id="q" placeholder="¿Qué pigmentos pudo usar? ¿Hay otras versiones?" autocomplete="off"><button class="btn" id="qb">Preguntar</button></form>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="metodo">
+  <div class="in">
+    <h2 style="font-size:clamp(30px,3.6vw,44px);margin-bottom:24px">Cómo lee una pintura</h2>
+    <div class="how">
+      <div><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="22" fill="none" stroke="var(--wall)" stroke-width="3"/><circle cx="28" cy="28" r="8" fill="var(--ver)"/></svg><h3>Primero mira</h3><p>Describe lo visible: masas, luz, color, bordes y por dónde viaja la mirada, con posiciones concretas en el cuadro.</p></div>
+      <div><svg viewBox="0 0 56 56"><rect x="8" y="10" width="40" height="36" fill="none" stroke="var(--wall)" stroke-width="3"/><path d="M14 22h28M14 30h28M14 38h16" stroke="var(--ver)" stroke-width="3"/></svg><h3>Después sitúa</h3><p>Propone autor, época y tradición con un nivel de confianza, y separa autor, taller, seguidor o autoría desconocida.</p></div>
+      <div><svg viewBox="0 0 56 56"><path d="M10 30l12 12 24-28" fill="none" stroke="var(--ver)" stroke-width="4"/><circle cx="28" cy="28" r="24" fill="none" stroke="var(--wall)" stroke-width="3"/></svg><h3>Y dice cómo verificar</h3><p>Indica qué fuentes consultar y qué evidencia haría falta. No inventa inventarios, procedencias ni enlaces.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cover" id="alcance">
+  <div class="in row">
+    <div><div class="big">75</div><p style="margin:6px 0 0;font-size:18px">pintores con ficha verificable en el catálogo del Atelier, más 10 tradiciones de autoría colectiva o desconocida.</p>
+      <div class="stats"><div><b>6</b>continentes</div><div><b>16</b>pintoras</div><div><b>74</b>fichas verificadas</div></div></div>
+    <ul class="names" id="names"></ul>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in"><h2>¿Tenés una pintura sin historia?</h2><button class="btn" id="pick2" type="button">Subir una imagen</button></div>
+</section>
+
+<footer class="band"><div class="in"><span>Atelier Universal · Lector de pinturas</span><span>El análisis es una orientación: confirmá los datos en el museo o el catálogo razonado.</span></div></footer>
+
+<script>
+{
+const CATALOGO=["Giotto","Jan van Eyck","Piero della Francesca","Leonardo da Vinci","Tiziano","Sofonisba Anguissola","Caravaggio","Artemisia Gentileschi","Diego Velázquez","Rembrandt","Johannes Vermeer","Francisco de Goya","Caspar David Friedrich","J. M. W. Turner","Claude Monet","Berthe Morisot","Paul Cézanne","Vincent van Gogh","Vilhelm Hammershøi","Hilma af Klint","Henri Matisse","Pablo Picasso","Winslow Homer","Georgia O'Keeffe","Edward Hopper","Jacob Lawrence","Mark Rothko","Kerry James Marshall","Norval Morrisseau","Julie Mehretu","Frida Kahlo","Diego Rivera","José Clemente Orozco","Remedios Varo","José María Velasco","Tarsila do Amaral","Cândido Portinari","Xul Solar","Antonio Berni","Joaquín Torres-García","Wifredo Lam","Amelia Peláez","Hector Hyppolite","Armando Reverón","Fernando Botero","Gu Kaizhi","Fan Kuan","Guo Xi","Zhao Mengfu","Shen Zhou","Bada Shanren","Zao Wou-Ki","Sesshū Tōyō","Hasegawa Tōhaku","Itō Jakuchū","Katsushika Hokusai","Utagawa Hiroshige","Jeong Seon","Kamāl ud-Dīn Behzād","Raden Saleh","Amrita Sher-Gil","Ibrahim El-Salahi","Gebre Kristos Desta","Ben Enwonwu","Gerard Sekoto","Irma Stern","Malangatana Ngwenya","Chéri Samba","Esther Mahlangu","Baya","Emily Kam Kngwarray","Albert Namatjira","Rover Thomas","Sally Gabori","Colin McCahon"];
+const $=id=>document.getElementById(id);
+$("names").innerHTML=CATALOGO.map(n=>"<li>"+n.replace(/&/g,"&amp;").replace(/</g,"&lt;")+"</li>").join("");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const txt=(el,v)=>{el.textContent=v??""};
+let sample=null,file=null,analysis=null,turns=[],busy=false;
+const status=(m,err)=>{const s=$("status");s.textContent=m||"";s.className="status"+(err?" err":"")};
+const MSG={codigo:"Esta plataforma pide un código de acceso.",clave:"El servidor no tiene configurada la clave de Claude.",not_granted:"No se dio permiso para usar Claude en esta página.",sampling_disabled:"Claude no está disponible para esta cuenta.",rate_limited:"Llegaste al límite de uso por ahora. Probá más tarde.",image_rejected:"Esa imagen no se pudo leer. Probá con un JPG o PNG de menos de 20 MB.",images_unavailable:"Esta vista no puede enviar imágenes a Claude.",refused:"Claude no pudo analizar esta imagen.",invalid_json:"La respuesta llegó incompleta. Probá de nuevo.",session_expired:"Tu sesión venció: volvé a iniciar sesión."};
+const why=e=>MSG[e?.code]||"Algo falló en la conexión. Probá de nuevo.";
+
+let modo=null;
+const SERVIDOR=/^https?:$/.test(location.protocol)&&!window.claude;
+const ready=()=>{$("dropmsg").hidden=false;$("ex").style.opacity=.25};
+(async()=>{
+  if(SERVIDOR){modo="servidor";txt($("avail"),"También podés arrastrarla al marco. La imagen se envía a Claude para analizarla y no se guarda.");ready();return}
+  try{sample=await window.claude?.use("sample")}catch(e){sample=null}
+  const lim=sample?await sample.limits().catch(()=>null):null;
+  if(!sample||!lim?.images){txt($("avail"),"Para analizar tus pinturas, abrí esta página dentro de Claude (claude.ai o la app). Abajo ves un ejemplo de lectura.");$("pick").disabled=true;$("pick2").disabled=true;return}
+  modo="claude";ready();
+})();
+let codigo="";try{codigo=sessionStorage.getItem("atelier-codigo")||""}catch(e){}
+$("codef").onsubmit=e=>{e.preventDefault();codigo=$("codigo").value.trim();try{sessionStorage.setItem("atelier-codigo",codigo)}catch(e){}$("codef").hidden=true;if(file)load(file)};
+async function reducir(f){
+  const bmp=await createImageBitmap(f);const k=Math.min(1,1568/Math.max(bmp.width,bmp.height));
+  const c=document.createElement("canvas");c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  const url=c.toDataURL("image/jpeg",.88);return url.slice(url.indexOf(",")+1);
+}
+let b64=null;
+async function servidor(cuerpo){
+  const r=await fetch("/api/analizar",{method:"POST",headers:{"content-type":"application/json","x-atelier-codigo":codigo},body:JSON.stringify(cuerpo)});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok){if(r.status===401){$("codef").hidden=false;throw{code:"codigo"}}throw{code:j.error||"upstream_error"}}
+  return j;
+}
+
+const choose=()=>{if(!busy&&modo)$("file").click()};
+$("pick").onclick=choose;$("pick2").onclick=()=>{window.scrollTo({top:0,behavior:"smooth"});choose()};
+$("frame").onclick=choose;$("frame").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose()}};
+$("file").onchange=e=>{if(e.target.files[0])load(e.target.files[0]);e.target.value=""};
+const fr=$("frame");
+["dragenter","dragover"].forEach(t=>fr.addEventListener(t,e=>{e.preventDefault();fr.classList.add("drag")}));
+["dragleave","drop"].forEach(t=>fr.addEventListener(t,e=>{e.preventDefault();fr.classList.remove("drag")}));
+fr.addEventListener("drop",e=>{const f=e.dataTransfer.files[0];if(f&&/^image\//.test(f.type)&&modo)load(f)});
+
+const PROMPT=`Sos el equipo del Atelier Universal: historiador del arte, especialista en técnicas pictóricas y en composición. Te muestro una imagen de una pintura (o de algo que el usuario cree que es una pintura). Escribí en español rioplatense, claro y preciso.
+
+Reglas:
+- Empezá por lo observable. Separá observación, interpretación y datos documentados.
+- Si reconocés la obra con seguridad, identificala. Si no, proponé afinidades razonadas (escuela, época, región, artistas comparables) y decí qué evidencia permitiría evaluar la atribución.
+- Distinguí autor identificado, taller, seguidor, copia, atribución discutida y autoría desconocida.
+- NUNCA afirmes que una pieza es auténtica a partir de una fotografía.
+- NUNCA inventes números de inventario, procedencias, citas, medidas ni URLs. Si un dato no lo sabés con certeza, omitilo o escribí "no confirmado".
+- Las posiciones en el cuadro, con precisión espacial (tercios, izquierda/derecha, arriba/abajo).
+
+Respondé SOLO con un objeto JSON con esta forma:
+{"estado":"identificada"|"afinidad"|"desconocida"|"no_es_pintura",
+ "artista":"nombre o 'Autoría desconocida' o 'Afín a …'",
+ "titulo":"título conocido o descriptivo entre comillas",
+ "fecha":"fecha o rango, con c. si es aproximada",
+ "tecnica":"técnica y soporte aparentes o documentados",
+ "coleccion":"institución si es conocida con seguridad, si no cadena vacía",
+ "confianza":0-100,
+ "titular":"una frase breve que resuma lo esencial de la obra",
+ "resumen":"2-3 frases: qué es y por qué importa",
+ "observacion":["3-5 observaciones visibles con ubicación"],
+ "recorrido":"cómo viaja la mirada por la obra",
+ "paleta":[{"hex":"#rrggbb","nombre":"","rol":""}],
+ "contexto":"lugar, época, movimiento, función original de la obra",
+ "historia":"historia de la obra: encargo, creación, recepción, destino, solo lo que se sabe; si es desconocida, qué se puede inferir y con qué cautela",
+ "tecnica_detalle":"cómo parece estar hecha; marcá qué es documentado y qué es hipótesis por apariencia",
+ "autoria":"estado de la atribución y por qué",
+ "cronologia":[{"fecha":"","hecho":""}],
+ "verificar":["fuentes o pasos concretos para confirmar (museo, catálogo razonado, archivo, análisis técnico), sin URLs"],
+ "advertencia":"una frase sobre los límites de este análisis"}
+Paleta: 3-5 colores. Cronología: 0-6 hitos, solo los que sepas. Si la imagen no es una pintura, explicalo en "resumen" con estado "no_es_pintura".`;
+
+async function load(f){
+  if(file!==f)b64=null;file=f;busy=true;analysis=null;turns=[];
+  const url=URL.createObjectURL(f);const img=$("pic");img.src=url;img.alt="Pintura subida";img.hidden=false;$("ex").style.display="none";$("dropmsg").hidden=true;
+  txt($("ltag"),"Analizando…");txt($("lwho"),"Mirando la obra");txt($("ltit"),"");txt($("lmeta"),"Claude piensa unos segundos antes de responder.");txt($("lconf"),"");$("lbar").style.width="0";
+  $("pick").disabled=true;status("Leyendo la pintura… puede tardar hasta un minuto.");
+  try{
+    let r;
+    if(modo==="servidor"){b64=b64||await reducir(f);r=(await servidor({modo:"analizar",imagen:b64,tipo:"image/jpeg",prompt:PROMPT})).datos}
+    else r=await sample.json(PROMPT,{images:f});
+    if(!r||typeof r!=="object")throw{code:"invalid_json"};
+    analysis=r;render(r);status("Lectura lista. Bajá para verla completa.");
+  }catch(e){status(why(e),true);txt($("ltag"),"Sin lectura");txt($("lwho"),"No se pudo analizar");txt($("lmeta"),"")}
+  finally{busy=false;$("pick").disabled=false;txt($("pick"),"Probar con otra imagen")}
+}
+
+function list(a){return Array.isArray(a)?a.filter(x=>x!=null&&x!==""):[]}
+function render(r){
+  const est={identificada:"Obra identificada",afinidad:"Atribución por afinidad",desconocida:"Autoría desconocida",no_es_pintura:"No parece una pintura"}[r.estado]||"Lectura";
+  txt($("ltag"),est);txt($("lwho"),r.artista||"Autor no identificado");txt($("ltit"),r.titulo||"");
+  $("lmeta").textContent=[r.fecha,r.tecnica].filter(Boolean).join(" · ");
+  if(r.coleccion){$("lmeta").append(document.createElement("br"),r.coleccion)}
+  const c=Math.max(0,Math.min(100,Number(r.confianza)||0));txt($("lconf"),"Confianza de la identificación: "+c+" %");$("lbar").style.width=c+"%";
+  txt($("rkind"),est+" · lectura del Atelier");txt($("rtitle"),r.titular||r.titulo||"Lectura de la obra");txt($("rsum"),r.resumen||"");
+  const sec=(t,body)=>'<div class="sec"><h3>'+esc(t)+"</h3>"+body+"</div>";
+  const p=v=>v?"<p>"+esc(v)+"</p>":"";
+  const obs=list(r.observacion);
+  let main="";
+  if(obs.length)main+=sec("Lo que se ve",'<p class="kind">Observación</p><ul>'+obs.map(o=>"<li>"+esc(o)+"</li>").join("")+"</ul>");
+  if(r.recorrido)main+=sec("Recorrido de la mirada",p(r.recorrido));
+  if(r.contexto)main+=sec("Contexto",'<p class="kind">Interpretación y datos</p>'+p(r.contexto));
+  if(r.historia)main+=sec("Historia de la obra",p(r.historia));
+  if(r.tecnica_detalle)main+=sec("Cómo está hecha",p(r.tecnica_detalle));
+  $("rmain").innerHTML=main;
+  let side="";
+  const pal=list(r.paleta).filter(s=>/^#[0-9a-f]{6}$/i.test(s?.hex||""));
+  if(pal.length)side+=sec("Paleta",'<div class="pal">'+pal.map(s=>'<div class="sw"><i style="background:'+s.hex+'"></i><div>'+esc(s.nombre)+(s.rol?" · "+esc(s.rol):"")+"</div></div>").join("")+"</div>");
+  const cr=list(r.cronologia).filter(x=>x&&x.hecho);
+  if(cr.length)side+=sec("Cronología",'<ul class="tl">'+cr.map(x=>'<li><span class="y">'+esc(x.fecha)+"</span><span>"+esc(x.hecho)+"</span></li>").join("")+"</ul>");
+  if(r.autoria)side+=sec("Autoría",p(r.autoria));
+  const ver=list(r.verificar);
+  if(ver.length)side+=sec("Cómo verificarlo",'<ul>'+ver.map(v=>"<li>"+esc(v)+"</li>").join("")+"</ul>");
+  side+=sec("Límites",'<p class="warn">'+esc(r.advertencia||"Lectura a partir de una fotografía: no confirma autenticidad.")+"</p>");
+  $("rside").innerHTML=side;
+  $("chat").hidden=false;$("msgs").innerHTML="";
+}
+
+$("ask").onsubmit=async e=>{
+  e.preventDefault();const q=$("q").value.trim();if(!q||busy||!analysis)return;
+  busy=true;$("qb").disabled=true;$("q").value="";
+  const um=document.createElement("div");um.className="m u";um.textContent=q;$("msgs").append(um);
+  const am=document.createElement("div");am.className="m a";am.textContent="Pensando…";$("msgs").append(am);am.scrollIntoView({block:"nearest"});
+  const ctx="Sos el Atelier Universal. Respondé en español rioplatense, breve (máx. 180 palabras), sin inventar inventarios, procedencias, citas ni URLs; marcá lo no confirmado. No afirmes autenticidad desde una foto. Esta es la pintura que el usuario subió (va adjunta) y tu lectura previa en JSON:\n"+JSON.stringify(analysis).slice(0,12000);
+  turns.push({role:"user",content:q});
+  try{
+    let text;
+    if(modo==="servidor"){text=(await servidor({modo:"preguntar",imagen:b64,tipo:"image/jpeg",prompt:ctx,turnos:turns.slice(-8)})).texto;am.textContent=text}
+    else ({text}=await sample([{role:"user",content:ctx},...turns.slice(-8)],{images:file,cache:false,onText:({text})=>{am.textContent=text}}));
+    turns.push({role:"assistant",content:text});
+  }catch(err){am.textContent=(err?.text?err.text+"\n\n":"")+why(err);turns.pop()}
+  finally{busy=false;$("qb").disabled=false}
+};
+}
+</script>
+</body>
+</html>

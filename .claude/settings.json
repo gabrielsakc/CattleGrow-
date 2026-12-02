@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 atelier/herramientas/catalogo.py:*)",
+      "Read(atelier/**)",
+      "WebSearch"
+    ]
+  }
+}

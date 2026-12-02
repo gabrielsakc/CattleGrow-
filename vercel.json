@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/lector", "destination": "/atelier/plataforma/lector.html" }
+  ]
+}
