@@ -29,7 +29,6 @@ recursos:
   - formato vertical muy alto con la montaña llenando casi todo el campo
   - cascada estrecha que atraviesa la masa en el eje central
   - textura densa de trazos cortos superpuestos en la roca
-  - figura diminuta en la base como punto de entrada
 obras:
   - Alto monte Lu (1467) — tinta y color sobre papel, rollo colgante, 193,8 × 98,1 cm — Museo del Palacio Nacional, Taipéi
 fuente_principal: Museo del Palacio Nacional (Taipéi), base de datos de pintura china
@@ -63,11 +62,9 @@ Ming medio, ambiente de letrados acomodados de Suzhou. Retomó modelos Yuan (Hua
 - Saturar el formato: casi sin cielo, la masa toca el borde superior y produce sensación de altura excesiva.
 - Una línea clara vertical (agua, luz) como columna vertebral de una masa oscura y texturada.
 - Un único personaje en el borde inferior que mira hacia arriba y da la escala.
-- Homenaje como tema: la obra dedicada se compone en torno a una metáfora visual (altura = virtud).
 
 ## Fuentes y verificación
 Registro de la obra en la base de datos de pintura china del Museo del Palacio Nacional (alojada en la plataforma Luna de David Rumsey), comprobado por búsqueda web el 2026-12-02: título, fecha, técnica, medidas y colección.
 
 ## Campos pendientes
-- Número de inventario del museo (no comprobado).
-- Obras de álbum (p. ej. en museos de Estados Unidos) no comprobadas.
+- Número de inventario del museo (no comprobado); obras de álbum (p. ej. en museos de Estados Unidos) no comprobadas.

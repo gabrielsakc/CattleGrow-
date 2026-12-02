@@ -17,7 +17,6 @@ region:
 periodo:
   - Período timúrida tardío
   - comienzos del período safávida
-  - siglos XV–XVI
 movimientos:
   - Escuela de Herat
   - Miniatura persa (pintura de manuscritos)
@@ -27,12 +26,10 @@ temas:
   - ilustración de poesía persa
   - escenas de corte
   - arquitectura
-  - escenas cotidianas
 recursos:
   - arquitectura en planos inclinados que guía el recorrido del ojo en zigzag
   - muchas figuras pequeñas, cada una con una acción distinta
   - superficies con patrones geométricos (azulejos, alfombras) en zonas compactas
-  - el texto caligrafiado integrado en recuadros dentro de la imagen
 obras:
   - Bustán de Saadi (1488) — manuscrito iluminado, pigmentos, tinta y oro sobre papel — Dar al-Kutub (Biblioteca y Archivos Nacionales de Egipto), El Cairo
 fuente_principal: Cambridge University Press, estudio académico que identifica el manuscrito (Dar al-Kutub, Adab Farisi 22)
@@ -65,11 +62,9 @@ Pigmentos opacos, tinta y oro sobre papel, en manuscritos (documentado por el ti
 - Narrar con arquitectura: la ruta de la mirada sigue escaleras, puertas y patios.
 - Planos inclinados en vista elevada, sin punto de fuga único.
 - Muchas figuras pequeñas con gestos distintos, ninguna dominante.
-- Zonas de patrón geométrico intenso alternadas con zonas planas de color.
 
 ## Fuentes y verificación
 Estudio publicado por Cambridge University Press que identifica el manuscrito en Dar al-Kutub, El Cairo (Adab Farisi 22), copiado en 893–894 H / 1488–1489 para el sultán Husayn; comprobado por búsqueda web el 2026-12-02. La atribución de las ilustraciones a Behzād sigue siendo discutida.
 
 ## Campos pendientes
-- Número de ilustraciones del *Bustán* atribuidas a Behzād y cuáles llevan firma.
-- Otras obras atribuidas (p. ej. en la British Library) no comprobadas.
+- Número de ilustraciones del *Bustán* atribuidas a Behzād y cuáles llevan firma; otras obras atribuidas (p. ej. en la British Library) no comprobadas.

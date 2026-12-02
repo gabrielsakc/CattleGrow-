@@ -54,8 +54,7 @@ Documentado en las fichas del Met: color opaco y oro sobre tela de algodón en f
 - Jahangir: retratos de perfil, animales y aves individualizados, bordes de álbum decorados. Shah Jahan: simetría, ceremonia, color pálido y acabado pulido.
 
 ## Obras representativas
-- *Mihrdukht apunta su flecha al anillo* (Met, atribuido a Basawan): una joven arquera en un patio lleno de espectadores; obsérvese cómo la arquitectura en diagonal dirige la mirada hacia el blanco.
-- Akbarnama (V&A): folios con dos nombres de artistas anotados, útiles para estudiar la división del trabajo.
+- *Mihrdukht apunta su flecha al anillo* (Met, atribuido a Basawan): episodio de la princesa arquera; la descripción de la composición no se comprobó, consultar la imagen del Met antes de usarla como referencia. Akbarnama (V&A): folios con dos nombres de artistas anotados, útiles para estudiar la división del trabajo.
 
 ## Recursos visuales para encargos creativos
 - Vista de pájaro para escenas de multitud, con cada figura legible.

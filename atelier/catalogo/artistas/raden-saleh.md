@@ -23,12 +23,10 @@ temas:
   - pintura de historia
   - animales en lucha
   - paisaje de Java
-  - retrato
 recursos:
   - escena histórica con multitud agrupada alrededor de una figura central
   - cielo tormentoso y dramático sobre la acción
   - animales en lucha con diagonales y cuerpos en torsión
-  - volcán o montaña lejana como fondo de la escena javanesa
 obras:
   - El arresto del príncipe Diponegoro (1857) — óleo sobre lienzo, 112 × 178 cm — Colección del Palacio Presidencial de la República de Indonesia
 fuente_principal: Colección de los palacios presidenciales de Indonesia; National Gallery Singapore (ensayo de Elly Kent)
@@ -62,12 +60,9 @@ Nacido en una familia aristocrática javanesa, en la región de Semarang. Con ap
 - Reescribir una escena conocida desde otro punto de vista: mismo episodio, distinta jerarquía de figuras.
 - Multitud en friso con un personaje central más erguido que el resto.
 - Cielo cargado como comentario emocional sobre la acción.
-- En escenas de animales, diagonales cruzadas y cuerpos en torsión que llenan el formato.
 
 ## Fuentes y verificación
 National Gallery Singapore (ensayo que lo sitúa en la colección del Istana Negara, Yakarta), The Jakarta Post, Smarthistory y la Secretaría de Gabinete de Indonesia (que lo sitúan en el palacio de Yogyakarta). Las fuentes se contradicen sobre en qué palacio presidencial se encuentra; por eso queda `fuente-identificada` y la colección se nombra de forma genérica.
 
 ## Campos pendientes
-- Ubicación actual precisa (Istana Negara, Yakarta, o Gedung Agung, Yogyakarta).
-- Año de nacimiento.
-- Número de inventario de la colección presidencial.
+- Ubicación actual precisa (Istana Negara, Yakarta, o Gedung Agung, Yogyakarta); año de nacimiento; número de inventario de la colección presidencial.

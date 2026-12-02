@@ -14,24 +14,19 @@ region:
   - China (Pekín, Hangzhou)
   - Francia (activo en París desde 1948)
 periodo:
-  - siglo XX
-  - comienzos del siglo XXI
+  - siglo XX, comienzos del siglo XXI
 movimientos:
   - Abstracción lírica
-  - Nueva Escuela de París
 medios:
   - óleo sobre lienzo
   - tinta sobre papel
-  - grabado y litografía
 temas:
   - abstracción
   - paisaje interior
-  - luz y espacio
 recursos:
   - campo de color que se funde hacia los bordes sin contorno
   - núcleo de luz casi blanco en el centro o el tercio superior
   - trazos caligráficos negros y rápidos sobre veladuras transparentes
-  - formatos muy grandes, a veces en dípticos y trípticos
 obras:
   - 18.10.59 - 15.02.60 (1959–1960) — óleo sobre lienzo, 200 × 162,5 cm — Centre Pompidou, Musée national d'art moderne, París
   - Juin-Octobre 1985 (1985) — óleo sobre lienzo, tríptico, 280 × 1000 cm — colección privada (vendido por Sotheby's Hong Kong en 2018)
@@ -67,11 +62,9 @@ Llegó a París con formación en pintura china y occidental. Sus primeras obras
 - Construir "paisaje" sin objetos: horizonte sugerido por un cambio de temperatura de color.
 - Un foco de luz pálida rodeado de color saturado que se oscurece hacia los bordes.
 - Contraste entre veladuras lentas y un puñado de trazos rápidos y oscuros.
-- Títulos neutros (fechas) para no dirigir la lectura.
 
 ## Fuentes y verificación
 Ficha de *18.10.59 - 15.02.60* en el catálogo en línea del Centre Pompidou, comprobada por búsqueda web el 2026-12-02 (título, medidas, técnica, colección y práctica de titulación). Datos de *Juin-Octobre 1985* según Sotheby's (casa de subastas, no institución museística).
 
 ## Campos pendientes
-- Número de inventario del Centre Pompidou (no comprobado en la ficha original).
-- Ubicación actual de *Juin-Octobre 1985* (no publicada).
+- Número de inventario del Centre Pompidou (no comprobado en la ficha original); ubicación actual de *Juin-Octobre 1985* (no publicada).

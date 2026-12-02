@@ -14,14 +14,12 @@ region:
 periodo:
   - siglos VI–XV y tradición postbizantina
 movimientos:
-  - Arte bizantino
-  - Escuelas de Moscú y de Creta
+  - Arte bizantino, escuelas de Moscú y de Creta
 medios:
   - temple de huevo y oro en hoja sobre tabla preparada con yeso (levkas)
   - encáustica sobre tabla (iconos tempranos del Sinaí)
 temas:
-  - Cristo Pantocrátor y Virgen con el Niño (Hodegetria, Eleúsa)
-  - santos y fiestas litúrgicas
+  - Cristo Pantocrátor, Virgen con el Niño (Hodegetria, Eleúsa), santos y fiestas
 recursos:
   - fondo de oro que elimina el espacio y la hora
   - figura frontal con mirada directa

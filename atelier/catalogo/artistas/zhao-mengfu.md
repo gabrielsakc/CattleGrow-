@@ -15,8 +15,7 @@ region:
   - Asia
   - China (Huzhou, Zhejiang)
 periodo:
-  - Dinastía Yuan
-  - siglos XIII–XIV
+  - Dinastía Yuan, siglos XIII–XIV
 movimientos:
   - Pintura de letrados (wenrenhua)
   - Arcaísmo, vuelta a modelos Tang y de las Cinco Dinastías
@@ -25,13 +24,10 @@ medios:
 temas:
   - paisaje
   - caballos
-  - árboles y rocas
-  - caligrafía
 recursos:
   - paisaje horizontal con dos picos aislados como hitos en una llanura
   - color azul-verde arcaizante aplicado en zonas planas
   - árboles dibujados con trazos caligráficos visibles
-  - espacio medio abierto, casi vacío, entre los planos
 obras:
   - Colores de otoño en los montes Qiao y Hua (1295–1296) — tinta y color sobre papel, rollo horizontal — Museo del Palacio Nacional, Taipéi
 fuente_principal: Museo del Palacio Nacional (Taipéi), sitio temático sobre la obra
@@ -65,12 +61,9 @@ Primera generación de letrados bajo los Yuan. Defendió el "espíritu de la ant
 - Dos hitos separados por una distancia horizontal amplia: el vacío entre ellos es el tema.
 - Color plano y antiguo (azul mineral, verde) contra un fondo sin profundidad atmosférica.
 - Dejar que el trazo sea legible: cada árbol, una suma de pinceladas que se cuentan.
-- Escala humana reducida a casas y pescadores mínimos en la franja media.
 
 ## Fuentes y verificación
 Sitio temático del Museo del Palacio Nacional (Taipéi), comprobado por búsqueda web el 2026-12-02: título, colección y técnica. Las fuentes difieren en la fecha (1295 o 1296) y en el ancho (90,2 o 93,2 cm).
 
 ## Campos pendientes
-- Fecha exacta y medidas definitivas de *Colores de otoño*.
-- Número de inventario del museo (no comprobado).
-- Obras de caballos y de árboles y rocas en otras colecciones (no comprobadas).
+- Fecha exacta y medidas definitivas de *Colores de otoño*; número de inventario del museo (no comprobado); obras de caballos y de árboles y rocas en otras colecciones (no comprobadas).

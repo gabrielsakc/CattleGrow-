@@ -6,7 +6,6 @@ variantes:
   - 雪舟等楊
   - 雪舟
   - Sesshu Toyo
-  - Sesshū
 fechas: 1420–c. 1506
 certeza_fechas: aproximada — nacimiento en 1420; fecha de muerte discutida (1506 es la más citada)
 genero: hombre
@@ -14,8 +13,7 @@ region:
   - Asia
   - Japón (Bitchū, Suō)
 periodo:
-  - Período Muromachi
-  - siglo XV
+  - Período Muromachi, siglo XV
 movimientos:
   - Pintura de tinta (suibokuga) de los monasterios zen
 medios:
@@ -24,12 +22,10 @@ medios:
 temas:
   - paisaje
   - estaciones
-  - templos y montañas
 recursos:
   - contornos de roca angulosos y muy marcados, con trazo grueso y quebrado
   - planos superpuestos que se recortan como láminas
   - grandes zonas de papel sin pintar como cielo, agua o niebla
-  - recorrido estacional continuo a lo largo de un rollo horizontal
 obras:
   - Paisajes de las cuatro estaciones, el "rollo largo" (1486) — tinta y color ligero sobre papel, rollo horizontal — Museo Mōri, Hōfu (Mōri Hōkōkai)
   - Paisajes de otoño e invierno (fines del s. XV) — tinta sobre papel, par de rollos colgantes — Museo Nacional de Tokio
@@ -66,12 +62,9 @@ Tinta sobre papel y tinta con color ligero sobre papel, en rollos horizontales y
 - Contorno grueso y quebrado para masas duras, frente a aguadas pálidas para lo lejano.
 - Una línea "imposible" (vertical u oblicua) que organiza la composición aunque no describa nada.
 - Recorridos horizontales con transición de estaciones o de luz, sin divisiones de escena.
-- El papel blanco funciona a la vez como nieve, cielo y niebla.
 
 ## Fuentes y verificación
 Museo Nacional de Kioto (ficha del rollo corto), Canon Tsuzuri Project, British Museum (copia Kanō de 1810). La búsqueda del 2026-12-02 no recuperó una ficha institucional propia del Museo Mōri que confirme título y colección del rollo largo, por eso queda en `fuente-identificada`.
 
 ## Campos pendientes
-- Ficha institucional del rollo largo (Museo Mōri) y sus medidas (c. 39,7 × 1592 cm según Canon, no comprobado en fuente del museo).
-- Número de inventario de *Otoño e invierno* en el Museo Nacional de Tokio.
-- Fecha de muerte.
+- Ficha institucional del rollo largo (Museo Mōri) y sus medidas (c. 39,7 × 1592 cm según Canon, no comprobado en fuente del museo); número de inventario de *Otoño e invierno* en el Museo Nacional de Tokio; fecha de muerte.

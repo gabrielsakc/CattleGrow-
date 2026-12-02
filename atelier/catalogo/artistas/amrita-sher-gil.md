@@ -29,7 +29,6 @@ recursos:
   - figuras femeninas agrupadas, quietas, con mirada baja o perdida
   - colores terrosos y cálidos en grandes zonas planas
   - rostros simplificados de contorno firme
-  - fondo plano y poco profundo que comprime el espacio
 obras:
   - Tres muchachas (1935) — óleo sobre lienzo — National Gallery of Modern Art, Nueva Delhi
 fuente_principal: National Gallery of Modern Art (NGMA), Nueva Delhi
@@ -39,7 +38,6 @@ relacionados:
   - frida-kahlo
   - paul-cezanne
   - pintura-mogol-de-taller
-  - murales-de-ajanta
 ---
 
 # Amrita Sher-Gil
@@ -63,11 +61,9 @@ Infancia entre Hungría e India (Shimla). Estudió en París (École des Beaux-A
 - Grupo compacto de figuras en contacto, con la mirada desviada del espectador.
 - Paleta de ocres, rojos apagados y verdes oscuros en áreas amplias, sin luz dramática.
 - Fondo sin profundidad que obliga a leer la composición como superficie.
-- Gesto contenido: manos quietas, hombros caídos, ninguna acción.
 
 ## Fuentes y verificación
 Varias fuentes secundarias (Google Arts & Culture, Wikipedia, AstaGuru, Harper's Bazaar India sobre la muestra del Drents Museum) sitúan la obra en la NGMA. No se recuperó una ficha de la propia NGMA que confirme título y colección: queda `fuente-identificada`.
 
 ## Campos pendientes
-- Ficha de la NGMA, número de inventario y medidas comprobadas.
-- Fechas exactas del viaje a Ajanta.
+- Ficha de la NGMA, número de inventario y medidas comprobadas; fechas exactas del viaje a Ajanta.

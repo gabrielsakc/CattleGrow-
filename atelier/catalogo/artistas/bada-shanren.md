@@ -7,7 +7,6 @@ variantes:
   - Zhu Da
   - 朱耷
   - Pa-ta Shan-jen
-  - Chu Ta
 fechas: c. 1626–1705
 certeza_fechas: aproximada — nacimiento c. 1626; muerte en 1705 según la mayoría de las fuentes
 genero: hombre
@@ -15,26 +14,19 @@ region:
   - Asia
   - China (Nanchang, Jiangxi)
 periodo:
-  - Transición Ming–Qing
-  - siglos XVII–XVIII
+  - Transición Ming–Qing, siglos XVII–XVIII
 movimientos:
   - Individualistas de comienzos de los Qing
-  - Pintura de letrados (wenrenhua)
 medios:
   - tinta sobre papel (rollo colgante)
   - tinta sobre papel (rollo horizontal)
-  - tinta sobre satén (rollo horizontal)
 temas:
   - peces
   - pájaros
-  - rocas
-  - lotos
-  - paisaje
 recursos:
   - sujeto mínimo aislado en un campo vacío enorme
   - ojo de pez o de pájaro con la pupila desplazada hacia el borde
   - roca inestable que se apoya en un punto mínimo
-  - manchas de tinta húmeda contra líneas secas y quebradas
 obras:
   - Peces y rocas (1699) — tinta sobre papel, rollo colgante — Metropolitan Museum of Art, Nueva York
   - Peces y rocas (segunda mitad del s. XVII) — tinta sobre papel, rollo horizontal — Cleveland Museum of Art
@@ -70,11 +62,9 @@ Tinta sobre papel en rollo colgante (*Peces y rocas*, Met, 1699) y en rollo hori
 - Dejar el 70–80 % del formato vacío y colocar el sujeto descentrado, cerca de un borde.
 - Un único detalle expresivo (un ojo, una mirada lateral) concentra toda la carga emocional.
 - Equilibrio precario: masas grandes arriba sobre apoyos pequeños abajo.
-- Texto y sello como contrapeso compositivo, no como añadido.
 
 ## Fuentes y verificación
 Ficha de *Peces y rocas* en la Heilbrunn Timeline of Art History del Metropolitan Museum, comprobada por búsqueda web el 2026-12-02 (título, fecha, técnica, formato). La ficha de Cleveland se identificó en los mismos resultados.
 
 ## Campos pendientes
-- Medidas comprobadas de ambas versiones de *Peces y rocas* (las fuentes no se revisaron directamente).
-- Cronología de sus nombres artísticos (varía según la fuente).
+- Medidas comprobadas de ambas versiones de *Peces y rocas* (las fuentes no se revisaron directamente); cronología de sus nombres artísticos (varía según la fuente).

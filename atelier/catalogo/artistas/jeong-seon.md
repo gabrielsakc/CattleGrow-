@@ -29,7 +29,6 @@ recursos:
   - roca de granito en masas negras de aguada húmeda
   - pinos tratados con toques horizontales de tinta muy oscura
   - niebla blanca en franjas horizontales que cortan las bases de las rocas
-  - lugares reales reconocibles en lugar de paisajes ideales
 obras:
   - Despejando tras la lluvia en el monte Inwang, Inwang jesaekdo (1751) — tinta sobre papel, 79,2 × 138,2 cm — Museo Nacional de Corea, Seúl (donación de la colección Lee Kun-hee, 2021)
 fuente_principal: Museo Nacional de Corea (colección donada por Lee Kun-hee); Ministerio de Cultura, Deportes y Turismo de Corea
@@ -62,11 +61,9 @@ Tinta sobre papel (fuentes consultadas sobre *Inwang jesaekdo*). La técnica de 
 - Lugar real y reconocible como tema; la exactitud del sitio importa más que la idealización.
 - Masa principal casi negra, sin textura detallada, contra blanco puro.
 - Bandas horizontales de niebla que cortan una masa vertical.
-- Vegetación como acentos de tinta densa y repetida.
 
 ## Fuentes y verificación
 Fuentes consultadas: prensa coreana sobre la donación Lee Kun-hee y exposiciones del Museo Nacional de Corea, nota del Ministerio de Cultura sobre la donación, Google Arts & Culture (que aún lo lista en Leeum). Las fuentes son contradictorias sobre la ubicación (Leeum/Hoam antes de 2021; Museo Nacional de Corea después). No se encontró una ficha institucional del Museo Nacional de Corea que confirme título y colección: queda `fuente-identificada`.
 
 ## Campos pendientes
-- Ficha del Museo Nacional de Corea y número de inventario.
-- Confirmación de que la obra sigue en el Museo Nacional de Corea (gira internacional anunciada en 2025).
+- Ficha del Museo Nacional de Corea y número de inventario; confirmación de que la obra sigue en el Museo Nacional de Corea (gira internacional anunciada en 2025).

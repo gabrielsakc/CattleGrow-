@@ -15,26 +15,19 @@ region:
   - Asia
   - Japón (Edo)
 periodo:
-  - Período Edo
-  - siglos XVIII–XIX
+  - Período Edo, siglos XVIII–XIX
 movimientos:
   - Ukiyo-e
-  - Escuela Katsushika
 medios:
   - diseño para grabado xilográfico policromo (nishiki-e), tinta y color sobre papel
-  - libros ilustrados xilográficos
   - pintura de pincel (nikuhitsu), tinta y color sobre seda o papel
 temas:
   - paisaje
   - monte Fuji
-  - olas y agua
-  - vida cotidiana
-  - seres sobrenaturales
 recursos:
   - primer plano gigante que enmarca un motivo lejano pequeño y estable
   - curvas de agua con terminaciones en garra o espuma fragmentada
   - azul de Prusia en gradación para cielo y agua
-  - figuras humanas pequeñas y activas que dan la escala
 obras:
   - Bajo la ola en alta mar de Kanagawa, serie Treinta y seis vistas del monte Fuji (c. 1830–1832) — xilografía policroma, tinta y color sobre papel — Metropolitan Museum of Art, Nueva York (una de las muchas impresiones conservadas)
 fuente_principal: Metropolitan Museum of Art, ensayo "Hokusai, la gran ola" y ficha de la impresión
@@ -44,8 +37,6 @@ fecha_verificacion: 2026-12-02
 relacionados:
   - utagawa-hiroshige
   - ito-jakuchu
-  - claude-monet
-  - vincent-van-gogh
 ---
 
 # Katsushika Hokusai
@@ -71,11 +62,9 @@ Xilografía policroma sobre papel (fichas del Met, MFA, RISD). Las *Treinta y se
 - Encuadrar un motivo lejano dentro de una forma enorme del primer plano (ola, aro, tronco).
 - Paleta reducida a dos azules y un ocre, con gradación en el cielo.
 - Diagonales dinámicas contra un triángulo estable.
-- Pensar en capas planas de color, como si cada una fuera una plancha.
 
 ## Fuentes y verificación
 Ensayo del Metropolitan Museum sobre la *Gran ola* y ficha de su impresión, comprobados por búsqueda web el 2026-12-02. La fecha varía según la institución (c. 1830–1832 en el Met; 1829–1833 en otras).
 
 ## Campos pendientes
-- Número de acceso de la impresión del Met (no comprobado en la ficha).
-- Una pintura *nikuhitsu* de referencia con su colección verificada.
+- Número de acceso de la impresión del Met (no comprobado en la ficha); una pintura *nikuhitsu* de referencia con su colección verificada.

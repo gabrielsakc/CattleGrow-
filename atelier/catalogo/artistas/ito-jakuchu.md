@@ -25,12 +25,10 @@ temas:
   - gallos y aves
   - flores
   - peces e insectos
-  - temas budistas
 recursos:
   - plumaje de patrón repetido con detalle minucioso
   - fondo neutro y sin profundidad que hace resaltar el color
   - animales en posturas frontales o retorcidas que llenan el formato
-  - color aplicado también por el reverso de la seda para matizar la superficie
 obras:
   - Reino colorido de los seres vivos, Dōshoku sai-e (c. 1757–1766) — color sobre seda, serie de treinta rollos colgantes — Museo de las Colecciones Imperiales, Sannomaru Shōzōkan, Tokio
 fuente_principal: Instituto Nacional de Investigación de Bienes Culturales de Tokio (Tobunken), sitio sobre el Dōshoku sai-e; National Gallery of Art, Washington (exposición de 2012)
@@ -63,12 +61,9 @@ Color sobre seda (serie *Dōshoku sai-e*). En 2025 el Museo de las Colecciones I
 - Tratar el animal como superficie decorativa: patrón repetido y nítido en todo el cuerpo.
 - Fondo plano y neutro, sin sombra proyectada, para que el sujeto parezca suspendido.
 - Composición que llena el formato vertical de arriba abajo, con ramas que cruzan el borde.
-- Contraste entre una pieza muy detallada y una serie de obras rápidas en tinta, como dos registros del mismo artista.
 
 ## Fuentes y verificación
 Sitio de Tobunken dedicado al *Dōshoku sai-e* y materiales de la National Gallery of Art (Washington), comprobados por búsqueda web el 2026-12-02: título, número de rollos, colección y fechas.
 
 ## Campos pendientes
-- Medidas de los rollos (no comprobadas).
-- Pigmentos identificados en el análisis de 2025 (consultar la publicación).
-- Atribución de los biombos en cuadrícula (discutida, no resuelta aquí).
+- Medidas de los rollos (no comprobadas); pigmentos identificados en el análisis de 2025 (consultar la publicación); atribución de los biombos en cuadrícula (discutida, no resuelta aquí).

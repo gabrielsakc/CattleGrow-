@@ -16,11 +16,9 @@ periodo:
 movimientos:
   - Pintura virreinal andina
 medios:
-  - óleo sobre lienzo
-  - brocateado (decoración en pan de oro sobre la tela pintada)
+  - óleo sobre lienzo, con brocateado (pan de oro sobre la tela pintada)
 temas:
-  - vírgenes vestidas y arcángeles
-  - series de santos y procesiones
+  - vírgenes vestidas, arcángeles, series de santos y procesiones
 recursos:
   - patrón dorado plano sobre la tela pintada que niega el volumen
   - figura central triangular y frontal
@@ -56,7 +54,7 @@ Documentado (fichas museísticas y literatura técnica): óleo sobre lienzo; bro
 - Fines del XVII (Corpus Christi): procesiones con retratos de la nobleza inca y española, arquitectura urbana del Cuzco. Siglo XVIII: brocateado denso, vírgenes triangulares de culto (Virgen de Belén, de Pomata), arcángeles con ropas de corte; perspectiva reducida.
 
 ## Obras representativas
-- *Inmaculada con santos franciscanos* (Denver, atribuida a Quispe Tito): figura central elevada y santos agrupados abajo.
+- *Inmaculada con santos franciscanos* (Denver, atribuida a Quispe Tito): por el tema cabe esperar la Virgen en posición central y los santos alrededor; composición no comprobada en la imagen.
 - Serie del Corpus Christi: carros, cofradías y caciques con mascaipacha en procesión; útil para estudiar retrato colectivo. Ángeles arcabuceros de Calamarca: un único ángel con traje de corte y arma, sobre fondo neutro.
 
 ## Recursos visuales para encargos creativos
@@ -69,5 +67,4 @@ Documentado (fichas museísticas y literatura técnica): óleo sobre lienzo; bro
 Ficha del Denver Art Museum (1969.344) comprobada por búsqueda web el 2026-12-02: título, fecha c. 1675 y atribución a Quispe Tito. Los mismos resultados mostraron obras del círculo y de seguidores en Brooklyn y Philadelphia. La serie del Corpus Christi y el zodíaco se citan por la literatura, sin comprobación en línea.
 
 ## Campos pendientes
-- Técnica y medidas de la obra de Denver. Fecha de muerte de Quispe Tito (las fuentes dan c. 1681 y otras posteriores).
-- Confirmación institucional del episodio gremial de 1688.
+- Técnica y medidas de la obra de Denver; fecha de muerte de Quispe Tito (las fuentes dan c. 1681 y otras posteriores); confirmación institucional del episodio gremial de 1688.

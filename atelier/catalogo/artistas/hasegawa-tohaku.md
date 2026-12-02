@@ -14,24 +14,19 @@ region:
   - Asia
   - Japón (Nanao, Noto; Kioto)
 periodo:
-  - Período Momoyama
-  - siglos XVI–XVII
+  - Período Momoyama, siglos XVI–XVII
 movimientos:
   - Escuela Hasegawa
-  - Pintura de tinta (suibokuga)
 medios:
   - tinta sobre papel (par de biombos de seis paneles)
   - color y pan de oro sobre papel (paneles de puertas correderas y biombos)
 temas:
   - pinos
   - árboles
-  - niebla
-  - retratos budistas
 recursos:
   - grupos de árboles que aparecen y desaparecen en la niebla
   - gradación de tinta de negro denso a gris casi invisible para indicar distancia
   - más de la mitad del biombo sin pintar
-  - ritmo de grupos separados por vacíos a lo largo de los paneles
 obras:
   - Pinos (finales del s. XVI, c. 1590s) — tinta sobre papel, par de biombos de seis paneles — Museo Nacional de Tokio
   - Arce (c. 1592) — color y pan de oro sobre papel — templo Chishaku-in, Kioto
@@ -67,12 +62,9 @@ Nació en Nanao (península de Noto). Pintó primero imágenes budistas y retrat
 - Pintar el aire: el tema es la humedad entre objetos; los árboles solo la hacen visible.
 - Tres o cuatro densidades de un mismo tono para expresar distancia sin perspectiva lineal.
 - Agrupar en conjuntos separados por vacíos largos; el ojo salta de un grupo a otro.
-- Dejar que un grupo toque el borde inferior y otro se pierda casi del todo en el fondo.
 
 ## Fuentes y verificación
 Crónica de Tobunken sobre la retrospectiva "Hasegawa Tōhaku" (Museo Nacional de Tokio, 2010), que menciona *Pinos* (Museo Nacional de Tokio) y *Arce* (Chishaku-in) como Tesoros Nacionales; comprobada por búsqueda web el 2026-12-02.
 
 ## Campos pendientes
-- Fecha precisa de *Pinos* y número de inventario del Museo Nacional de Tokio.
-- Medidas (c. 156,8 × 356 cm cada biombo según fuentes secundarias, no comprobado).
-- Año de designación como Tesoro Nacional (las fuentes discrepan).
+- Fecha precisa de *Pinos* y número de inventario del Museo Nacional de Tokio; medidas (c. 156,8 × 356 cm cada biombo según fuentes secundarias, no comprobado); año de designación como Tesoro Nacional (las fuentes discrepan).

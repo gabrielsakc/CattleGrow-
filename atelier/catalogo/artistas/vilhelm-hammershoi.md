@@ -55,7 +55,7 @@ Formado en la Real Academia Danesa de Bellas Artes y con P. S. Krøyer. Vivió d
 - c. 1909–1916 (Strandgade 25): interiores aún más vacíos, luz más difusa.
 
 ## Obras representativas
-- *Interior en Strandgade, luz de sol sobre el piso*, 1901 (SMK, KMS3696). Observar cómo el rectángulo de sol que entra por la ventana cae en el piso y conecta la ventana con la figura oscura y el mueble; el resto del cuadro es gris.
+- *Interior en Strandgade, luz de sol sobre el piso*, 1901 (SMK, KMS3696). Observar cómo el rectángulo de sol que entra por la ventana cae en el piso y conecta la ventana con el piso; el resto del cuadro es gris. (La presencia de una figura en esta obra concreta no está confirmada: no confundir con otros interiores de Strandgade con Ida de espaldas.)
 
 ## Recursos visuales para encargos creativos
 - Vaciar el espacio: pocos muebles, paredes lisas, la arquitectura como protagonista.
@@ -68,3 +68,4 @@ Catálogo en línea del SMK dedicado a Hammershøi, hallado por búsqueda web el
 
 ## Campos pendientes
 - Año exacto de mudanza de Strandgade 30 a Strandgade 25.
+- Confirmar en el registro del SMK si KMS3696 incluye figura humana.

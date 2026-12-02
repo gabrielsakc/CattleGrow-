@@ -4,7 +4,6 @@ tipo: tradicion
 nombre: Manuscritos iluminados europeos
 variantes:
   - Iluminación de manuscritos
-  - Miniatura medieval
 fechas: c. siglo VI–siglo XVI
 certeza_fechas: aproximada — muchos códices se datan por paleografía y estilo; los colofones con fecha son excepción
 genero: no aplica
@@ -15,14 +14,12 @@ region:
 periodo:
   - Alta Edad Media y Gótico, siglos VI–XVI
 movimientos:
-  - Arte insular
-  - Iluminación gótica parisina y flamenca
+  - Arte insular; iluminación gótica parisina y flamenca
 medios:
   - pigmentos con aglutinante de clara o goma sobre pergamino
   - oro en hoja sobre base de yeso, oro en polvo y tinta ferrogálica
 temas:
-  - evangelios y salterios
-  - libros de horas y calendarios
+  - evangelios, salterios, libros de horas y calendarios
 recursos:
   - inicial ornamental que ocupa toda la página
   - entrelazos y espirales que llenan cada hueco
@@ -55,8 +52,7 @@ Documentado: pergamino de ternera (vitela), tintas ferrogálicas y de carbón, o
 
 ## Rasgos compositivos y técnicos por etapas
 - Insular: entrelazos, espirales celtas y animales estilizados; la palabra sagrada se vuelve imagen (página Chi-Rho del Libro de Kells); figuras planas y simétricas. Románico: figuras alargadas con pliegues en lazo, fondos de color o de oro.
-- Gótico: arquitecturas góticas como marco, figuras ondulantes, borduras de follaje con figuras marginales (drôleries); grisalla en Pucelle.
-- Gótico tardío flamenco y franco-flamenco: paisaje con luz atmosférica y calendario de labores en Limbourg; ventanas fingidas que abren la bordura (Maestro de María de Borgoña).
+- Gótico: arquitecturas góticas como marco, figuras ondulantes, borduras de follaje con figuras marginales (drôleries); grisalla en Pucelle. Gótico tardío flamenco y franco-flamenco: paisaje con luz atmosférica y calendario de labores en Limbourg; ventanas fingidas que abren la bordura (Maestro de María de Borgoña).
 
 ## Obras representativas
 - Libro de Kells, página Chi-Rho: el monograma de Cristo invade casi toda la página; animales minúsculos escondidos en los entrelazos. *Las muy ricas horas*, calendario: castillos reales al fondo, labores del mes en primer plano y luneta astronómica arriba.
