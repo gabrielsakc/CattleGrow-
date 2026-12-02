@@ -5,7 +5,6 @@ nombre: Retratos de El Fayum
 variantes:
   - Retratos de momia
   - Retratos funerarios romano-egipcios
-  - Fayum portraits
 fechas: c. siglo I a. C.–siglo III d. C.
 certeza_fechas: aproximada — se datan por peinados, joyas y vestido, y en pocos casos por contexto arqueológico
 genero: no aplica
@@ -18,8 +17,7 @@ periodo:
 movimientos:
   - Retrato funerario grecorromano en Egipto
 medios:
-  - encáustica sobre tabla (tilo y otras maderas)
-  - témpera sobre tabla
+  - encáustica o témpera sobre tabla (tilo y otras maderas)
   - pan de oro en coronas y fondos
   - pintura sobre sudario de lino
 temas:
@@ -53,8 +51,7 @@ El retrato se colocaba sobre el rostro de la momia, envuelto por las vendas, den
 Documentado en la ficha del Met: encáustica sobre tilo con pan de oro. Documentado en el estudio del Getty (cap. 12): lacas rojas translúcidas en las vestimentas rojas. Otros retratos están en témpera de cola, más mate y de pincelada más gráfica. Inferido por apariencia: aplicación de la cera caliente con pincel y espátula, visible en el empaste del rostro.
 
 ## Rasgos compositivos y técnicos por etapas
-- Siglo I y principios del II: modelado pictórico, transiciones suaves, luz con dirección clara, empastes en las zonas iluminadas.
-- Siglo II avanzado: tendencia a ojos más grandes y frontalidad.
+- Siglo I y principios del II: modelado pictórico, transiciones suaves, luz con dirección clara, empastes en las zonas iluminadas. Siglo II avanzado: ojos más grandes y mayor frontalidad.
 - Siglo III: dibujo más lineal, contornos marcados, modelado esquemático; acercamiento a la imagen sagrada posterior.
 
 ## Obras representativas

@@ -2,8 +2,6 @@
 id: paul-cezanne
 tipo: artista
 nombre: Paul Cézanne
-variantes:
-  - Paul Cezanne
 fechas: 1839–1906
 certeza_fechas: documentada
 genero: hombre
@@ -12,7 +10,6 @@ region:
   - Francia (Provenza)
 periodo:
   - siglo XIX
-  - inicios del siglo XX
 movimientos:
   - Impresionismo
   - Postimpresionismo
@@ -23,12 +20,10 @@ temas:
   - paisaje
   - naturaleza muerta
   - retrato
-  - bañistas
 recursos:
   - pinceladas paralelas en bloques que construyen el volumen por planos de color
   - modulación por temperatura (cálido avanza, frío retrocede) en lugar de claroscuro
   - rama en primer plano que repite el perfil de la montaña del fondo
-  - perspectiva múltiple en mesas y objetos
 obras:
   - La montaña Sainte-Victoire con gran pino (c. 1887) — óleo sobre lienzo, 66,8 × 92,3 cm — The Courtauld, Londres
   - Los jugadores de cartas (c. 1890–1895) — óleo sobre lienzo — Musée d'Orsay, París
@@ -40,7 +35,6 @@ relacionados:
   - claude-monet
   - pablo-picasso
   - henri-matisse
-  - berthe-morisot
 ---
 
 # Paul Cézanne
@@ -68,7 +62,6 @@ Participó en la primera exposición impresionista (1874) y trabajó junto a Pis
 - Construir volúmenes con parches de pinceladas paralelas, cambiando de temperatura y no solo de valor.
 - Un elemento cercano (rama, borde de cortina) que repite el contorno del motivo lejano.
 - Mesas inclinadas hacia el espectador y objetos vistos desde dos alturas a la vez.
-- Dejar zonas del soporte sin cubrir para que el aire circule entre los planos.
 
 ## Fuentes y verificación
 Página de The Courtauld comprobada por búsqueda web el 2026-12-02 (título, fecha c. 1887, colección, regalo de 1934; el catálogo da 66,8 × 92,3 cm). Las fuentes discrepan entre "c. 1887" y "c. 1885–1887". *Los jugadores de cartas* del Orsay no se comprobó.

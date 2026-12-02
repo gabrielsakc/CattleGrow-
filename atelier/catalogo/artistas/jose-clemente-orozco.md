@@ -52,19 +52,15 @@ Caricaturista y dibujante antes de pintar muros. Uno de los tres muralistas mayo
 Fresco verdadero sobre enlucido de cal: el Hood Museum registra *The Epic of American Civilization* como fresco en 24 paneles sobre los muros de la biblioteca Baker. El Hood conserva además dibujos preparatorios. Óleo, dibujo a tinta y litografía en obra móvil. La rapidez de factura por jornadas y las correcciones se infieren por apariencia.
 
 ## Rasgos compositivos y técnicos por etapas
-- 1910–1922: dibujos y acuarelas de prostíbulos y escenas urbanas; línea nerviosa.
-- 1923–1926: Preparatoria; figuras de duelo y soldaderas, masas compactas en ocre.
-- 1930–1934: murales estadounidenses; arquitectura geométrica, máquinas y esqueletos, crítica a la academia y al capital.
-- 1936–1949: Guadalajara; cúpula del Hospicio Cabañas, figuras en llamas, escorzos desde abajo.
+1910–1922: dibujos y acuarelas de prostíbulos y escenas urbanas; línea nerviosa. 1923–1926: Preparatoria; figuras de duelo y soldaderas, masas compactas en ocre. 1930–1934: murales estadounidenses; arquitectura geométrica, máquinas y esqueletos, crítica a la academia y al capital. 1936–1949: Guadalajara; cúpula del Hospicio Cabañas, figuras en llamas, escorzos desde abajo.
 
 ## Obras representativas
-- *The Epic of American Civilization* (1932–1934). Recorrido desde la migración azteca y Quetzalcóatl hasta la sociedad industrial; paneles como *Ancient Human Sacrifice*, *Cortez and the Cross*, *Gods of the Modern World* y *Modern Human Sacrifice*. Obsérvese cómo los esqueletos académicos de *Gods of the Modern World* repiten en clave moderna el sacrificio prehispánico.
+*The Epic of American Civilization* (1932–1934). Recorrido desde la migración azteca y Quetzalcóatl hasta la sociedad industrial; paneles como *Ancient Human Sacrifice*, *Cortez and the Cross*, *Gods of the Modern World* y *Modern Human Sacrifice*. Obsérvese cómo los esqueletos académicos de *Gods of the Modern World* repiten en clave moderna el sacrificio prehispánico.
 
 ## Recursos visuales para encargos creativos
 - Paneles enfrentados que cuentan dos tiempos con la misma estructura compositiva.
 - Luz dura que recorta volúmenes contra un fondo oscuro.
 - Fuego o rojo saturado como único color intenso en una gama terrosa.
-- Personajes sin rostro o con rostros esquemáticos para leerlos como tipos.
 
 ## Fuentes y verificación
 Ficha del Hood Museum (P.934.13) comprobada por búsqueda web el 2026-12-02: título, fresco de 24 paneles, 1932–1934, Baker Library. También figura en el registro de lugares del National Park Service.

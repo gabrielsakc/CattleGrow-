@@ -5,7 +5,6 @@ nombre: Ibrahim El-Salahi
 variantes:
   - إبراهيم الصلحي
   - Ibrahim el Salahi
-  - Ibrahim Elsalahi
 fechas: 1930–
 certeza_fechas: documentada — nacido en Omdurmán en 1930
 genero: hombre
@@ -23,12 +22,10 @@ medios:
 temas:
   - figura
   - caligrafía
-  - memoria
 recursos:
   - signos caligráficos que se convierten en figuras
   - campo claro arriba y friso de rostros abajo
   - paleta restringida de ocres, negros y blancos
-  - formas de media luna como motivo recurrente
 obras:
   - Reborn Sounds of Childhood Dreams I (1961–65) — óleo sobre tela — Tate, Londres
 fuente_principal: Tate, página del artista y materiales de la exposición de 2013
@@ -39,7 +36,6 @@ relacionados:
   - gebre-kristos-desta
   - ben-enwonwu
   - malangatana-ngwenya
-  - julie-mehretu
 ---
 
 # Ibrahim El-Salahi
@@ -51,9 +47,7 @@ Nombre en árabe إبراهيم الصلحي; en inglés aparecen "El-Salahi" y 
 Estudió en la Slade School de Londres en los años cincuenta y, de regreso en Jartum, fue una figura central de la llamada Escuela de Jartum, que combinaba caligrafía árabe, formas visuales africanas y lenguaje moderno. Tate le dedicó en 2013 la primera gran retrospectiva en el Reino Unido (*A Visionary Modernist*). Fue encarcelado en Sudán en los años setenta; luego vivió en Qatar y en Oxford.
 
 ## Medios y soportes documentados
-- Óleo sobre tela (documentado en Tate para *Reborn Sounds of Childhood Dreams I*).
-- Dibujo a tinta sobre papel, práctica constante según la bibliografía de Tate.
-- Tate publica un audio de la conservadora Annette King sobre cómo se hizo la obra; los detalles técnicos concretos deben tomarse de esa fuente y no se resumen aquí.
+Óleo sobre tela (documentado en Tate para *Reborn Sounds of Childhood Dreams I*). Dibujo a tinta sobre papel, práctica constante según la bibliografía de Tate. Tate publica un audio de la conservadora Annette King sobre cómo se hizo la obra; los detalles técnicos concretos deben tomarse de esa fuente y no se resumen aquí.
 
 ## Rasgos compositivos y técnicos por etapas
 - Primeros años sesenta: la letra árabe se descompone en trazos que generan máscaras, ojos y cuerpos; paleta terrosa limitada.
@@ -73,5 +67,4 @@ Estudió en la Slade School de Londres en los años cincuenta y, de regreso en J
 Página del artista en Tate (lista la obra como parte de la colección y en exhibición en Tate Modern), comprobada por búsqueda web el 2026-12-02. Comunicado de prensa y guía de la exposición de 2013 en Tate.
 
 ## Campos pendientes
-- Medidas exactas y número de inventario en Tate (no comprobados en la ficha institucional).
-- Fechas exactas de estudios y exilio (tomadas de la bibliografía general, sin cotejar).
+Medidas exactas y número de inventario en Tate (no comprobados en la ficha institucional). Fechas exactas de estudios y exilio (tomadas de la bibliografía general, sin cotejar).

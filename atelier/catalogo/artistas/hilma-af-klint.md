@@ -19,7 +19,6 @@ movimientos:
 medios:
   - témpera sobre papel montado sobre lienzo
   - óleo sobre lienzo
-  - acuarela
 temas:
   - abstracción simbólica
   - ciclos de la vida
@@ -28,7 +27,6 @@ recursos:
   - formas orgánicas (espirales, pétalos, óvalos) flotando sobre un fondo plano de color
   - formato monumental vertical que supera la altura del espectador
   - fondo de un solo color por cuadro, distinto en cada pieza de la serie
-  - letras y signos como parte de la composición
 obras:
   - Los diez más grandes, n.º 7, Edad adulta, grupo IV (1907) — témpera sobre papel montado sobre lienzo — Fundación Hilma af Klint, Estocolmo (HaK108)
 fuente_principal: Art Gallery of New South Wales, ficha de la obra (crédito a la Fundación Hilma af Klint)
@@ -38,7 +36,6 @@ fecha_verificacion: 2026-12-02
 relacionados:
   - mark-rothko
   - henri-matisse
-  - julie-mehretu
 ---
 
 # Hilma af Klint
@@ -65,7 +62,6 @@ Para *Los diez más grandes*, témpera sobre papel montado sobre lienzo (dato ha
 - Un fondo plano de un solo color saturado y formas que flotan sin sombra.
 - Escala corporal: el formato envuelve al espectador.
 - Repetir un vocabulario de formas (espiral, pétalo, óvalo) en una serie, variando el color de fondo.
-- Integrar escritura como forma gráfica, no como leyenda.
 
 ## Fuentes y verificación
 Ficha de la Art Gallery of New South Wales, hallada por búsqueda web el 2026-12-02, con crédito a la Fundación Hilma af Klint (HaK108); fotografía de Moderna Museet. No se encontró en la búsqueda una ficha en el sitio propio de la Fundación.

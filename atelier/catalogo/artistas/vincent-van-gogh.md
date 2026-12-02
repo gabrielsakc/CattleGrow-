@@ -10,24 +10,20 @@ genero: hombre
 region:
   - Europa
   - Países Bajos
-  - Francia
 periodo:
   - siglo XIX (último cuarto)
 movimientos:
   - Postimpresionismo
 medios:
   - óleo sobre lienzo
-  - dibujo a pluma y tinta
 temas:
   - paisaje
   - autorretrato
   - campesinos
-  - noche
 recursos:
   - pincelada direccional empastada que sigue la forma o el movimiento del aire
   - contorno oscuro alrededor de zonas de color plano
   - complementarios en contacto (amarillo contra azul violáceo)
-  - elemento vertical oscuro en primer plano que une suelo y cielo
 obras:
   - La noche estrellada (1889) — óleo sobre lienzo, 73,7 × 92,1 cm — The Museum of Modern Art, Nueva York
   - Los comedores de papas (1885) — óleo sobre lienzo — Van Gogh Museum, Ámsterdam
@@ -39,7 +35,6 @@ relacionados:
   - claude-monet
   - paul-cezanne
   - katsushika-hokusai
-  - utagawa-hiroshige
 ---
 
 # Vincent van Gogh
@@ -67,7 +62,6 @@ Pintó apenas una década (c. 1880–1890). Etapa holandesa de tonos terrosos; e
 - Dirigir cada pincelada según el movimiento (viento, agua, relieve), no solo según el color.
 - Un elemento vertical oscuro en un lado que funcione como contrapeso del campo abierto.
 - Encerrar planos de color con un contorno azul oscuro para dar efecto de estampa.
-- Usar parejas complementarias a máxima intensidad en las zonas de mayor interés.
 
 ## Fuentes y verificación
 Ficha del MoMA comprobada por búsqueda web el 2026-12-02 (título, fecha, técnica, medidas, adquisición). *Los comedores de papas* figura por fuente identificada (Van Gogh Museum), no comprobada en esta sesión.

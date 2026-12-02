@@ -50,12 +50,10 @@ Estudió en la Real Academia de Bellas Artes de San Fernando (Madrid). En Barcel
 Óleo sobre masonite (documentado para *Creación de las aves*). Las técnicas de transferencia y raspado (decalcomanía, grattage) que la bibliografía le atribuye se aprecian como texturas en la superficie, pero aquí no se verificaron con análisis técnico.
 
 ## Rasgos compositivos y técnicos por etapas
-- 1935–1940 (España y Francia): dibujos y cadáveres exquisitos surrealistas; formas oníricas sueltas.
-- 1941–1953 (primeros años en México): trabajos aplicados e ilustraciones; producción pictórica escasa.
-- 1955–1963: madurez; formatos pequeños y medianos, pintura minuciosa, paleta de ocres, verdes y dorados, narraciones con una protagonista.
+1935–1940 (España y Francia): dibujos y cadáveres exquisitos surrealistas; formas oníricas sueltas. 1941–1953 (primeros años en México): trabajos aplicados e ilustraciones; producción pictórica escasa. 1955–1963: madurez; formatos pequeños y medianos, pintura minuciosa, paleta de ocres, verdes y dorados, narraciones con una protagonista.
 
 ## Obras representativas
-- *Creación de las aves* (c. 1957). Una mujer-lechuza pinta en su taller con un pincel unido a un violín; con una lupa triangular dirige la luz de una estrella hacia el papel y el pájaro pintado echa a volar. Obsérvese la luz que entra por la ventana en un solo haz y el piso de tablas en fuga hacia el fondo.
+*Creación de las aves* (c. 1957). Una mujer-lechuza pinta en su taller con un pincel unido a un violín; con una lupa triangular dirige la luz de una estrella hacia el papel y el pájaro pintado echa a volar. Obsérvese la luz que entra por la ventana en un solo haz y el piso de tablas en fuga hacia el fondo.
 
 ## Recursos visuales para encargos creativos
 - Un único haz de luz que atraviesa la escena y activa la acción.

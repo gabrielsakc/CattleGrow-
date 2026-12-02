@@ -22,12 +22,10 @@ temas:
   - vida doméstica
   - maternidad
   - retrato
-  - paisaje
 recursos:
   - velo o cortina translúcida que divide el cuadro en diagonal
   - blancos tonalizados (rosa, gris, azul) en lugar de blanco puro
   - pincelada en zigzag, muy suelta en fondos y ropas
-  - mirada de un personaje que conduce al centro emocional
 obras:
   - La cuna (Le Berceau) (1872) — óleo sobre lienzo, 56 × 46,5 cm — Musée d'Orsay, París
 fuente_principal: Musée d'Orsay, ficha de la obra
@@ -70,4 +68,3 @@ Ficha del Musée d'Orsay (encontrada por búsqueda web el 2026-12-02): título, 
 
 ## Campos pendientes
 - Número de inventario (RF) de *La cuna*.
-- Una segunda obra representativa de la etapa tardía, con colección comprobada.

@@ -3,7 +3,7 @@ id: gerard-sekoto
 tipo: artista
 nombre: Gerard Sekoto
 variantes:
-  - Gerard Sekoto (Gerard Mpazima Sekoto según algunas fuentes)
+  - Gerard Mpazima Sekoto
 fechas: 1913–1993
 certeza_fechas: documentada
 genero: hombre
@@ -46,8 +46,7 @@ Nacido en 1913 en la misión de Botshabelo, cerca de Middelburg (Transvaal), mue
 Maestro de formación, se instaló en Sophiatown (Johannesburgo) en 1939. En 1940 la Johannesburg Art Gallery compró *Yellow Houses*: fue la primera obra de un artista negro adquirida por un museo sudafricano, y según Sotheby's la única de ese tipo en esa colección durante 32 años. Vivió después en District Six (Ciudad del Cabo) y en Eastwood (Pretoria), y en 1947 se exilió en París. La historia de que tuvo que disfrazarse de limpiador para ver su cuadro en el museo es una anécdota no documentada.
 
 ## Medios y soportes documentados
-- Óleo sobre cartón: *Yellow Houses* (según Art Africa y Sotheby's; no comprobado en la ficha de la Johannesburg Art Gallery).
-- Óleo sobre tela en obras posteriores (según catálogos de subasta).
+Óleo sobre cartón: *Yellow Houses* (según Art Africa y Sotheby's; no comprobado en la ficha de la Johannesburg Art Gallery). Óleo sobre tela en obras posteriores (según catálogos de subasta).
 
 ## Rasgos compositivos y técnicos por etapas
 - Sophiatown (1939–42): calles y casas con muros planos de color, luz de tarde, pocas figuras.
@@ -68,6 +67,4 @@ Maestro de formación, se instaló en Sophiatown (Johannesburgo) en 1939. En 194
 La búsqueda del 2026-12-02 confirmó título, fecha, soporte y la compra por la Johannesburg Art Gallery en fuentes secundarias (Sotheby's, Art Africa), no en una ficha de la propia galería. Por eso el estado es fuente-identificada.
 
 ## Campos pendientes
-- Ficha institucional de la Johannesburg Art Gallery (número de inventario, medidas).
-- Fecha y técnica de *Street Scene* en Iziko.
-- Segundo nombre del artista.
+Ficha institucional de la Johannesburg Art Gallery (número de inventario, medidas). Fecha y técnica de *Street Scene* en Iziko. Segundo nombre del artista.

@@ -52,19 +52,15 @@ Formado en la Academia de San Carlos; en Europa entre 1907 y 1921, con una etapa
 Fresco verdadero (*buon fresco*): pigmento disuelto en agua aplicado sobre enlucido de cal húmedo, por jornadas (la superficie que se pinta antes de que fragüe). El DIA documenta *Detroit Industry* como fresco de 27 paneles pintado en unos ocho meses (1932–1933); hay fotografías del proceso en The Henry Ford. Usó también encáustica en su primer mural (Anfiteatro Bolívar, 1922), dato bibliográfico no comprobado aquí. Óleo sobre lienzo en la obra de caballete.
 
 ## Rasgos compositivos y técnicos por etapas
-- 1913–1917: cubismo sintético, planos de color plano y collage pintado.
-- 1922–1930: murales de la SEP; figuras macizas de contorno cerrado, composición por registros.
-- 1930–1934: murales en EE. UU.; la máquina como protagonista, ritmo de cintas transportadoras, paneles grandes acompañados de predelas monocromas.
-- 1935–1957: historia de México en muros extensos (Palacio Nacional), densidad de personajes.
+1913–1917: cubismo sintético, planos de color plano y collage pintado. 1922–1930: murales de la SEP; figuras macizas de contorno cerrado, composición por registros. 1930–1934: murales en EE. UU.; la máquina como protagonista, ritmo de cintas transportadoras, paneles grandes acompañados de predelas monocromas. 1935–1957: historia de México en muros extensos (Palacio Nacional), densidad de personajes.
 
 ## Obras representativas
-- *Detroit Industry* (1932–1933), Rivera Court del DIA. Muros norte y sur con la planta Rouge de Ford: la línea de montaje ocupa el registro principal, con figuras alegóricas de las razas y la tierra en la franja superior. Obsérvese el contraste entre los paneles policromos y las predelas en grisalla.
+*Detroit Industry* (1932–1933), Rivera Court del DIA. Muros norte y sur con la planta Rouge de Ford: la línea de montaje ocupa el registro principal, con figuras alegóricas de las razas y la tierra en la franja superior. Obsérvese el contraste entre los paneles policromos y las predelas en grisalla.
 
 ## Recursos visuales para encargos creativos
 - Arquitectura como marco: adaptar la composición a ventanas, puertas y arcos del muro.
 - Máquinas leídas como formas orgánicas (curvas, volutas) para unificar humano e industrial.
 - Saturar el plano con figuras superpuestas, sin cielo ni vacío.
-- Paleta de tierras y ocres con acentos de azul y rojo, compatible con pigmentos de fresco.
 
 ## Fuentes y verificación
 Ficha del muro norte en dia.org y hoja informativa de Rivera Court, comprobadas por búsqueda web el 2026-12-02: título, fechas, técnica de fresco, 27 paneles, número 33.10 y donante. Las páginas de los muros carecen de texto descriptivo propio.

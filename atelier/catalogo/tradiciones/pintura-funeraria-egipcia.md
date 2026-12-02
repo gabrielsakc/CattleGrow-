@@ -12,8 +12,7 @@ region:
   - África
   - Egipto (Tebas occidental, Menfis)
 periodo:
-  - Reino Antiguo
-  - Reino Nuevo (dinastías XVIII–XX)
+  - Reino Antiguo a Reino Nuevo (núcleo en dinastías XVIII–XX)
 movimientos:
   - Pintura de capillas funerarias de la necrópolis tebana
 medios:
@@ -21,10 +20,8 @@ medios:
   - azul egipcio, ocres, negro de carbón
 temas:
   - vida cotidiana idealizada
-  - banquetes
-  - caza en los pantanos
-  - jardines
-  - ofrendas
+  - banquetes y ofrendas
+  - caza en los pantanos y jardines
 recursos:
   - registros horizontales superpuestos en lugar de profundidad
   - figura combinada con cabeza y piernas de perfil y torso frontal
@@ -53,13 +50,11 @@ Documentado (estudios del British Museum citados por Parkinson): pintura sobre e
 
 ## Rasgos compositivos y técnicos por etapas
 - Reino Antiguo: relieve pintado dominante; registros estrictos y figuras rígidas.
-- Reino Nuevo, dinastía XVIII (Nebamun, Menna, Najt): mayor libertad en figuras secundarias (músicas en tres cuartos, pies de planta), animales con pelaje texturizado, transparencias en telas.
-- Periodo ramésida: fondos amarillos frecuentes, temas más religiosos y menos escenas cotidianas.
+- Reino Nuevo, dinastía XVIII (Nebamun, Menna, Najt): mayor libertad en figuras secundarias (músicas en tres cuartos, pies de planta), animales con pelaje texturizado, transparencias en telas. Periodo ramésida: fondos amarillos frecuentes, temas más religiosos y menos escenas cotidianas.
 
 ## Obras representativas
 - Estanque del jardín de Nebamun: el estanque rectangular, visto desde arriba con peces y aves de perfil, rodeado de árboles volcados hacia los cuatro lados.
-- Caza en los pantanos: Nebamun, mucho mayor que su familia, de pie sobre una barca; gato y aves en movimiento contra el fondo de papiros.
-- Banquete: músicas y bailarinas con rostros frontales poco habituales.
+- Caza en los pantanos: Nebamun, mucho mayor que su familia, de pie sobre una barca; gato y aves en movimiento contra los papiros. Banquete: músicas y bailarinas con rostros frontales poco habituales.
 
 ## Recursos visuales para encargos creativos
 - Planta y alzado en la misma imagen: el objeto principal visto desde arriba, los elementos de alrededor de perfil.

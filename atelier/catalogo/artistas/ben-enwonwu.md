@@ -18,11 +18,9 @@ movimientos:
 medios:
   - óleo sobre tela
   - acuarela sobre papel
-  - escultura en bronce y madera
 temas:
   - danza
   - mascarada
-  - retrato
 recursos:
   - figura alargada en torsión que llena el formato vertical
   - fondo resuelto en planos de color sin profundidad
@@ -37,7 +35,6 @@ fecha_verificacion: 2026-12-02
 relacionados:
   - ibrahim-el-salahi
   - gebre-kristos-desta
-  - gerard-sekoto
 ---
 
 # Ben Enwonwu
@@ -49,9 +46,7 @@ Benedict Chukwukadibia Enwonwu, nacido en Onitsha (Nigeria) en 1917, muerto en 1
 Estudió en el Reino Unido (Goldsmiths, Oxford y la Slade, según la bibliografía general) y fue una de las figuras fundadoras del modernismo nigeriano; Tate lo incluye en la exposición *Nigerian Modernism* (Tate Modern, 2025). Hizo además escultura pública. Su obra dialoga con las mascaradas igbo, en especial el *agbogho mmuo* (espíritu de doncella), y con las ideas de la *négritude*.
 
 ## Medios y soportes documentados
-- Óleo sobre tela: *The Dancer* (1962), según Ben Uri.
-- Acuarela sobre papel: catálogos de subasta describen *Ugala Masquerade* (1940) como acuarela; la ficha de Tate no se comprobó, por lo que queda pendiente.
-- Escultura (bronce, madera): documentada en la bibliografía general, no comprobada en ficha institucional para esta entrada.
+Óleo sobre tela: *The Dancer* (1962), según Ben Uri. Acuarela sobre papel: catálogos de subasta describen *Ugala Masquerade* (1940) como acuarela; la ficha de Tate no se comprobó, por lo que queda pendiente. Escultura (bronce, madera): documentada en la bibliografía general, no comprobada en ficha institucional para esta entrada.
 
 ## Rasgos compositivos y técnicos por etapas
 - Años cuarenta: acuarelas de mascaradas y escenas rituales, línea suelta y figura pequeña en el espacio (inferido por reproducciones).
@@ -72,5 +67,4 @@ Estudió en el Reino Unido (Goldsmiths, Oxford y la Slade, según la bibliograf�
 Ficha de Ben Uri comprobada por búsqueda web el 2026-12-02 (título, fecha, técnica, medidas). Página de Tate con la lista de obras de la colección, también aparecida en la búsqueda.
 
 ## Campos pendientes
-- Técnica y número de inventario de *Ugala Masquerade* en Tate.
-- Instituciones exactas y años de su formación en el Reino Unido.
+Técnica y número de inventario de *Ugala Masquerade* en Tate. Instituciones exactas y años de su formación en el Reino Unido.

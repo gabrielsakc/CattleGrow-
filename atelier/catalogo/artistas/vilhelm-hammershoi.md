@@ -4,7 +4,6 @@ tipo: artista
 nombre: Vilhelm Hammershøi
 variantes:
   - Vilhelm Hammershoi
-  - Vilhelm Hammershøj
 fechas: 1864–1916
 certeza_fechas: documentada
 genero: hombre
@@ -22,7 +21,6 @@ temas:
   - interior
   - figura de espaldas
   - arquitectura
-  - retrato
 recursos:
   - interior casi vacío con puertas alineadas en profundidad
   - figura femenina de espaldas, sin rostro, en un lateral
@@ -37,7 +35,6 @@ fecha_verificacion: 2026-12-02
 relacionados:
   - johannes-vermeer
   - edward-hopper
-  - berthe-morisot
 ---
 
 # Vilhelm Hammershøi

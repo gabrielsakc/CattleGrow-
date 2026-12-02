@@ -12,7 +12,6 @@ region:
   - Francia
 periodo:
   - siglo XIX
-  - siglo XX (primer cuarto)
 movimientos:
   - Impresionismo
 medios:
@@ -20,13 +19,10 @@ medios:
 temas:
   - paisaje
   - marina
-  - jardín
-  - series de un mismo motivo
 recursos:
   - motivo disuelto en una luz atmosférica de un solo tono dominante
   - sol o reflejo como única nota de color saturado sobre fondo agrisado
   - pinceladas cortas y separadas que se leen como superficie de agua
-  - serie del mismo motivo a distintas horas para comparar luz
 obras:
   - Impresión, sol naciente (1872) — óleo sobre lienzo, 48 × 63 cm — Musée Marmottan Monet, París
   - Nenúfares (ciclo, c. 1914–1926) — óleo sobre lienzo — Musée de l'Orangerie, París
@@ -38,7 +34,6 @@ relacionados:
   - berthe-morisot
   - paul-cezanne
   - j-m-w-turner
-  - katsushika-hokusai
 ---
 
 # Claude Monet
@@ -67,11 +62,9 @@ Formado en Le Havre (con Eugène Boudin) y en París. Expuso en la exposición d
 - Una sola nota cálida y saturada sobre un campo frío; mantener su valor parecido al del entorno.
 - Agua resuelta con toques horizontales cortos, separados por huecos del color de fondo.
 - Encuadre sin horizonte: el plano de agua o vegetación llena todo el formato.
-- Pensar en series: el mismo motivo a tres horas distintas.
 
 ## Fuentes y verificación
 Se comprobó por búsqueda web (2026-12-02) que *Impresión, sol naciente* (1872, 48 × 63 cm) pertenece al Musée Marmottan Monet; el Musée d'Orsay la recibió en préstamo en 2024. Las fuentes discrepan sobre la vía exacta de ingreso al museo (legado de 1940). La obra de la Orangerie no se comprobó en esta sesión.
 
 ## Campos pendientes
 - Número de inventario de *Impresión, sol naciente*.
-- Fechas precisas del ciclo de la Orangerie (no comprobadas).

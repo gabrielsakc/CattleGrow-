@@ -52,19 +52,15 @@ Pintura mexicana posrevolucionaria, marcada por la Mexicanidad: vestimenta tehua
 Óleo sobre lienzo (caso de *Las dos Fridas*) y óleo sobre lámina metálica en obras de pequeño formato, que retoman el soporte de los exvotos. La relación con los retablos es documentada por la bibliografía; el orden de capas y el uso de veladuras se infiere por apariencia.
 
 ## Rasgos compositivos y técnicos por etapas
-- 1926–1930: retratos con influencia del Renacimiento italiano y de la pintura colonial; fondos con cortinajes.
-- 1932–1938: formato pequeño, sobre metal, narrativa tipo exvoto; espacio poco profundo y horizonte bajo.
-- 1939–1945: formatos mayores, figura monumental, simbolismo explícito; cielos tormentosos como fondo.
-- 1946–1954: naturalezas muertas y pincelada más suelta, que la bibliografía relaciona con el deterioro físico.
+1926–1930: retratos con influencia del Renacimiento italiano y de la pintura colonial; fondos con cortinajes. 1932–1938: formato pequeño, sobre metal, narrativa tipo exvoto; espacio poco profundo y horizonte bajo. 1939–1945: formatos mayores, figura monumental, simbolismo explícito; cielos tormentosos como fondo. 1946–1954: naturalezas muertas y pincelada más suelta, que la bibliografía relaciona con el deterioro físico.
 
 ## Obras representativas
-- *Las dos Fridas* (1939). Dos figuras sentadas de cuerpo entero, una con vestido tehuano y otra con vestido blanco de corte europeo, unidas de la mano y por una vena que pasa entre los corazones expuestos. Obsérvese el cielo nublado que llena el fondo y la ausencia de suelo descriptivo. Adquirida por el INBA en 1947 y en el MAM desde 1966, según fuentes secundarias.
+*Las dos Fridas* (1939). Dos figuras sentadas de cuerpo entero, una con vestido tehuano y otra con vestido blanco de corte europeo, unidas de la mano y por una vena que pasa entre los corazones expuestos. Obsérvese el cielo nublado que llena el fondo y la ausencia de suelo descriptivo. Adquirida por el INBA en 1947 y en el MAM desde 1966, según fuentes secundarias.
 
 ## Recursos visuales para encargos creativos
 - Simetría bilateral con una diferencia significativa entre las dos mitades (vestuario, gesto).
 - Un elemento lineal rojo que cruza la composición y une los focos.
 - Fondo sin perspectiva atmosférica, nublado y uniforme, que deja a la figura recortada.
-- Rostro siempre frontal o en tres cuartos, mirada al espectador, sin expresión dramática.
 
 ## Fuentes y verificación
 Institución identificada: Museo de Arte Moderno (INBAL). La búsqueda del 2026-12-02 devolvió solo fuentes secundarias (enciclopedias, Google Arts & Culture, prensa) que coinciden en título, fecha y colección; no apareció la ficha del propio museo, por lo que queda en `fuente-identificada`.
