@@ -53,8 +53,7 @@ Nacido en una familia aristocrática javanesa, en la región de Semarang. Con ap
 Óleo sobre lienzo (fuentes consultadas). La técnica de capas y veladuras académicas se infiere por apariencia y formación.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Etapa europea (c. 1830s–1851)**: cacerías y luchas de animales (leones, tigres, búfalos) con dramatismo romántico, cielos agitados, retratos.
-- **Etapa javanesa (1851–1880)**: paisajes de Java con volcanes, inundaciones y tormentas; pintura de historia (*Diponegoro*, 1857).
+**Etapa europea (c. 1830s–1851)**: cacerías y luchas de animales (leones, tigres, búfalos) con dramatismo romántico, cielos agitados, retratos. **Etapa javanesa (1851–1880)**: paisajes de Java con volcanes, inundaciones y tormentas; pintura de historia (*Diponegoro*, 1857).
 
 ## Obras representativas
 - *El arresto del príncipe Diponegoro* (1857). Observar a Diponegoro de pie, en el centro, entre los oficiales neerlandeses (pintados con cabezas desproporcionadamente grandes, según una lectura frecuente) y sus seguidores javaneses, que expresan dolor; la luz cae sobre el grupo central.

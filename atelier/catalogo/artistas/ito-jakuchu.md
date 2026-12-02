@@ -54,9 +54,7 @@ Kioto, mediados del período Edo. Estudió pintura china (Song, Yuan y Ming) y, 
 Color sobre seda (serie *Dōshoku sai-e*). En 2025 el Museo de las Colecciones Imperiales y Tobunken publicaron imágenes de alta resolución y análisis de fluorescencia de rayos X de los colorantes. La técnica de pintar por el reverso de la seda (*ura-zaishiki*) está descrita en la bibliografía técnica; los pigmentos concretos deben tomarse del análisis publicado, no de esta ficha.
 
 ## Rasgos compositivos y técnicos por etapas
-- **c. 1750s–1760s** (*Dōshoku sai-e*): color denso y luminoso, detalle extremo, composiciones verticales con aves y plantas que llenan el formato; fondos sin paisaje.
-- **Obra en tinta (desde la década de 1760 en adelante)**: trazos rápidos y gráficos, uso de la tinta que se expande sobre papel absorbente, humor en las figuras.
-- **Últimos años**: producción abundante de tinta; aumento de la intervención de taller (discutido).
+**c. 1750s–1760s** (*Dōshoku sai-e*): color denso y luminoso, detalle extremo, composiciones verticales con aves y plantas que llenan el formato; fondos sin paisaje. **Obra en tinta (desde la década de 1760 en adelante)**: trazos rápidos y gráficos, uso de la tinta que se expande sobre papel absorbente, humor en las figuras. **Últimos años**: producción abundante de tinta; aumento de la intervención de taller (discutido).
 
 ## Obras representativas
 - *Dōshoku sai-e*, treinta rollos, Sannomaru Shōzōkan (Tesoro Nacional). Mostrado completo fuera de Japón por primera vez en la National Gallery of Art de Washington, 2012. Observar los gallos: cada pluma es una unidad repetida, y el conjunto forma un ornamento casi abstracto.

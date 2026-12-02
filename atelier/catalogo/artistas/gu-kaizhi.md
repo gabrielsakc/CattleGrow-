@@ -44,9 +44,7 @@ relacionados:
 
 ## Identificación y autoría
 顧愷之 (simplificado 顾恺之); Wade-Giles Ku K'ai-chih; nombre de cortesía Changkang. Fechas tradicionales c. 344–406, sin documento contemporáneo que las fije. **No se conserva ninguna pintura que pueda considerarse de su mano.** Todas las obras asociadas a su nombre son copias posteriores o composiciones "a la manera de":
-- *Amonestaciones* (British Museum): copia; la datación propuesta varía entre los siglos V y VIII (muchos especialistas la sitúan en época Tang). Le faltan las primeras escenas.
-- Otra versión de las *Amonestaciones* en el Museo del Palacio (Pekín), en monocromo: copia de época Song del Sur, probablemente hecha a partir del rollo de Londres.
-- *La ninfa del río Luo*: varias versiones de época Song, en museos de China y de Estados Unidos (no comprobadas en esta ficha).
+*Amonestaciones* (British Museum): copia; la datación propuesta varía entre los siglos V y VIII (muchos especialistas la sitúan en época Tang). Le faltan las primeras escenas. Otra versión de las *Amonestaciones* en el Museo del Palacio (Pekín), en monocromo: copia de época Song del Sur, probablemente hecha a partir del rollo de Londres. *La ninfa del río Luo*: varias versiones de época Song, en museos de China y de Estados Unidos (no comprobadas en esta ficha).
 Usar siempre "atribuido a" o "según composición de Gu Kaizhi", nunca "de Gu Kaizhi".
 
 ## Contexto
@@ -57,11 +55,7 @@ Las copias conservadas son tinta y color sobre seda en rollo horizontal (documen
 
 ## Rasgos compositivos y técnicos por etapas
 No pueden trazarse etapas: no hay obra autógrafa. En el rollo de Londres se observa:
-- Figuras de canon alargado, sin suelo ni horizonte; el fondo es la seda sin pintar.
-- Línea fina y continua, de presión casi constante, que define rostro y ropaje.
-- Color plano y escaso (rojos en cintas y bordes de vestidos).
-- Cada escena va precedida de su fragmento de texto; la lectura es de derecha a izquierda.
-- En la escena de la montaña, el paisaje está fuera de escala respecto de las figuras: convención arcaica, no error.
+Figuras de canon alargado, sin suelo ni horizonte; el fondo es la seda sin pintar. Línea fina y continua, de presión casi constante, que define rostro y ropaje. Color plano y escaso (rojos en cintas y bordes de vestidos). Cada escena va precedida de su fragmento de texto; la lectura es de derecha a izquierda. En la escena de la montaña, el paisaje está fuera de escala respecto de las figuras: convención arcaica, no error.
 
 ## Obras representativas
 - *Amonestaciones de la instructora a las damas de palacio* (copia), British Museum. Observar la escena de la dama ante el espejo: dos figuras, un espejo y ningún fondo.

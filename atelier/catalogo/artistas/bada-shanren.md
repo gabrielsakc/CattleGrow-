@@ -60,9 +60,7 @@ Tras la conquista manchú (1644) se refugió en un monasterio budista y vivió c
 Tinta sobre papel en rollo colgante (*Peces y rocas*, Met, 1699) y en rollo horizontal (*Peces y rocas*, Cleveland); tinta sobre satén en rollo horizontal (*Pájaros en un estanque de lotos*, Met, c. 1690), según las fichas de ambos museos. Inscripciones poéticas y sellos rojos forman parte de la composición.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Etapa monástica (décadas de 1650–1670)** (según bibliografía, no comprobado): álbumes de flores y frutas, trazo más contenido.
-- **Década de 1680–1690**: animales con ojos de pupila excéntrica ("mirada en blanco"), siluetas aisladas, rocas que se ensanchan hacia arriba y parecen a punto de caer.
-- **Últimos años (c. 1695–1705)**: tinta más seca y diluida en paisajes, peces y pájaros reducidos a pocos trazos; grandes vacíos.
+**Etapa monástica (décadas de 1650–1670)** (según bibliografía, no comprobado): álbumes de flores y frutas, trazo más contenido. **Década de 1680–1690**: animales con ojos de pupila excéntrica ("mirada en blanco"), siluetas aisladas, rocas que se ensanchan hacia arriba y parecen a punto de caer. **Últimos años (c. 1695–1705)**: tinta más seca y diluida en paisajes, peces y pájaros reducidos a pocos trazos; grandes vacíos.
 
 ## Obras representativas
 - *Peces y rocas* (1699), Met. Observar cómo la roca colgante y el pez ocupan muy poca superficie y la inscripción equilibra el vacío.

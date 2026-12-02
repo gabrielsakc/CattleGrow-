@@ -54,8 +54,7 @@ Ming medio, ambiente de letrados acomodados de Suzhou. Retomó modelos Yuan (Hua
 *Alto monte Lu*: tinta y color sobre papel, rollo colgante (ficha del museo). La relación del estilo con Wang Meng (textura de "fibras de cáñamo" enmarañadas) es lectura estilística habitual en la bibliografía, no análisis técnico.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Obras tempranas y medias, década de 1460** (*Alto monte Lu*): formato vertical saturado, masas apiladas, texturas finas y densas, influencia visible de Wang Meng.
-- **Obras maduras** (según bibliografía general, no comprobado obra por obra): trazo más ancho y suelto, composiciones con más aire, álbumes con una figura contemplando el paisaje desde un alto.
+**Obras tempranas y medias, década de 1460** (*Alto monte Lu*): formato vertical saturado, masas apiladas, texturas finas y densas, influencia visible de Wang Meng. **Obras maduras** (según bibliografía general, no comprobado obra por obra): trazo más ancho y suelto, composiciones con más aire, álbumes con una figura contemplando el paisaje desde un alto.
 
 ## Obras representativas
 - *Alto monte Lu*, 1467, Museo del Palacio Nacional, Taipéi. Observar la figura de pie, minúscula, en la base, frente a la cascada; la montaña sube hasta el borde superior sin cielo visible.

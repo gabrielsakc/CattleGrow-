@@ -54,9 +54,7 @@ Infancia entre Hungría e India (Shimla). Estudió en París (École des Beaux-A
 Óleo sobre lienzo (fuentes consultadas). Medidas de *Tres muchachas* discordantes entre fuentes (73,5 × 99,5 cm o c. 92,5 × 66,6 cm).
 
 ## Rasgos compositivos y técnicos por etapas
-- **París (c. 1930–1934)**: retratos y desnudos de estudio, autorretratos; modelado académico y pincelada postimpresionista ([[paul-cezanne]] y Gauguin como referencias habituales en la bibliografía).
-- **Regreso a la India (1934–1936)**: figuras femeninas agrupadas, colores terrosos, formas simplificadas (*Tres muchachas*).
-- **Tras Ajanta y las miniaturas (1937–1941)**: espacio más plano, colores más intensos, composiciones narrativas de vida rural (trilogía del sur de la India, 1937; escenas de aldea; citadas en bibliografía, no comprobadas aquí).
+**París (c. 1930–1934)**: retratos y desnudos de estudio, autorretratos; modelado académico y pincelada postimpresionista ([[paul-cezanne]] y Gauguin como referencias habituales en la bibliografía). **Regreso a la India (1934–1936)**: figuras femeninas agrupadas, colores terrosos, formas simplificadas (*Tres muchachas*). **Tras Ajanta y las miniaturas (1937–1941)**: espacio más plano, colores más intensos, composiciones narrativas de vida rural (trilogía del sur de la India, 1937; escenas de aldea; citadas en bibliografía, no comprobadas aquí).
 
 ## Obras representativas
 - *Tres muchachas* (1935), NGMA, Nueva Delhi (también *Group of Three Girls* o *Group of Young Girls*). Las modelos eran parientes de la artista. Observar los tres cuerpos casi inmóviles en un espacio estrecho y los rostros vueltos hacia dentro: la quietud es el tema.

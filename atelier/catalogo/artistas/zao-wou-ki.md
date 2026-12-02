@@ -57,9 +57,7 @@ Llegó a París con formación en pintura china y occidental. Sus primeras obras
 Óleo sobre lienzo (fichas del Centre Pompidou y de Sotheby's); tinta sobre papel y obra gráfica (bibliografía general, no comprobado pieza por pieza). La técnica de veladuras diluidas que se ve en las telas grandes se infiere por apariencia.
 
 ## Rasgos compositivos y técnicos por etapas
-- **1949–c. 1954**: formatos medianos, signos lineales y fondos tramados; ecos de Klee (p. ej. *Piazza (Venise)*, 1951, Centre Pompidou).
-- **c. 1955–1960s**: abstracción plena; trazos negros enérgicos parecidos a escritura sobre fondos oscuros; títulos-fecha desde 1958.
-- **1970s–2000s**: grandes campos de color fluido, luz central, trípticos monumentales; la tinta sobre papel convive con el óleo.
+**1949–c. 1954**: formatos medianos, signos lineales y fondos tramados; ecos de Klee (p. ej. *Piazza (Venise)*, 1951, Centre Pompidou). **c. 1955–1960s**: abstracción plena; trazos negros enérgicos parecidos a escritura sobre fondos oscuros; títulos-fecha desde 1958. **1970s–2000s**: grandes campos de color fluido, luz central, trípticos monumentales; la tinta sobre papel convive con el óleo.
 
 ## Obras representativas
 - *18.10.59 - 15.02.60*, Centre Pompidou (título anterior registrado, *Composition bleue*). Observar la red de trazos oscuros que flota sobre azules profundos.

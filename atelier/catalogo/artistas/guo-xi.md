@@ -59,11 +59,7 @@ Tinta y color ligero sobre seda, rollo colgante (ficha del museo). Las fuentes s
 
 ## Rasgos compositivos y técnicos por etapas
 Solo una obra fechada y segura; no hay etapas fiables. En ella:
-- Eje central sinuoso: la masa sube en curvas encadenadas hasta la cumbre.
-- Las tres distancias conviven: cumbre vista desde abajo en el centro, valle profundo a la derecha, llanura abierta a la izquierda.
-- Bases de rocas disueltas en aguada clara; los bordes se pierden hacia abajo.
-- Árboles de invierno con ramas en "garra de cangrejo" en el primer plano.
-- Figuras y barcas pequeñas en los márgenes inferiores.
+Eje central sinuoso: la masa sube en curvas encadenadas hasta la cumbre. Las tres distancias conviven: cumbre vista desde abajo en el centro, valle profundo a la derecha, llanura abierta a la izquierda. Bases de rocas disueltas en aguada clara; los bordes se pierden hacia abajo. Árboles de invierno con ramas en "garra de cangrejo" en el primer plano. Figuras y barcas pequeñas en los márgenes inferiores.
 
 ## Obras representativas
 - *Comienzo de la primavera* (1072), Museo del Palacio Nacional, Taipéi. Observar cómo la niebla aparece a media altura y rompe la continuidad de la roca, sugiriendo humedad de fin de invierno.

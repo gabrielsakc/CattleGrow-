@@ -56,8 +56,7 @@ Herat, bajo el sultán timúrida Husayn Bayqara y su ministro, el poeta Mir Ali 
 Pigmentos opacos, tinta y oro sobre papel, en manuscritos (documentado por el tipo de objeto). El *Bustán* de 1488 fue copiado en Herat para el sultán Husayn; el texto, según algunas fuentes, es del calígrafo Sultan Ali al-Katib. Composición de pigmentos: no comprobada.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Herat (c. 1480s–1506)**: escenas con arquitectura compleja, figuras de proporción natural y gestos individualizados, paleta luminosa; la escena de *Yusuf huyendo de Zulaija* (*Bustán*, f. 52b según Wikimedia) recorre siete estancias en zigzag.
-- **Tabriz (desde c. 1510–1520)**: dirección de taller; la atribución de obras individuales de este período es todavía más discutida.
+**Herat (c. 1480s–1506)**: escenas con arquitectura compleja, figuras de proporción natural y gestos individualizados, paleta luminosa; la escena de *Yusuf huyendo de Zulaija* (*Bustán*, f. 52b según Wikimedia) recorre siete estancias en zigzag. **Tabriz (desde c. 1510–1520)**: dirección de taller; la atribución de obras individuales de este período es todavía más discutida.
 
 ## Obras representativas
 - *Bustán* de Saadi, 1488, El Cairo. Observar en *La seducción de Yusuf* cómo la arquitectura (puertas, escaleras, pasillos) organiza la narración y los recuadros de texto quedan dentro de la arquitectura.

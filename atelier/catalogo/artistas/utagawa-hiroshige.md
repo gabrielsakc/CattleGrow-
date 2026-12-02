@@ -59,9 +59,7 @@ Edo, década de 1830 a 1858. Formado en el taller de Utagawa Toyohiro. Se especi
 Xilografía policroma sobre papel (fichas del Brooklyn Museum, Met, Cleveland). También pintó en pincel (*nikuhitsu*); no se comprobó aquí una pintura concreta.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Década de 1820**: figuras de actores y bellezas en el estilo Utagawa.
-- **1830s–1840s**: series horizontales de caminos (*Tōkaidō*, *Kisokaidō*); atmósfera, clima y hora del día como tema.
-- **1856–1858** (*Cien vistas*): formato vertical, primeros planos gigantes y cortados, vistas aéreas, colores más intensos.
+**Década de 1820**: figuras de actores y bellezas en el estilo Utagawa. **1830s–1840s**: series horizontales de caminos (*Tōkaidō*, *Kisokaidō*); atmósfera, clima y hora del día como tema. **1856–1858** (*Cien vistas*): formato vertical, primeros planos gigantes y cortados, vistas aéreas, colores más intensos.
 
 ## Obras representativas
 - *Chaparrón repentino sobre el puente Shin-Ōhashi y Atake* (1857), Brooklyn Museum. Observar el puente en diagonal, las figuras que corren bajo sombreros y capas de paja, y la lluvia como dos redes de líneas en ángulos distintos.

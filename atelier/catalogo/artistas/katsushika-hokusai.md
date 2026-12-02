@@ -62,10 +62,7 @@ Edo (actual Tokio), cultura urbana del período Edo. Además de grabados sueltos
 Xilografía policroma sobre papel (fichas del Met, MFA, RISD). Las *Treinta y seis vistas* usan azul de Prusia importado, dato recogido en el ensayo del Met. Pintura en tinta y color sobre seda o papel: documentada en general; no se comprobó aquí una pintura concreta.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Etapa Shunrō (c. 1779–1794)**: retratos de actores de kabuki en el estilo de su maestro.
-- **c. 1795–1820s**: *surimono* (impresiones privadas de lujo), libros ilustrados, *Manga*; dibujo de figuras en movimiento.
-- **c. 1830–1834**: grandes series de paisaje (*Treinta y seis vistas del monte Fuji*, cascadas, puentes); geometría marcada, azul de Prusia.
-- **c. 1834–1849 (Gakyō Rōjin Manji)**: predominio de la pintura de pincel; dragones, tigres, olas y temas religiosos.
+**Etapa Shunrō (c. 1779–1794)**: retratos de actores de kabuki en el estilo de su maestro. **c. 1795–1820s**: *surimono* (impresiones privadas de lujo), libros ilustrados, *Manga*; dibujo de figuras en movimiento. **c. 1830–1834**: grandes series de paisaje (*Treinta y seis vistas del monte Fuji*, cascadas, puentes); geometría marcada, azul de Prusia. **c. 1834–1849 (Gakyō Rōjin Manji)**: predominio de la pintura de pincel; dragones, tigres, olas y temas religiosos.
 
 ## Obras representativas
 - *Bajo la ola en alta mar de Kanagawa*. Observar cómo la ola ocupa la mitad izquierda y su hueco enmarca el Fuji, pequeño y estable; tres barcas dan escala. Según el Met, su impresión es probablemente de las primeras tiradas; las impresiones tardías tienen colores y líneas más débiles.

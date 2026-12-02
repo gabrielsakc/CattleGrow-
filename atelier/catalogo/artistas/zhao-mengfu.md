@@ -56,8 +56,7 @@ Primera generación de letrados bajo los Yuan. Defendió el "espíritu de la ant
 *Colores de otoño*: tinta y color sobre papel, rollo horizontal, según la ficha del museo. El museo lo describe como paisaje azul-verde en estilo de letrado. Otras técnicas (seda, pintura de caballos) constan en fuentes secundarias no comprobadas aquí.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Obras arcaizantes de la década de 1290** (como *Colores de otoño*): perspectiva poco profunda, picos tratados como siluetas planas, color mineral azul y verde en áreas, árboles de dibujo deliberadamente "ingenuo".
-- **Obras posteriores** (según la bibliografía general, no comprobado obra por obra): mayor peso de la tinta monocroma y del trazo caligráfico, rocas y árboles como ejercicio de pincel.
+**Obras arcaizantes de la década de 1290** (como *Colores de otoño*): perspectiva poco profunda, picos tratados como siluetas planas, color mineral azul y verde en áreas, árboles de dibujo deliberadamente "ingenuo". **Obras posteriores** (según la bibliografía general, no comprobado obra por obra): mayor peso de la tinta monocroma y del trazo caligráfico, rocas y árboles como ejercicio de pincel.
 
 ## Obras representativas
 - *Colores de otoño en los montes Qiao y Hua*, 1295 o 1296 según la fuente, Museo del Palacio Nacional, Taipéi. Pintado para el letrado Zhou Mi, que no conocía su tierra de origen, Shandong. Observar los dos montes (el cónico Hua a la derecha y el redondeado Qiao a la izquierda) separados por una llanura de agua y juncos.

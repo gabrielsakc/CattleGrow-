@@ -4,32 +4,24 @@ tipo: tradicion
 nombre: Iconos bizantinos
 variantes:
   - Pintura de iconos
-  - Iconografía bizantina y postbizantina
   - Iconos ortodoxos
 fechas: c. siglo VI–presente (núcleo bizantino hasta 1453)
 certeza_fechas: aproximada — muchos iconos se datan por estilo; la tradición continúa en Rusia, Grecia y los Balcanes
 genero: no aplica
 region:
   - Europa
-  - Imperio bizantino (Constantinopla)
-  - Egipto (Sinaí)
-  - Rusia
-  - Creta y Grecia
+  - Imperio bizantino (Constantinopla), Sinaí, Rusia, Creta y Grecia
 periodo:
-  - siglos VI–XV
-  - tradición postbizantina hasta el presente
+  - siglos VI–XV y tradición postbizantina
 movimientos:
   - Arte bizantino
-  - Escuela de Moscú
-  - Escuela cretense
+  - Escuelas de Moscú y de Creta
 medios:
   - temple de huevo y oro en hoja sobre tabla preparada con yeso (levkas)
   - encáustica sobre tabla (iconos tempranos del Sinaí)
 temas:
-  - Cristo Pantocrátor
-  - Virgen con el Niño (Hodegetria, Eleúsa)
-  - santos
-  - fiestas litúrgicas
+  - Cristo Pantocrátor y Virgen con el Niño (Hodegetria, Eleúsa)
+  - santos y fiestas litúrgicas
 recursos:
   - fondo de oro que elimina el espacio y la hora
   - figura frontal con mirada directa
@@ -60,18 +52,15 @@ El icono es objeto de culto: se venera, se lleva en procesión y se coloca en el
 Documentado en la ficha del British Museum (según la búsqueda): temple de huevo y oro en hoja sobre tabla. Documentado en la literatura técnica: tabla con lienzo encolado y varias capas de yeso (levkas), dibujo inciso, bol rojo bajo el oro, temple en capas de oscuro a claro. Inferido por apariencia: barniz de aceite de linaza oscurecido en muchos iconos rusos, que altera la lectura del color.
 
 ## Rasgos compositivos y técnicos por etapas
-- Preiconoclasta (siglos VI–VII): encáustica, modelado naturalista heredado del retrato tardoantiguo.
-- Medio bizantino (siglos IX–XII): figuras alargadas, estilización de pliegues, fondos de oro.
-- Paleólogo (siglos XIII–XV): figuras más dinámicas, luces en trazos finos (asist), colores más claros.
-- Moscú, Rubliov: contornos circulares, colores limpios y luminosos (azul claro, rosa), composición de tres figuras inscrita en un círculo.
+- Preiconoclasta (siglos VI–VII): encáustica, modelado naturalista heredado del retrato tardoantiguo. Medio bizantino (siglos IX–XII): figuras alargadas, estilización de pliegues, fondos de oro.
+- Paleólogo (siglos XIII–XV): figuras más dinámicas, luces en trazos finos (asist), colores más claros. Moscú, Rubliov: contornos circulares, colores limpios y luminosos (azul claro, rosa), composición de tres figuras inscrita en un círculo.
 
 ## Obras representativas
 - *Triunfo de la Ortodoxia* (British Museum): dos registros; arriba, el icono de la Hodegetria sostenido sobre un pie entre emperatriz y patriarca; abajo, fila frontal de santos con iconos en las manos.
 - *Trinidad* de Rubliov: tres ángeles en círculo; la mesa en perspectiva invertida abre el espacio hacia el espectador.
 
 ## Recursos visuales para encargos creativos
-- Fondo dorado plano y figura frontal para una imagen sin tiempo ni lugar.
-- Modelado por capas de claro sobre oscuro, con luces nítidas en el relieve de rostros y telas.
+- Fondo dorado plano y figura frontal para una imagen sin tiempo ni lugar; modelado por capas de claro sobre oscuro, con luces nítidas en el relieve de rostros y telas.
 - Composición inscrita en un círculo o en un triángulo para dar quietud.
 - Perspectiva divergente: líneas que se abren hacia el fondo y "salen" hacia el espectador.
 
@@ -79,6 +68,5 @@ Documentado en la ficha del British Museum (según la búsqueda): temple de huev
 El ensayo de Smarthistory comprobado por búsqueda web el 2026-12-02 confirma título, fecha (c. 1400), técnica, medidas y conservación en el British Museum. Los resultados también dan su número de museo (1988,0411.1), sin consulta directa de la ficha. La ubicación de la *Trinidad* de Rubliov cambió desde 2023 (traslado de la Galería Tretiakov a la Catedral de Cristo Salvador); no se comprobó su paradero actual.
 
 ## Campos pendientes
-- Ubicación actual de la *Trinidad* de Rubliov.
-- Ficha directa del British Museum (URL no comprobada).
+- Ubicación actual de la *Trinidad* de Rubliov; ficha directa del British Museum (URL no comprobada).
 - Fuente institucional del Monasterio de Santa Catalina para el Pantocrátor.

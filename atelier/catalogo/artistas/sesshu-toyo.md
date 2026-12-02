@@ -55,9 +55,7 @@ Formado en el monasterio Shōkoku-ji de Kioto, en la tradición de pintura de ti
 Tinta sobre papel y tinta con color ligero sobre papel, en rollos horizontales y colgantes (fichas institucionales y Canon Tsuzuri). El estilo *haboku* ("tinta rota/salpicada") se le atribuye en la bibliografía; no se comprobó aquí una obra concreta.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Antes y durante el viaje a China (hasta 1469)**: dependencia de modelos chinos, paisajes de composición más convencional.
-- **Madurez (1470s–1490s)**: contornos gruesos y angulosos, planos de roca superpuestos y casi abstractos (*Otoño e invierno*), rollo largo de 1486 con recorrido de las cuatro estaciones.
-- **Últimos años**: según el Museo Nacional de Kioto, el rollo corto tiene un trazo más blando y podría ser tardío.
+**Antes y durante el viaje a China (hasta 1469)**: dependencia de modelos chinos, paisajes de composición más convencional. **Madurez (1470s–1490s)**: contornos gruesos y angulosos, planos de roca superpuestos y casi abstractos (*Otoño e invierno*), rollo largo de 1486 con recorrido de las cuatro estaciones. **Últimos años**: según el Museo Nacional de Kioto, el rollo corto tiene un trazo más blando y podría ser tardío.
 
 ## Obras representativas
 - *Rollo largo* (1486), Museo Mōri. Inscripción que lo da como pintado por Sesshū. Observar el paso de primavera a invierno sin cortes.

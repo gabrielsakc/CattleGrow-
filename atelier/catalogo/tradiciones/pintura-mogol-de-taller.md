@@ -3,7 +3,6 @@ id: pintura-mogol-de-taller
 tipo: tradicion
 nombre: Pintura mogol de taller
 variantes:
-  - Pintura mogol
   - Miniatura mogol
   - Taller imperial mogol (kitabkhana)
 fechas: c. 1550–siglo XIX
@@ -11,21 +10,17 @@ certeza_fechas: aproximada — el taller imperial se consolida bajo Akbar (r. 15
 genero: no aplica
 region:
   - Asia
-  - India (Agra, Fatehpur Sikri, Delhi)
-  - Pakistán (Lahore)
+  - India (Agra, Fatehpur Sikri, Delhi) y Pakistán (Lahore)
 periodo:
-  - Imperio mogol
-  - siglos XVI–XVIII
+  - Imperio mogol, siglos XVI–XVIII
 movimientos:
   - Pintura de corte mogol
 medios:
   - color opaco y oro sobre papel
   - color opaco y oro sobre tela de algodón (Hamzanama)
 temas:
-  - epopeya y romance
-  - crónicas de reinado
-  - retrato de corte
-  - estudios de animales y plantas
+  - epopeya, romance y crónicas de reinado
+  - retrato de corte y estudios de animales y plantas
 recursos:
   - vista elevada que muestra muchos planos a la vez
   - bordes de página decorados que enmarcan la escena
@@ -55,10 +50,8 @@ Akbar encargó el Hamzanama en 1562, según el Met: unos 1400 folios de gran for
 Documentado en las fichas del Met: color opaco y oro sobre tela de algodón en folios del Hamzanama; otros folios del mismo manuscrito figuran como tela montada sobre papel (el Brooklyn Museum describe papel con refuerzo de tela). Para el periodo posterior, color opaco y oro sobre papel. Inferido por apariencia y por tratados: bruñido de la superficie con piedra, pinceles finos de pelo de ardilla.
 
 ## Rasgos compositivos y técnicos por etapas
-- Akbar temprano (Hamzanama): formato grande, acción violenta, colores intensos, arquitectura y rocas persas con figuras indias robustas.
-- Akbar tardío (Akbarnama): escenas multitudinarias en vista elevada; Basawan introduce modelado y recesión aprendidos de grabados europeos.
-- Jahangir: retratos de perfil, animales y aves individualizados, bordes de álbum decorados.
-- Shah Jahan: simetría, ceremonia, color pálido y acabado pulido.
+- Akbar temprano (Hamzanama): formato grande, acción violenta, colores intensos, arquitectura y rocas persas con figuras indias robustas. Akbar tardío (Akbarnama): escenas multitudinarias en vista elevada; Basawan introduce modelado y recesión aprendidos de grabados europeos.
+- Jahangir: retratos de perfil, animales y aves individualizados, bordes de álbum decorados. Shah Jahan: simetría, ceremonia, color pálido y acabado pulido.
 
 ## Obras representativas
 - *Mihrdukht apunta su flecha al anillo* (Met, atribuido a Basawan): una joven arquera en un patio lleno de espectadores; obsérvese cómo la arquitectura en diagonal dirige la mirada hacia el blanco.
@@ -74,6 +67,5 @@ Documentado en las fichas del Met: color opaco y oro sobre tela de algodón en f
 Ficha del Met del folio del Hamzanama comprobada por búsqueda web el 2026-12-02 (título, atribución a Basawan, color opaco y oro sobre tela de algodón). Fecha exacta del folio no comprobada; el Akbarnama del V&A se cita por fuente identificada.
 
 ## Campos pendientes
-- Fecha exacta del folio de Mihrdukht según el Met.
-- Números de inventario del Akbarnama en el V&A.
+- Fecha exacta del folio de Mihrdukht según el Met. Números de inventario del Akbarnama en el V&A.
 - Grafías preferidas por las instituciones (Basawan o Basavana; Daswanth o Dasvant).

@@ -57,9 +57,7 @@ Nació en Nanao (península de Noto). Pintó primero imágenes budistas y retrat
 *Pinos*: tinta sobre papel, par de biombos de seis paneles (Museo Nacional de Tokio; Tesoro Nacional). *Arce*: color y pan de oro (Chishaku-in), según la crónica de Tobunken sobre la exposición de 2010. Se ha propuesto que *Pinos* pudo ser un boceto preparatorio o tener los paneles reordenados; es hipótesis de la bibliografía, no dato.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Etapa de Noto (como Nobuharu)**: imágenes budistas y retratos, dibujo preciso y color.
-- **Kioto, décadas de 1580–1590**: grandes conjuntos dorados con árboles monumentales que salen del marco (*Arce*), color saturado.
-- **Tinta madura (c. 1590s)**: *Pinos*; pincel ancho, trazos rápidos de arriba hacia abajo en las agujas, grises muy diluidos, niebla como protagonista.
+**Etapa de Noto (como Nobuharu)**: imágenes budistas y retratos, dibujo preciso y color. **Kioto, décadas de 1580–1590**: grandes conjuntos dorados con árboles monumentales que salen del marco (*Arce*), color saturado. **Tinta madura (c. 1590s)**: *Pinos*; pincel ancho, trazos rápidos de arriba hacia abajo en las agujas, grises muy diluidos, niebla como protagonista.
 
 ## Obras representativas
 - *Pinos*, Museo Nacional de Tokio. Hay cuatro grupos de pinos principales distribuidos en los dos biombos; algunos casi desaparecen. Se lo vincula con un pinar costero de Noto (interpretación). Observar que no hay suelo ni horizonte.

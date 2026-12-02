@@ -53,9 +53,7 @@ Reinados de Sukjong y Yeongjo. Se le considera el impulsor principal del *jingye
 Tinta sobre papel (fuentes consultadas sobre *Inwang jesaekdo*). La técnica de aguadas superpuestas para la roca húmeda se infiere por apariencia.
 
 ## Rasgos compositivos y técnicos por etapas
-- **Obras de las Montañas de Diamante (décadas de 1710–1730)** (bibliografía general, no comprobado obra por obra): vistas aéreas que reúnen muchos picos; trazos verticales afilados para las rocas.
-- **Madurez (hasta 1751)**: masas oscuras compactas, contraste fuerte de blanco y negro, niebla horizontal; *Inwang jesaekdo* a los 75 años.
-- Una exposición de 2025 en el Museo Hoam presentó también su uso del color (dato de prensa, no comprobado).
+**Obras de las Montañas de Diamante (décadas de 1710–1730)** (bibliografía general, no comprobado obra por obra): vistas aéreas que reúnen muchos picos; trazos verticales afilados para las rocas. **Madurez (hasta 1751)**: masas oscuras compactas, contraste fuerte de blanco y negro, niebla horizontal; *Inwang jesaekdo* a los 75 años. Una exposición de 2025 en el Museo Hoam presentó también su uso del color (dato de prensa, no comprobado).
 
 ## Obras representativas
 - *Inwang jesaekdo* (1751). Observar el contraste entre la roca negra y mojada del pico, que ocupa la parte superior, y las franjas de niebla blanca que flotan en el centro; abajo, pinos y una casa.
