@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Atelier Lector</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -90,6 +95,8 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:600px){.stage{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}.cover .row{grid-template-columns:minmax(0,1fr)}.top nav{display:none}.stats b{font-size:28px}}
 @media(prefers-reduced-motion:no-preference){.frame img{animation:hang .6s ease-out}@keyframes hang{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}}
 </style>
+</head>
+<body>
 
 <section class="band wall">
   <div class="in">
@@ -102,6 +109,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif" hidden>
         <p class="note" id="avail">También podés arrastrarla al marco. La analiza Claude con tu propia cuenta; la primera vez te pide permiso.</p>
         <p class="status" id="status" aria-live="polite"></p>
+        <form class="ask" id="codef" hidden style="margin-top:10px"><input id="codigo" type="password" placeholder="Código de acceso" autocomplete="off" style="flex:0 1 220px"><button class="btn ghost" type="submit">Usar código</button></form>
       </div>
       <div class="stage">
         <div class="frame" id="frame" tabindex="0" role="button" aria-label="Colgar una pintura: elegir o arrastrar una imagen">
@@ -189,24 +197,43 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const txt=(el,v)=>{el.textContent=v??""};
 let sample=null,file=null,analysis=null,turns=[],busy=false;
 const status=(m,err)=>{const s=$("status");s.textContent=m||"";s.className="status"+(err?" err":"")};
-const MSG={not_granted:"No se dio permiso para usar Claude en esta página.",sampling_disabled:"Claude no está disponible para esta cuenta.",rate_limited:"Llegaste al límite de uso por ahora. Probá más tarde.",image_rejected:"Esa imagen no se pudo leer. Probá con un JPG o PNG de menos de 20 MB.",images_unavailable:"Esta vista no puede enviar imágenes a Claude.",refused:"Claude no pudo analizar esta imagen.",invalid_json:"La respuesta llegó incompleta. Probá de nuevo.",session_expired:"Tu sesión venció: volvé a iniciar sesión."};
+const MSG={codigo:"Esta plataforma pide un código de acceso.",clave:"El servidor no tiene configurada la clave de Claude.",not_granted:"No se dio permiso para usar Claude en esta página.",sampling_disabled:"Claude no está disponible para esta cuenta.",rate_limited:"Llegaste al límite de uso por ahora. Probá más tarde.",image_rejected:"Esa imagen no se pudo leer. Probá con un JPG o PNG de menos de 20 MB.",images_unavailable:"Esta vista no puede enviar imágenes a Claude.",refused:"Claude no pudo analizar esta imagen.",invalid_json:"La respuesta llegó incompleta. Probá de nuevo.",session_expired:"Tu sesión venció: volvé a iniciar sesión."};
 const why=e=>MSG[e?.code]||"Algo falló en la conexión. Probá de nuevo.";
 
+let modo=null;
+const SERVIDOR=/^https?:$/.test(location.protocol)&&!window.claude;
+const ready=()=>{$("dropmsg").hidden=false;$("ex").style.opacity=.25};
 (async()=>{
+  if(SERVIDOR){modo="servidor";txt($("avail"),"También podés arrastrarla al marco. La imagen se envía a Claude para analizarla y no se guarda.");ready();return}
   try{sample=await window.claude?.use("sample")}catch(e){sample=null}
   const lim=sample?await sample.limits().catch(()=>null):null;
   if(!sample||!lim?.images){txt($("avail"),"Para analizar tus pinturas, abrí esta página dentro de Claude (claude.ai o la app). Abajo ves un ejemplo de lectura.");$("pick").disabled=true;$("pick2").disabled=true;return}
-  $("dropmsg").hidden=false;$("ex").style.opacity=.25;
+  modo="claude";ready();
 })();
+let codigo="";try{codigo=sessionStorage.getItem("atelier-codigo")||""}catch(e){}
+$("codef").onsubmit=e=>{e.preventDefault();codigo=$("codigo").value.trim();try{sessionStorage.setItem("atelier-codigo",codigo)}catch(e){}$("codef").hidden=true;if(file)load(file)};
+async function reducir(f){
+  const bmp=await createImageBitmap(f);const k=Math.min(1,1568/Math.max(bmp.width,bmp.height));
+  const c=document.createElement("canvas");c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  const url=c.toDataURL("image/jpeg",.88);return url.slice(url.indexOf(",")+1);
+}
+let b64=null;
+async function servidor(cuerpo){
+  const r=await fetch("/api/analizar",{method:"POST",headers:{"content-type":"application/json","x-atelier-codigo":codigo},body:JSON.stringify(cuerpo)});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok){if(r.status===401){$("codef").hidden=false;throw{code:"codigo"}}throw{code:j.error||"upstream_error"}}
+  return j;
+}
 
-const choose=()=>{if(!busy&&sample)$("file").click()};
+const choose=()=>{if(!busy&&modo)$("file").click()};
 $("pick").onclick=choose;$("pick2").onclick=()=>{window.scrollTo({top:0,behavior:"smooth"});choose()};
 $("frame").onclick=choose;$("frame").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose()}};
 $("file").onchange=e=>{if(e.target.files[0])load(e.target.files[0]);e.target.value=""};
 const fr=$("frame");
 ["dragenter","dragover"].forEach(t=>fr.addEventListener(t,e=>{e.preventDefault();fr.classList.add("drag")}));
 ["dragleave","drop"].forEach(t=>fr.addEventListener(t,e=>{e.preventDefault();fr.classList.remove("drag")}));
-fr.addEventListener("drop",e=>{const f=e.dataTransfer.files[0];if(f&&/^image\//.test(f.type)&&sample)load(f)});
+fr.addEventListener("drop",e=>{const f=e.dataTransfer.files[0];if(f&&/^image\//.test(f.type)&&modo)load(f)});
 
 const PROMPT=`Sos el equipo del Atelier Universal: historiador del arte, especialista en técnicas pictóricas y en composición. Te muestro una imagen de una pintura (o de algo que el usuario cree que es una pintura). Escribí en español rioplatense, claro y preciso.
 
@@ -241,12 +268,14 @@ Respondé SOLO con un objeto JSON con esta forma:
 Paleta: 3-5 colores. Cronología: 0-6 hitos, solo los que sepas. Si la imagen no es una pintura, explicalo en "resumen" con estado "no_es_pintura".`;
 
 async function load(f){
-  file=f;busy=true;analysis=null;turns=[];
+  if(file!==f)b64=null;file=f;busy=true;analysis=null;turns=[];
   const url=URL.createObjectURL(f);const img=$("pic");img.src=url;img.alt="Pintura subida";img.hidden=false;$("ex").style.display="none";$("dropmsg").hidden=true;
   txt($("ltag"),"Analizando…");txt($("lwho"),"Mirando la obra");txt($("ltit"),"");txt($("lmeta"),"Claude piensa unos segundos antes de responder.");txt($("lconf"),"");$("lbar").style.width="0";
   $("pick").disabled=true;status("Leyendo la pintura… puede tardar hasta un minuto.");
   try{
-    const r=await sample.json(PROMPT,{images:f});
+    let r;
+    if(modo==="servidor"){b64=b64||await reducir(f);r=(await servidor({modo:"analizar",imagen:b64,tipo:"image/jpeg",prompt:PROMPT})).datos}
+    else r=await sample.json(PROMPT,{images:f});
     if(!r||typeof r!=="object")throw{code:"invalid_json"};
     analysis=r;render(r);status("Lectura lista. Bajá para verla completa.");
   }catch(e){status(why(e),true);txt($("ltag"),"Sin lectura");txt($("lwho"),"No se pudo analizar");txt($("lmeta"),"")}
@@ -292,10 +321,14 @@ $("ask").onsubmit=async e=>{
   const ctx="Sos el Atelier Universal. Respondé en español rioplatense, breve (máx. 180 palabras), sin inventar inventarios, procedencias, citas ni URLs; marcá lo no confirmado. No afirmes autenticidad desde una foto. Esta es la pintura que el usuario subió (va adjunta) y tu lectura previa en JSON:\n"+JSON.stringify(analysis).slice(0,12000);
   turns.push({role:"user",content:q});
   try{
-    const {text}=await sample([{role:"user",content:ctx},...turns.slice(-8)],{images:file,cache:false,onText:({text})=>{am.textContent=text}});
+    let text;
+    if(modo==="servidor"){text=(await servidor({modo:"preguntar",imagen:b64,tipo:"image/jpeg",prompt:ctx,turnos:turns.slice(-8)})).texto;am.textContent=text}
+    else ({text}=await sample([{role:"user",content:ctx},...turns.slice(-8)],{images:file,cache:false,onText:({text})=>{am.textContent=text}}));
     turns.push({role:"assistant",content:text});
   }catch(err){am.textContent=(err?.text?err.text+"\n\n":"")+why(err);turns.pop()}
   finally{busy=false;$("qb").disabled=false}
 };
 }
 </script>
+</body>
+</html>
