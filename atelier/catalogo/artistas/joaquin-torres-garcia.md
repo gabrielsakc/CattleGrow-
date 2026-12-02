@@ -4,7 +4,6 @@ tipo: artista
 nombre: Joaquín Torres-García
 variantes:
   - Joaquim Torres i Garcia
-  - Joaquín Torres García
 fechas: 1874–1949
 certeza_fechas: documentada
 genero: hombre
@@ -17,20 +16,17 @@ periodo:
 movimientos:
   - Noucentisme
   - Cercle et Carré
-  - Universalismo Constructivo
-  - Taller Torres-García
+  - Universalismo Constructivo (Taller Torres-García)
 medios:
   - óleo sobre tela
   - pintura mural
   - construcciones en madera
 temas:
   - estructura y signo
-  - ciudad y puerto
   - símbolos universales
 recursos:
   - retícula ortogonal irregular que divide el plano en compartimentos
   - un pictograma simple (pez, ancla, reloj, figura) en cada compartimento
-  - paleta reducida de tierras, blanco, negro y primarios rebajados
   - bordes de los campos trazados a mano, sin regla
 obras:
   - Construction in White and Black (1938) — técnica no comprobada — Museum of Modern Art, Nueva York (regalo de Patricia Phelps de Cisneros)
@@ -43,7 +39,6 @@ relacionados:
   - xul-solar
   - wifredo-lam
   - amelia-pelaez
-  - paul-cezanne
 ---
 
 # Joaquín Torres-García
@@ -72,5 +67,4 @@ Se instaló en Barcelona en 1891; activo en el Noucentisme, pintó murales en el
 Fichas de MoMA localizadas en la búsqueda del 2026-12-02: *Construction in White and Black* (1938) y *Composition* (1931, 281.1956). La *Constructive Composition* del Art Museum of the Americas (OEA) es otra obra relevante, no comprobada.
 
 ## Campos pendientes
-- Técnica y medidas de *Construction in White and Black*.
-- Ficha institucional de *América invertida* (Museo Torres García, Montevideo).
+- Técnica y medidas de *Construction in White and Black*; ficha institucional de *América invertida* (Museo Torres García, Montevideo).

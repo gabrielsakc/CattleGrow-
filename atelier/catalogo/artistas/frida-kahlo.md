@@ -28,7 +28,6 @@ recursos:
   - figura frontal y centrada, de medio cuerpo o cuerpo entero, sobre fondo plano o cielo cargado
   - duplicación de la figura para representar dos identidades
   - atributos simbólicos (corazones, venas, animales, plantas) unidos al cuerpo por líneas visibles
-  - formato pequeño de exvoto con inscripción narrativa
 obras:
   - Las dos Fridas (1939) — óleo sobre lienzo, c. 173,5 × 173 cm — Museo de Arte Moderno (INBAL), Ciudad de México
 fuente_principal: Museo de Arte Moderno (INBAL), Ciudad de México

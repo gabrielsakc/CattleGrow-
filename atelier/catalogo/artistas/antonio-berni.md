@@ -18,8 +18,7 @@ movimientos:
   - arte de ensamblaje y collage de los años sesenta
 medios:
   - temple sobre arpillera
-  - óleo y materiales diversos sobre arpillera
-  - collage y ensamblaje sobre madera (materiales de desecho)
+  - óleo, collage y materiales de desecho sobre arpillera o madera
   - xilocollage (grabado con relieves de objetos)
 temas:
   - protesta social y desocupación
@@ -29,7 +28,6 @@ recursos:
   - multitud frontal de rostros individualizados que llena el plano hasta el borde
   - arpillera visible como textura y como signo de pobreza
   - materiales de desecho (latas, chapas, telas) pegados para construir el entorno del personaje
-  - cielo y suelo ennegrecidos por el humo industrial
 obras:
   - Manifestación (1934) — temple sobre arpillera, 180 × 249,5 cm — Museo de Arte Latinoamericano de Buenos Aires (MALBA), Fundación Costantini
   - Juanito Laguna aprende a leer (1961) — óleo y materiales diversos sobre arpillera, 210 × 300 cm — Museo Nacional de Bellas Artes, Buenos Aires
@@ -41,7 +39,6 @@ relacionados:
   - jose-clemente-orozco
   - diego-rivera
   - candido-portinari
-  - xul-solar
 ---
 
 # Antonio Berni
@@ -70,5 +67,4 @@ Becado en Europa (1925–1930), se acercó al surrealismo en París. De regreso 
 Página de MALBA sobre *Manifestación en foco* (2022) y registro de MALBA en Google Arts & Culture, consultados el 2026-12-02: título, fecha, temple sobre arpillera y colección. Los datos del MNBA y del MFAH provienen de la misma búsqueda pero no se abrieron sus fichas.
 
 ## Campos pendientes
-- Ficha institucional del MNBA para *Juanito Laguna aprende a leer*.
-- Lista de materiales de un collage de Ramona según ficha de museo.
+- Ficha institucional del MNBA para *Juanito Laguna aprende a leer* y lista de materiales de un collage de Ramona según ficha de museo.

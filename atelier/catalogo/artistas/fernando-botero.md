@@ -22,13 +22,11 @@ medios:
 temas:
   - versiones de obras de los maestros europeos
   - vida provinciana colombiana
-  - retrato y bodegón
   - violencia política
 recursos:
   - volumen exagerado que dilata figuras y objetos hasta llenar el contorno
   - rasgos faciales diminutos en cabezas amplias
   - superficie lisa sin pincelada visible y luz uniforme sin sombras proyectadas
-  - color plano y saturado con contornos nítidos
 obras:
   - Mona Lisa a los doce años (1959) — óleo y temple sobre tela, 211 × 195,5 cm — Museum of Modern Art, Nueva York (Inter-American Fund)
 fuente_principal: Museum of Modern Art (Nueva York), ficha de colección

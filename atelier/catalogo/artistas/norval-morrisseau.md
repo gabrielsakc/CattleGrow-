@@ -20,7 +20,6 @@ medios:
 temas:
   - cosmología anishinaabe
   - Thunderbird (Animiiki)
-  - transformación chamánica
 recursos:
   - contorno negro grueso que encierra zonas de color plano
   - líneas de poder o de comunicación que unen figuras
@@ -41,12 +40,12 @@ relacionados:
 # Norval Morrisseau
 
 ## Identificación y autoría
-Anishinaabe (Ojibwe). Nombre anishinaabe Miskwaabik Animiiki, "Thunderbird de cobre", recibido en una ceremonia de curación hacia los 19 años, cuando estaba gravemente enfermo (las fuentes difieren en quién se lo dio). Creció con sus abuelos en la reserva de Sand Point, hoy Primera Nación de Bingwi Neyaashi Anishinaabek, en la orilla sureste del lago Nipigon (Ontario). Firmaba con su nombre en silabario. Muerte en Toronto en 2007, documentada; año de nacimiento discutido (1931 o 1932).
+Anishinaabe (Ojibwe). Nombre anishinaabe Miskwaabik Animiiki, "Thunderbird de cobre", recibido en una ceremonia de curación hacia los 19 años, cuando estaba gravemente enfermo (las fuentes difieren en quién se lo dio). Creció con sus abuelos en la reserva de Sand Point, hoy Primera Nación de Bingwi Neyaashi Anishinaabek, en la orilla sureste del lago Nipigon (Ontario). Firmaba con su nombre anishinaabe en silabario (silabario cree), según la bibliografía. Muerte en Toronto en 2007, documentada; año de nacimiento discutido (1931 o 1932).
 
 **Advertencia de autoría.** Su obra es objeto de una de las falsificaciones masivas más grandes documentadas. En marzo de 2023, la policía de Thunder Bay y la Policía Provincial de Ontario anunciaron 40 cargos contra ocho personas y la incautación de más de 1000 pinturas, grabados y otras piezas presuntamente falsas. David Voss se declaró culpable de dirigir una red de falsificación en Thunder Bay entre 1996 y 2019; Gary Lamont, señalado en la prensa como cabecilla de una de las redes, fue condenado a cinco años. Se desconoce cuántas falsificaciones siguen en circulación. Toda obra "de Morrisseau" sin procedencia institucional debe tratarse como atribución discutida hasta su verificación.
 
 ## Contexto
-Fundador de lo que se llamó Escuela de Woodland: en lugar de la prohibición de representar imágenes sagradas, pintó historias y figuras de la tradición oral anishinaabe con un lenguaje basado en los rollos de corteza de abedul y en las pinturas rupestres de la región (ver [[arte-rupestre]]). Su primera muestra en la galería de Jack Pollock (Toronto, 1962) tuvo gran resonancia. En 2006 la Galería Nacional de Canadá le dedicó *Norval Morrisseau, Shaman Artist*, su primera retrospectiva de un artista indígena no inuit. Integró el "Indian Group of Seven".
+Fundador de lo que se llamó Escuela de Woodland. Rompiendo con la reserva comunitaria sobre mostrar conocimientos sagrados fuera de la comunidad (decisión que generó críticas en su tiempo, según la bibliografía), pintó historias y figuras de la tradición oral anishinaabe con un lenguaje basado en los rollos de corteza de abedul y en las pinturas rupestres de la región (ver [[arte-rupestre]]). Su primera muestra en la galería de Jack Pollock (Toronto, 1962) tuvo gran resonancia. En 2006 la Galería Nacional de Canadá le dedicó *Norval Morrisseau, Shaman Artist*, su primera retrospectiva de un artista indígena no inuit. Integró el "Indian Group of Seven".
 
 ## Medios y soportes documentados
 Acrílico sobre lienzo en la obra madura, según la Galería Nacional y el Art Canada Institute. En la primera etapa usó papel kraft, corteza de abedul y pintura de uso doméstico, según la bibliografía; no comprobado en esta sesión.

@@ -3,8 +3,7 @@ id: frescos-romanos
 tipo: tradicion
 nombre: Frescos romanos
 variantes:
-  - Pintura mural romana
-  - Pintura pompeyana
+  - Pintura mural romana y pompeyana
 fechas: c. siglo II a. C.–siglo IV d. C.
 certeza_fechas: aproximada — Pompeya, Herculano y Boscoreale dan un término ante quem seguro (erupción del 79 d. C.), pero las fechas de ejecución se infieren por estilo
 genero: no aplica

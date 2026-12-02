@@ -9,8 +9,7 @@ certeza_fechas: aproximada — San Bartolo se data por radiocarbono y estratigra
 genero: no aplica
 region:
   - América Latina y el Caribe
-  - México (Chiapas)
-  - Guatemala (Petén)
+  - México (Chiapas) y Guatemala (Petén)
 periodo:
   - Preclásico tardío y Clásico tardío
 movimientos:
@@ -68,6 +67,4 @@ Documentado en la literatura técnica: enlucido de cal; pigmentos minerales (ocr
 Ficha del INAH de la zona arqueológica de Bonampak comprobada por búsqueda web el 2026-12-02 (Estructura 1, murales in situ, custodia INAH). San Bartolo se cita por la literatura del proyecto arqueológico sin comprobación institucional en línea. La relación con [[diego-rivera]] es de recepción moderna (el muralismo mexicano miró el arte prehispánico), no de influencia documentada de Bonampak en una obra concreta.
 
 ## Campos pendientes
-- Fecha exacta de dedicación de la Estructura 1 de Bonampak según lectura epigráfica actual.
-- Fuente institucional guatemalteca para San Bartolo.
-- Grafía del nombre del gobernante según la epigrafía vigente.
+- Fecha exacta de dedicación de la Estructura 1 de Bonampak según lectura epigráfica actual. Fuente institucional guatemalteca para San Bartolo.

@@ -27,7 +27,6 @@ recursos:
   - figuras de rostro-máscara con cuerpos alargados y extremidades de media luna
   - cañas y hojas verticales que se mezclan con los cuerpos hasta borrar el límite figura-fondo
   - formato grande en el que el bosque ocupa todo el plano, sin horizonte
-  - contorno oscuro y fino sobre manchas de color transparente
 obras:
   - La jungla (1942–1943) — óleo y carboncillo sobre papel montado sobre tela, 239,4 × 229,9 cm — Museum of Modern Art, Nueva York (Inter-American Fund)
 fuente_principal: Museum of Modern Art (Nueva York), ficha de colección

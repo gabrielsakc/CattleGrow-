@@ -10,24 +10,18 @@ certeza_fechas: discutida — casi todas las dataciones son edades mínimas o ra
 genero: no aplica
 region:
   - Europa
-  - Asia
-  - América Latina y el Caribe
-  - África
-  - Oceanía
+  - Asia, América Latina y el Caribe, África, Oceanía
   - Francia, España, Indonesia (Sulawesi), Argentina, Brasil, África austral, Australia (Arnhem Land)
 periodo:
   - Paleolítico superior y Holoceno
 movimientos:
   - Arte paleolítico franco-cantábrico
-  - Arte rupestre san (África austral)
-  - Arte rupestre de Arnhem Land
+  - Arte rupestre san (África austral) y de Arnhem Land
 medios:
   - ocre, óxidos de manganeso y carbón vegetal sobre roca
   - estarcido (negativo de manos) por soplado de pigmento
 temas:
-  - animales
-  - manos
-  - caza y figuras humanas
+  - animales, manos, caza y figuras humanas
 recursos:
   - el relieve natural de la roca define el volumen del animal
   - negativos de manos superpuestos en racimos densos
@@ -60,8 +54,7 @@ Documentado por análisis: ocres, manganeso y carbón; en Chauvet, dibujo a carb
 - Holoceno (Patagonia, Capivara, san): figuras pequeñas en grupo, acción narrativa (caza, danza), color plano. Arnhem Land reciente: rayos X con órganos y esqueleto dentro de la silueta y rayado fino.
 
 ## Obras representativas
-- Cueva de las Manos: el campo de manos superpuestas en rojos, ocres, blancos y negros ocupa todo el alero sin jerarquía.
-- Chauvet, panel de los caballos: cabezas escalonadas en profundidad por repetición del contorno. Leang Tedongnge: animal grande en perfil acompañado de manos estarcidas.
+- Cueva de las Manos: el campo de manos superpuestas en rojos, ocres, blancos y negros ocupa todo el alero sin jerarquía. Chauvet, panel de los caballos: cabezas escalonadas en profundidad por repetición del contorno. Leang Tedongnge: animal grande en perfil acompañado de manos estarcidas.
 
 ## Recursos visuales para encargos creativos
 - Dejar que una irregularidad del soporte (textura, grieta) defina el volumen de la figura.
