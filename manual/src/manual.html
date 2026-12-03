@@ -1,0 +1,1764 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Manual de uso JAGU</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 500; src: url(fonts/bricolage-grotesque-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; src: url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; src: url(fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; src: url(fonts/bricolage-grotesque-latin-ext-700-normal.woff2) format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; src: url(fonts/bricolage-grotesque-latin-ext-800-normal.woff2) format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Figtree"; font-weight: 400; src: url(fonts/figtree-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 400; font-style: italic; src: url(fonts/figtree-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 500; src: url(fonts/figtree-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 600; src: url(fonts/figtree-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 700; src: url(fonts/figtree-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 800; src: url(fonts/figtree-latin-800-normal.woff2) format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 400; src: url(fonts/figtree-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "DM Mono"; font-weight: 400; src: url(fonts/dm-mono-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "DM Mono"; font-weight: 500; src: url(fonts/dm-mono-latin-500-normal.woff2) format("woff2"); }
+
+:root {
+  --honey: #f7c97e; --amber: #e39b3d; --espresso: #23140a; --espresso-2: #3a2414;
+  --cream: #fff8ec; --sand: #f3e4c8; --leaf: #1e6a4f; --ember: #c4472c;
+  --line: rgba(35, 20, 10, 0.12); --muted: #6b5848;
+  --leaf-tint: #e4efe8; --ember-tint: #f8e2da; --honey-tint: #fbe7c4;
+  --display: "Bricolage Grotesque", "Figtree", sans-serif;
+  --body: "Figtree", system-ui, sans-serif;
+  --mono: "DM Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: light; } }
+:root[data-theme="dark"] { color-scheme: light; }
+
+@page {
+  size: A4; background: #fff8ec; margin: 21mm 17mm 19mm 17mm;
+  @top-left { font-family: "DM Mono", monospace; font-size: 7pt; letter-spacing: 0.08em; text-transform: uppercase; color: #6b5848; vertical-align: bottom; padding-bottom: 4mm; }
+  @top-right { content: "JAGU · Manual de uso"; font-family: "DM Mono", monospace; font-size: 7pt; letter-spacing: 0.08em; text-transform: uppercase; color: #6b5848; vertical-align: bottom; padding-bottom: 4mm; }
+  @bottom-right { content: counter(page); font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 11pt; color: #23140a; vertical-align: top; padding-top: 4mm; }
+  @bottom-left { content: "jagu.vercel.app"; font-family: "DM Mono", monospace; font-size: 7pt; color: #6b5848; vertical-align: top; padding-top: 5mm; }
+}
+@page cover { margin: 0; @top-right { content: none; } @bottom-right { content: none; } @bottom-left { content: none; } }
+@page opener { margin: 0; @top-right { content: none; } @bottom-right { content: none; } @bottom-left { content: none; } }
+@page front { @top-right { content: none; } @top-left { content: "Índice"; } }
+@page c01 { @top-left { content: "01  ·  Qué es JAGU"; } }
+@page c02 { @top-left { content: "02  ·  Empezar sin registro"; } }
+@page c03 { @top-left { content: "03  ·  Configurar tu marca"; } }
+@page c04 { @top-left { content: "04  ·  Objetivo, estrategia y calendario"; } }
+@page c05 { @top-left { content: "05  ·  Estudio"; } }
+@page c06 { @top-left { content: "06  ·  Biblioteca"; } }
+@page c07 { @top-left { content: "07  ·  Chat con Jagu"; } }
+@page c08 { @top-left { content: "08  ·  Redes sociales"; } }
+@page c09 { @top-left { content: "09  ·  Anuncios"; } }
+@page c10 { @top-left { content: "10  ·  SEO"; } }
+@page c11 { @top-left { content: "11  ·  Email"; } }
+@page c12 { @top-left { content: "12  ·  Caza de clientes"; } }
+@page c13 { @top-left { content: "13  ·  Competencia"; } }
+@page c14 { @top-left { content: "14  ·  Piloto automático"; } }
+@page c15 { @top-left { content: "15  ·  Analítica"; } }
+@page c16 { @top-left { content: "16  ·  Integraciones"; } }
+@page c17 { @top-left { content: "17  ·  Equipo, ajustes y notificaciones"; } }
+@page c18 { @top-left { content: "18  ·  Créditos y planes"; } }
+@page c19 { @top-left { content: "19  ·  API y MCP"; } }
+@page c20 { @top-left { content: "20  ·  Preguntas frecuentes"; } }
+@page c21 { @top-left { content: "21  ·  Glosario"; } }
+@page c22 { @top-left { content: "22  ·  Para el administrador"; } }
+
+* { box-sizing: border-box; }
+html { background: var(--cream); }
+body { margin: 0; background: var(--cream); color: var(--espresso); font-family: var(--body); font-size: 9.6pt; line-height: 1.52; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-variant-numeric: tabular-nums; }
+@media screen { body { max-width: 210mm; margin: 0 auto; padding: 0 0 40px; } }
+img { max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+b, strong { font-weight: 700; }
+code, .k { font-family: var(--mono); font-size: 0.86em; background: rgba(35, 20, 10, 0.07); padding: 0.05em 0.35em; border-radius: 4px; white-space: nowrap; }
+.ui { font-weight: 700; color: var(--espresso); background: linear-gradient(transparent 72%, rgba(227, 155, 61, 0.55) 72%); padding: 0 0.1em; }
+
+/* ---------- Cover ---------- */
+.cover { page: cover; position: relative; height: 296.5mm; overflow: hidden; background: var(--espresso); color: var(--cream); }
+.cover::before { content: ""; position: absolute; right: -70mm; bottom: -60mm; width: 230mm; height: 230mm; border-radius: 50%; background: radial-gradient(circle closest-side at 50% 50%, #f7c97e 0%, #e39b3d 55%, rgba(227, 155, 61, 0) 100%); opacity: 0.85; }
+.cover-top { position: absolute; left: 18mm; right: 18mm; top: 16mm; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 8pt; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 248, 236, 0.7); }
+.logo-mark { display: inline-block; width: 4.2mm; height: 4.2mm; border-radius: 50%; border: 1.3px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); vertical-align: -0.5mm; margin-right: 1.6mm; }
+.cover-logo { font-family: var(--display); font-weight: 800; font-size: 15pt; letter-spacing: -0.02em; color: var(--cream); text-transform: none; }
+.cover h1 { position: absolute; left: 16mm; top: 40mm; margin: 0; font-family: var(--display); font-weight: 800; font-size: 92pt; line-height: 0.86; letter-spacing: -0.055em; color: var(--honey); }
+.cover h1 span { display: block; color: var(--cream); }
+.cover .sub { position: absolute; left: 18mm; top: 112mm; width: 84mm; font-size: 14pt; line-height: 1.35; color: rgba(255, 248, 236, 0.88); }
+.cover .sub b { color: var(--honey); }
+.cover .yagu { position: absolute; right: -10mm; bottom: 0; width: 118mm; }
+.trail { position: absolute; left: 18mm; bottom: 28mm; width: 82mm; }
+.trail-h { font-family: var(--mono); font-size: 7pt; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 248, 236, 0.6); margin-bottom: 3mm; }
+.trail ol { list-style: none; margin: 0; padding: 0; position: relative; }
+.trail ol::before { content: ""; position: absolute; left: 2.6mm; top: 3mm; bottom: 3mm; border-left: 1.2px dashed rgba(247, 201, 126, 0.55); }
+.trail li { position: relative; padding-left: 9mm; margin: 0 0 1.4mm; line-height: 1.15; font-family: var(--display); font-weight: 700; font-size: 11pt; color: var(--cream); }
+.trail li::before { content: ""; position: absolute; left: 1.2mm; top: 1.6mm; width: 2.9mm; height: 2.9mm; border-radius: 50%; background: var(--honey); border: 1.4mm solid var(--espresso); box-sizing: content-box; left: -0.2mm; top: 0.2mm; }
+.trail li small { display: block; margin-left: 0 !important; margin-top: 0.2mm; font-family: var(--mono); font-weight: 400; font-size: 7pt; color: rgba(255, 248, 236, 0.55); margin-left: 2mm; letter-spacing: 0.04em; }
+.cover-foot { position: absolute; left: 18mm; bottom: 12mm; font-family: var(--mono); font-size: 7.5pt; color: rgba(255, 248, 236, 0.6); letter-spacing: 0.04em; }
+
+/* ---------- Front matter ---------- */
+.front { page: front; }
+.front h1 { font-family: var(--display); font-weight: 800; font-size: 34pt; letter-spacing: -0.04em; line-height: 1; margin: 0 0 2mm; }
+.front .kicker { font-family: var(--mono); font-size: 7.5pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 6mm; }
+.toc { columns: 2; column-gap: 10mm; }
+.toc-part { break-after: avoid; break-inside: avoid; font-family: var(--mono); font-weight: 500; font-size: 7.2pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin: 5mm 0 1.5mm; padding-top: 2mm; border-top: 1.5px solid var(--espresso); }
+.toc-part:first-child { margin-top: 0; }
+.toc-list { list-style: none; margin: 0; padding: 0; }
+.toc-list li { break-inside: avoid; }
+.toc-list a { display: flex; align-items: baseline; gap: 2.5mm; padding: 1.35mm 0; border-bottom: 1px solid var(--line); }
+.toc-n { font-family: var(--display); font-weight: 800; font-size: 13pt; letter-spacing: -0.03em; width: 9mm; }
+.toc-t { font-weight: 600; font-size: 9.6pt; line-height: 1.25; }
+.toc-dots { flex: 1; }
+.toc-p { font-family: var(--mono); font-size: 8.5pt; }
+.howto { margin-top: 7mm; display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; break-inside: avoid; }
+.howto h2 { grid-column: 1 / -1; font-family: var(--display); font-weight: 800; font-size: 15pt; letter-spacing: -0.02em; margin: 0 0 1mm; }
+.howto .item { display: grid; grid-template-columns: 9mm 1fr; gap: 2.5mm; align-items: start; font-size: 8.8pt; }
+.howto .ico { width: 9mm; height: 9mm; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 9pt; }
+
+/* ---------- Chapter openers ---------- */
+.ch { break-before: page; }
+.opener { page: opener; position: relative; height: 296.5mm; overflow: hidden; background: var(--honey); padding: 16mm 18mm; }
+.opener::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 9mm; background: var(--espresso); }
+.op-top { position: relative; z-index: 3; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 8pt; letter-spacing: 0.16em; text-transform: uppercase; }
+.op-part { color: var(--espresso-2); opacity: 0.75; }
+.op-num { position: absolute; left: 11mm; top: 14mm; z-index: 1; font-family: var(--display); font-weight: 800; font-size: 300pt; line-height: 1; letter-spacing: -0.07em; color: var(--espresso); }
+.op-pose.wide { height: auto; width: 112mm; top: 84mm; right: 6mm; }
+.op-pose { position: absolute; z-index: 2; right: 8mm; top: 40mm; height: 112mm; width: auto; }
+.op-title { position: absolute; z-index: 3; left: 18mm; right: 18mm; top: 167mm; margin: 0; font-family: var(--display); font-weight: 800; font-size: 34pt; line-height: 0.98; letter-spacing: -0.045em; }
+.op-route { position: absolute; z-index: 3; left: 18mm; top: 157mm; font-family: var(--mono); font-size: 8pt; background: var(--espresso); color: var(--honey); padding: 1mm 3mm; border-radius: 99px; }
+.op-body { position: absolute; z-index: 3; left: 18mm; right: 18mm; top: 200mm; display: grid; grid-template-columns: 1.15fr 1fr; gap: 10mm; }
+.op-body .lead { font-size: 12pt; line-height: 1.42; margin: 0; }
+.op-body .learn-h { font-family: var(--mono); font-size: 7.2pt; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 2mm; }
+.op-body ul { list-style: none; margin: 0; padding: 0; }
+.op-body li { padding: 1.6mm 0; border-top: 1px solid rgba(35, 20, 10, 0.2); font-weight: 600; font-size: 9.4pt; line-height: 1.3; }
+.op-body li:last-child { border-bottom: 1px solid rgba(35, 20, 10, 0.2); }
+.op-flag { margin-top: 4mm; display: inline-block; font-family: var(--mono); font-size: 7.2pt; letter-spacing: 0.06em; background: var(--cream); border: 1.2px dashed var(--espresso); padding: 1.2mm 2.5mm; border-radius: 6px; }
+
+/* ---------- Body content ---------- */
+h2 { font-family: var(--display); font-weight: 800; font-size: 17pt; line-height: 1.08; letter-spacing: -0.03em; margin: 7mm 0 2.4mm; break-after: avoid; break-inside: avoid; }
+h2 .eyebrow { display: block; font-family: var(--mono); font-weight: 500; font-size: 7pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin-bottom: 1.2mm; }
+.ch > h2:first-of-type, .opener + h2 { margin-top: 0; }
+h3 { font-family: var(--body); font-weight: 800; font-size: 10.6pt; margin: 4.5mm 0 1.6mm; break-after: avoid; }
+.keep { break-inside: avoid; }
+.lead2 { font-size: 11pt; line-height: 1.45; margin-bottom: 4mm; }
+
+ol.steps { list-style: none; counter-reset: st; margin: 2mm 0 4mm; padding: 0; }
+ol.steps > li { counter-increment: st; position: relative; padding: 2.1mm 0 2.1mm 11mm; border-top: 1px solid var(--line); break-inside: avoid; }
+ol.steps > li:last-child { border-bottom: 1px solid var(--line); }
+ol.steps > li::before { content: counter(st, decimal-leading-zero); position: absolute; left: 0; top: 1.9mm; font-family: var(--mono); font-weight: 500; font-size: 8pt; color: var(--espresso); background: var(--honey); border-radius: 99px; padding: 0.4mm 1.7mm; }
+ol.steps.cont { counter-reset: none; }
+
+ul.dots { margin: 1mm 0 3.5mm; padding-left: 4.5mm; }
+ul.dots li { margin: 0 0 1.2mm; }
+ul.dots li::marker { color: var(--amber); }
+
+.note { break-inside: avoid; border-radius: 10px; padding: 3mm 4mm 3mm 4mm; margin: 3.5mm 0; font-size: 9pt; position: relative; }
+.note::before { display: block; font-family: var(--mono); font-weight: 500; font-size: 6.8pt; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 1mm; }
+.note p:last-child { margin-bottom: 0; }
+.note.tip { background: var(--leaf-tint); border-left: 3px solid var(--leaf); }
+.note.tip::before { content: "Consejo"; color: var(--leaf); }
+.note.warn { background: var(--ember-tint); border-left: 3px solid var(--ember); }
+.note.warn::before { content: "Importante"; color: var(--ember); }
+.note.setup { background: var(--honey-tint); border: 1.3px dashed var(--espresso); }
+.note.setup::before { content: "⚙ Necesita configuración"; color: var(--espresso); }
+.note.setup .who { font-size: 8pt; color: var(--muted); }
+
+.shot { break-inside: avoid; margin: 4mm 0 5mm; }
+.frame { border: 1px solid rgba(35, 20, 10, 0.2); border-radius: 9px; background: #fff; }
+.bar { border-radius: 8px 8px 0 0; font-family: var(--mono); font-size: 6.8pt; background: var(--sand); color: var(--espresso-2); padding: 1.3mm 3mm; border-bottom: 1px solid rgba(35, 20, 10, 0.12); white-space: nowrap; overflow: hidden; }
+.bar .host { opacity: 0.55; }
+.pic { position: relative; }
+.pic img { display: block; width: 100%; height: 100%; border-radius: 0 0 8px 8px; }
+.cm { position: absolute; transform: translate(-50%, -50%); width: 5.6mm; height: 5.6mm; border-radius: 50%; background: var(--amber); color: var(--espresso); font-family: var(--display); font-weight: 800; font-size: 8pt; line-height: 5.6mm; text-align: center; border: 1.4px solid #fff; outline: 0.8px solid rgba(35, 20, 10, 0.55); line-height: 5.1mm; }
+.shot figcaption { font-family: var(--mono); font-size: 7pt; letter-spacing: 0.04em; color: var(--muted); margin: 2mm 0 0; }
+.shot figcaption b { color: var(--espresso); font-weight: 500; text-transform: uppercase; letter-spacing: 0.12em; margin-right: 1.5mm; }
+ol.legend { list-style: none; counter-reset: lg; margin: 2.2mm 0 0; padding: 0; columns: 2; column-gap: 7mm; font-size: 8.4pt; line-height: 1.38; }
+ol.legend li { counter-increment: lg; position: relative; padding-left: 6.5mm; margin-bottom: 1.4mm; break-inside: avoid; }
+ol.legend li::before { content: counter(lg); position: absolute; left: 0; top: 0; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: var(--amber); font-family: var(--display); font-weight: 800; font-size: 7pt; line-height: 4.6mm; text-align: center; }
+.shot.side { display: grid; grid-template-columns: var(--w, 84mm) 1fr; padding-left: 5mm; grid-template-rows: min-content 1fr; gap: 3mm 6mm; align-items: start; align-content: start; }
+.shot.side .frame { max-width: none !important; }
+.shot.side ol.legend { columns: 1; margin-top: 0; }
+.shot.narrow .frame { width: var(--w, 120mm); }
+.shot.side > .frame { grid-column: 1; grid-row: 1 / span 2; }
+.shot.side figcaption { margin-top: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; break-inside: avoid; }
+.duo .shot { margin: 0; }
+
+table.tbl { width: 100%; border-collapse: collapse; margin: 3mm 0 4.5mm; font-size: 8.6pt; line-height: 1.35; break-inside: auto; }
+table.tbl thead { display: table-header-group; }
+table.tbl tr { break-inside: avoid; }
+table.tbl th { font-family: var(--mono); font-weight: 500; font-size: 6.8pt; letter-spacing: 0.1em; text-transform: uppercase; text-align: left; background: var(--espresso); color: var(--cream); padding: 1.8mm 2.2mm; }
+table.tbl th:first-child { border-radius: 6px 0 0 0; } table.tbl th:last-child { border-radius: 0 6px 0 0; }
+table.tbl td { padding: 1.7mm 2.2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.tbl tbody tr:nth-child(even) td { background: rgba(243, 228, 200, 0.45); }
+table.tbl td:first-child { font-weight: 700; }
+table.tbl td.num, table.tbl th.num { white-space: nowrap; text-align: right; font-family: var(--mono); font-weight: 500; }
+table.tbl.plans td { text-align: center; } table.tbl.plans td:first-child { text-align: left; } table.tbl.plans th { text-align: center; } table.tbl.plans th:first-child { text-align: left; }
+.yes { color: var(--leaf); font-weight: 700; } .no { color: var(--muted); }
+
+.cycle { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0; margin: 4mm 0 6mm; break-inside: avoid; position: relative; }
+.cycle::before { content: ""; position: absolute; left: 6%; right: 6%; top: 6.5mm; border-top: 2px dashed var(--amber); }
+.cycle .st { position: relative; text-align: center; padding: 0 1mm; }
+.cycle .dot { width: 13mm; height: 13mm; margin: 0 auto 2mm; border-radius: 50%; background: var(--espresso); color: var(--honey); font-family: var(--display); font-weight: 800; font-size: 12pt; line-height: 13mm; border: 2mm solid var(--cream); box-sizing: content-box; position: relative; }
+.cycle .nm { font-family: var(--display); font-weight: 800; font-size: 10pt; letter-spacing: -0.01em; }
+.cycle .wh { font-family: var(--mono); font-size: 6.6pt; color: var(--muted); line-height: 1.3; margin-top: 0.8mm; }
+
+.map { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 3mm 0 5mm; break-inside: avoid; }
+.map .grp { background: var(--sand); border-radius: 10px; padding: 3mm; }
+.map .grp h4 { margin: 0 0 1.5mm; font-family: var(--mono); font-weight: 500; font-size: 6.8pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); }
+.map .grp div { font-weight: 700; font-size: 9pt; padding: 0.7mm 0; border-top: 1px solid rgba(35, 20, 10, 0.1); }
+.map .grp div span { display: block; font-family: var(--mono); font-weight: 400; font-size: 6.6pt; color: var(--muted); }
+
+.ads-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 3mm 0 2mm; break-inside: avoid; }
+.ads-row img { width: 100%; border-radius: 8px; display: block; border: 1px solid rgba(35, 20, 10, 0.15); }
+.ads-cap { font-family: var(--mono); font-size: 7pt; color: var(--muted); margin-bottom: 4mm; }
+
+.qa { break-inside: avoid; padding: 2.4mm 0; border-top: 1px solid var(--line); }
+.qa h3 { margin: 0 0 1mm; font-size: 10pt; }
+.qa p { margin: 0; }
+dl.gloss { columns: 2; column-gap: 8mm; margin: 0; }
+dl.gloss div { break-inside: avoid; padding: 1.3mm 0; border-top: 1px solid var(--line); }
+dl.gloss dt { font-family: var(--display); font-weight: 800; font-size: 10pt; }
+dl.gloss dd { margin: 0.2mm 0 0; font-size: 8.6pt; line-height: 1.34; }
+.env td:first-child { font-family: var(--mono); font-weight: 500; font-size: 7.6pt; white-space: nowrap; }
+.pill { display: inline-block; font-family: var(--mono); font-size: 7pt; padding: 0.3mm 1.8mm; border-radius: 99px; background: var(--sand); margin: 0 0.6mm 0.6mm 0; }
+.pill.ok { background: #d7ebdf; color: var(--leaf); } .pill.warn { background: var(--honey-tint); } .pill.bad { background: var(--ember-tint); color: var(--ember); }
+.endnote { margin-top: 10mm; padding: 6mm; border-radius: 12px; background: var(--espresso); color: var(--cream); display: grid; grid-template-columns: 30mm 1fr; gap: 6mm; align-items: center; break-inside: avoid; }
+.endnote img { width: 30mm; }
+.endnote h3 { color: var(--honey); margin-top: 0; font-family: var(--display); font-size: 15pt; }
+</style>
+</head>
+<body>
+<!-- ============ PORTADA ============ -->
+<section class="cover">
+  <div class="cover-top"><span class="cover-logo"><span class="logo-mark"></span>JAGU</span><span>Manual de uso · Español</span></div>
+  <h1>Manual<span>de uso</span></h1>
+  <p class="sub">Todo JAGU, paso a paso: de tu web a tu marca, tu plan, tu contenido y <b>tus próximos clientes</b>.</p>
+  <div class="trail">
+    <div class="trail-h">El ciclo de JAGU</div>
+    <ol>
+      <li>Tu web<small>o tus datos a mano</small></li>
+      <li>Tu marca<small>ADN de marca</small></li>
+      <li>Tu plan<small>4 semanas</small></li>
+      <li>Tu contenido<small>Estudio</small></li>
+      <li>Tu aprobación<small>Biblioteca</small></li>
+      <li>Publicación<small>redes, web, email, anuncios</small></li>
+      <li>Resultados<small>Analítica</small></li>
+    </ol>
+  </div>
+  <img class="yagu" src="img/yagu-3d-900.webp" alt="">
+  <div class="cover-foot">Edición de diciembre de 2026 · jagu.vercel.app</div>
+</section>
+
+<!-- ============ ÍNDICE ============ -->
+<section class="front">
+  <div class="kicker">Manual de uso · JAGU</div>
+  <h1>Índice</h1>
+  <div class="toc"><h3 class="toc-part">Primeros pasos</h3><ol class="toc-list"><li><a href="#c01"><span class="toc-n">01</span><span class="toc-t">Qué es JAGU y cómo funciona</span><span class="toc-dots"></span><span class="toc-p">3</span></a></li><li><a href="#c02"><span class="toc-n">02</span><span class="toc-t">Empezar sin registro</span><span class="toc-dots"></span><span class="toc-p">7</span></a></li><li><a href="#c03"><span class="toc-n">03</span><span class="toc-t">Configurar tu marca</span><span class="toc-dots"></span><span class="toc-p">12</span></a></li><li><a href="#c04"><span class="toc-n">04</span><span class="toc-t">Objetivo, estrategia y calendario</span><span class="toc-dots"></span><span class="toc-p">18</span></a></li></ol><h3 class="toc-part">Crear</h3><ol class="toc-list"><li><a href="#c05"><span class="toc-n">05</span><span class="toc-t">Estudio: crea tu contenido</span><span class="toc-dots"></span><span class="toc-p">23</span></a></li><li><a href="#c06"><span class="toc-n">06</span><span class="toc-t">Biblioteca: revisa, cambia y aprueba</span><span class="toc-dots"></span><span class="toc-p">28</span></a></li><li><a href="#c07"><span class="toc-n">07</span><span class="toc-t">Chat con Jagu</span><span class="toc-dots"></span><span class="toc-p">33</span></a></li></ol><h3 class="toc-part">Publicar y vender</h3><ol class="toc-list"><li><a href="#c08"><span class="toc-n">08</span><span class="toc-t">Redes sociales: publica y programa</span><span class="toc-dots"></span><span class="toc-p">36</span></a></li><li><a href="#c09"><span class="toc-n">09</span><span class="toc-t">Anuncios en Meta y Google</span><span class="toc-dots"></span><span class="toc-p">39</span></a></li><li><a href="#c10"><span class="toc-n">10</span><span class="toc-t">SEO: artículos para Google</span><span class="toc-dots"></span><span class="toc-p">43</span></a></li><li><a href="#c11"><span class="toc-n">11</span><span class="toc-t">Email: campañas, contactos y secuencias</span><span class="toc-dots"></span><span class="toc-p">47</span></a></li><li><a href="#c12"><span class="toc-n">12</span><span class="toc-t">Caza de clientes</span><span class="toc-dots"></span><span class="toc-p">54</span></a></li></ol><h3 class="toc-part">Crecer</h3><ol class="toc-list"><li><a href="#c13"><span class="toc-n">13</span><span class="toc-t">Competencia</span><span class="toc-dots"></span><span class="toc-p">63</span></a></li><li><a href="#c14"><span class="toc-n">14</span><span class="toc-t">Piloto automático</span><span class="toc-dots"></span><span class="toc-p">65</span></a></li><li><a href="#c15"><span class="toc-n">15</span><span class="toc-t">Analítica</span><span class="toc-dots"></span><span class="toc-p">68</span></a></li></ol><h3 class="toc-part">Tu cuenta</h3><ol class="toc-list"><li><a href="#c16"><span class="toc-n">16</span><span class="toc-t">Integraciones</span><span class="toc-dots"></span><span class="toc-p">70</span></a></li><li><a href="#c17"><span class="toc-n">17</span><span class="toc-t">Equipo, ajustes y notificaciones</span><span class="toc-dots"></span><span class="toc-p">74</span></a></li><li><a href="#c18"><span class="toc-n">18</span><span class="toc-t">Créditos y planes</span><span class="toc-dots"></span><span class="toc-p">79</span></a></li><li><a href="#c19"><span class="toc-n">19</span><span class="toc-t">API y MCP para asistentes de IA</span><span class="toc-dots"></span><span class="toc-p">83</span></a></li></ol><h3 class="toc-part">Ayuda</h3><ol class="toc-list"><li><a href="#c20"><span class="toc-n">20</span><span class="toc-t">Preguntas frecuentes y solución de problemas</span><span class="toc-dots"></span><span class="toc-p">86</span></a></li><li><a href="#c21"><span class="toc-n">21</span><span class="toc-t">Glosario</span><span class="toc-dots"></span><span class="toc-p">89</span></a></li><li><a href="#c22"><span class="toc-n">22</span><span class="toc-t">Para el administrador: claves y servicios</span><span class="toc-dots"></span><span class="toc-p">91</span></a></li></ol></div>
+  <div class="howto">
+    <h2>Cómo leer este manual</h2>
+    <div class="item"><div class="ico" style="background:var(--amber)">1</div><div><b>Capturas con números.</b> Cada número sobre una pantalla tiene su explicación justo debajo, con el mismo número.</div></div>
+    <div class="item"><div class="ico" style="background:var(--honey)">01</div><div><b>Pasos numerados.</b> Síguelos en orden. Los nombres de botones y pantallas aparecen <span class="ui">así</span>, tal como los ves en la app.</div></div>
+    <div class="item"><div class="ico" style="background:var(--leaf-tint);color:var(--leaf)">✓</div><div><b>Consejo.</b> Un atajo o una buena práctica.</div></div>
+    <div class="item"><div class="ico" style="background:var(--ember-tint);color:var(--ember)">!</div><div><b>Importante.</b> Algo que conviene saber antes de seguir: costes, límites o lo que no se puede deshacer.</div></div>
+    <div class="item"><div class="ico" style="background:var(--honey-tint);border:1.3px dashed var(--espresso)">⚙</div><div><b>Necesita configuración.</b> La función existe, pero quien administra el servidor de JAGU tiene que activar una clave o servicio. Hasta entonces, la app te lo dice y no cobra nada.</div></div>
+    <div class="item"><div class="ico" style="background:var(--sand);font-family:var(--mono);font-size:6.5pt">/app</div><div><b>Rutas.</b> Encima de cada captura ves la dirección de esa pantalla, por ejemplo <code>/app/studio</code>. Los ejemplos usan una marca ficticia: <b>Panadería Candela</b>, en València.</div></div>
+  </div>
+</section>
+
+<!-- ============ 01 QUÉ ES ============ -->
+<section class="ch" id="c01" style="page:c01"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 01</span><span class="op-part">Primeros pasos</span></div><div class="op-num">01</div><img class="op-pose" src="img/operador-ok-honey.jpg" alt=""><h1 class="op-title">Qué es JAGU y cómo funciona</h1>
+  <div class="op-body">
+    <p class="lead">JAGU es tu equipo de marketing dentro de una app. Le das tu web (o tus datos), aprende tu marca y te prepara el plan, las piezas y las publicaciones. Tú decides qué sale.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>El ciclo completo, en siete pasos</li><li>El mapa de la app: dónde está cada cosa</li><li>Marcas, espacios de trabajo y créditos</li><li>Qué hace JAGU solo y qué espera tu «sí»</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">La idea</span>Tú atiendes tu negocio. Jagu sale a cazar clientes.</h2>
+  <p class="lead2">JAGU lee tu web, redacta el perfil de tu marca y, con un objetivo, arma una estrategia y un calendario de cuatro semanas. Después crea anuncios, publicaciones, carruseles, videos cortos, emails y artículos con tu logo, tus colores y tu tono. Nada sale sin tu aprobación.</p>
+
+  <h2><span class="eyebrow">El ciclo</span>De tu web a tus resultados</h2>
+  <div class="cycle">
+    <div class="st"><div class="dot">1</div><div class="nm">Web</div><div class="wh">Configura tu marca</div></div>
+    <div class="st"><div class="dot">2</div><div class="nm">Marca</div><div class="wh">Marca · ADN</div></div>
+    <div class="st"><div class="dot">3</div><div class="nm">Plan</div><div class="wh">Calendario · Estrategia</div></div>
+    <div class="st"><div class="dot">4</div><div class="nm">Contenido</div><div class="wh">Estudio · Chat</div></div>
+    <div class="st"><div class="dot">5</div><div class="nm">Aprobación</div><div class="wh">Biblioteca · Piloto</div></div>
+    <div class="st"><div class="dot">6</div><div class="nm">Publicación</div><div class="wh">Redes · Anuncios · SEO · Email</div></div>
+    <div class="st"><div class="dot">7</div><div class="nm">Resultados</div><div class="wh">Analítica · Informe</div></div>
+  </div>
+  <ol class="steps">
+    <li><b>Web.</b> Pegas la dirección de tu web y JAGU lee hasta 12 páginas públicas. Si no tienes web, rellenas los datos a mano (capítulo 3).</li>
+    <li><b>Marca.</b> Revisas el «ADN de marca»: nombre, eslogan, públicos, propuestas de valor, voz, colores, logo y productos. Cada dato muestra de qué página salió.</li>
+    <li><b>Plan.</b> Eliges un objetivo y los canales. JAGU crea una estrategia y un calendario de cuatro semanas con fechas especiales (2 créditos).</li>
+    <li><b>Contenido.</b> Creas cada pieza desde el calendario, el <span class="ui">Estudio</span> o el <span class="ui">Chat</span>. Siempre ves el coste en créditos antes de confirmar.</li>
+    <li><b>Aprobación.</b> Todo llega a la <span class="ui">Biblioteca</span> como borrador. Lo cambias con tus palabras, lo apruebas o lo rechazas.</li>
+    <li><b>Publicación.</b> Lo aprobado se publica o se programa en tus redes, tu web, tu lista de email o tus campañas de anuncios.</li>
+    <li><b>Resultados.</b> <span class="ui">Analítica</span> te dice qué funcionó, por red, por campaña y por pieza. Cada lunes recibes un informe semanal con ideas.</li>
+  </ol>
+
+  <h2><span class="eyebrow">Orientación</span>El mapa de la app</h2>
+  <p>El menú de la izquierda agrupa las pantallas así. Arriba del menú eliges el <b>espacio de trabajo</b> y la <b>marca</b> con la que trabajas.</p>
+  <div class="map">
+    <div class="grp"><h4>Principal</h4><div>Inicio<span>/app</span></div><div>Chat<span>/app/chat</span></div><div>Estudio<span>/app/studio</span></div><div>Biblioteca<span>/app/library</span></div><div>Calendario<span>/app/calendar</span></div></div>
+    <div class="grp"><h4>Canales</h4><div>Redes sociales<span>/app/socials</span></div><div>Anuncios<span>/app/ads</span></div><div>SEO<span>/app/seo</span></div><div>Email<span>/app/email</span></div></div>
+    <div class="grp"><h4>Crecer</h4><div>Caza de clientes<span>/app/hunt</span></div><div>Competencia<span>/app/competitors</span></div><div>Piloto automático<span>/app/autopilot</span></div><div>Analítica<span>/app/analytics</span></div></div>
+    <div class="grp"><h4>Ajustes</h4><div>Marca<span>/app/brand</span></div><div>Integraciones<span>/app/integrations</span></div><div>Equipo<span>/app/team</span></div><div>Facturación y créditos<span>/app/billing</span></div><div>Cuenta<span>/app/settings</span></div></div>
+  </div>
+
+  <figure class="shot" data-fig="dashboard"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app</div><div class="pic" style="aspect-ratio:1900/1463"><img src="fig/dashboard.jpg" alt=""><span class="cm" style="left:88.80%;top:6.21%">1</span><span class="cm" style="left:2.27%;top:14.14%">2</span><span class="cm" style="left:2.27%;top:29.62%">3</span><span class="cm" style="left:65.06%;top:29.62%">4</span><span class="cm" style="left:67.38%;top:48.08%">5</span><span class="cm" style="left:2.27%;top:62.29%">6</span></div></div>
+    <figcaption><b>Inicio</b>La pantalla de inicio de Panadería Candela.</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Crear</span> lleva directo al Estudio.</li>
+      <li><span class="ui">Primeros pasos</span>: lo que te falta por hacer, tachado cuando ya está hecho.</li>
+      <li><span class="ui">Créditos</span> disponibles y cuándo caducan los próximos.</li>
+      <li><span class="ui">Pendiente de tu aprobación</span>: borradores y propuestas que esperan tu «sí».</li>
+      <li><span class="ui">Informe semanal</span>: el resumen de cada lunes (o pídelo con <span class="ui">Generar el informe de la semana pasada</span>).</li>
+      <li><span class="ui">Próximas dos semanas</span>: lo que está planificado o programado.</li>
+    </ol>
+  </figure>
+
+  <h2><span class="eyebrow">Conceptos</span>Tres palabras que verás en todas partes</h2>
+  <ul class="dots">
+    <li><b>Espacio de trabajo.</b> Tu empresa o agencia. Tiene el plan, los créditos, el equipo y la facturación. Puedes tener varios (por ejemplo, uno por cliente).</li>
+    <li><b>Marca.</b> Vive dentro del espacio de trabajo. Cada marca tiene su ADN, sus productos, su calendario, su contenido y sus propias cuentas conectadas. El número de marcas depende del plan.</li>
+    <li><b>Créditos.</b> La unidad con la que pagas lo que JAGU crea. Cada tipo de pieza tiene un coste fijo que ves antes de confirmar. Leer tu web y conversar en el chat no cuestan créditos (capítulo 18).</li>
+  </ul>
+  <div class="note warn"><p><b>Nada se publica ni se gasta sin tu permiso.</b> Todo lo que gasta créditos, publica o gasta dinero en anuncios te pide confirmación. El <span class="ui">Piloto automático</span> solo actúa por su cuenta en lo que tú permitas (capítulo 14).</p></div>
+</section>
+
+<!-- ============ 02 EMPEZAR ============ -->
+<section class="ch" id="c02" style="page:c02"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 02</span><span class="op-part">Primeros pasos</span></div><div class="op-num">02</div><img class="op-pose wide" src="img/asoma-honey.jpg" alt=""><h1 class="op-title">Empezar sin registro</h1><div class="op-route">/signup?lang=es</div>
+  <div class="op-body">
+    <p class="lead">Puedes usar JAGU al momento, sin crear cuenta. Tu trabajo se guarda en tu navegador. Cuando quieras conservarlo y entrar desde otro dispositivo, guardas tu cuenta con un email y una contraseña.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Entrar como invitado</li><li>Guardar tu cuenta</li><li>Volver a entrar con tu cuenta guardada</li><li>Cambiar el idioma de la app</li><li>Qué no puede hacer un invitado</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Modo invitado</span>Entrar sin registrarte</h2>
+  <ol class="steps">
+    <li>Abre <code>jagu.vercel.app</code> y pulsa <span class="ui">Empezar gratis</span> o <span class="ui">Probar gratis</span>. Si escribes la dirección de tu web en el formulario de la portada, llegará ya rellenada.</li>
+    <li>JAGU abre la app directamente en <span class="ui">Configura tu marca</span>, en el idioma de la web pública. No te pide email ni contraseña.</li>
+    <li>Arriba a la derecha verás tus créditos (el plan gratis empieza con <b>5 créditos</b>) y el menú <span class="ui">Invitado</span>.</li>
+  </ol>
+  <figure class="shot" data-fig="guest"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/onboarding</div><div class="pic" style="aspect-ratio:1900/643"><img src="fig/guest.jpg" alt=""><span class="cm" style="left:73.33%;top:21.61%">1</span><span class="cm" style="left:85.75%;top:21.61%">2</span><span class="cm" style="left:75.91%;top:7.14%">3</span><span class="cm" style="left:87.80%;top:7.14%">4</span></div></div>
+    <figcaption><b>Invitado</b>Así se ve la app cuando entras sin cuenta.</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Guarda tu cuenta</span>: conviertes al invitado en una cuenta con email y contraseña.</li>
+      <li><span class="ui">Ya guardé mi cuenta</span>: abre el inicio de sesión de cuentas guardadas.</li>
+      <li>Créditos disponibles y tu plan (<span class="ui">Gratis</span>).</li>
+      <li>Tu menú: idioma de la app y <span class="ui">Ajustes de la cuenta</span>.</li>
+    </ol>
+  </figure>
+  <div class="note warn"><p><b>Como invitado, tu trabajo vive en este navegador.</b> La sesión dura 90 días y se renueva cada vez que entras. Si borras las cookies o cambias de navegador antes de guardar tu cuenta, pierdes el acceso a ese espacio de trabajo.</p></div>
+
+  <h2><span class="eyebrow">Paso clave</span>Guardar tu cuenta</h2>
+  <figure class="shot side" data-fig="save" style="--w:78mm"><div class="frame" style="max-width:133.1mm"><div class="bar"><span class="host">jagu.vercel.app</span>/auth/save</div><div class="pic" style="aspect-ratio:892/1340"><img src="fig/save.jpg" alt=""><span class="cm" style="left:46.80%;top:37.42%">1</span><span class="cm" style="left:46.80%;top:49.03%">2</span><span class="cm" style="left:46.80%;top:63.66%">3</span><span class="cm" style="left:46.80%;top:75.05%">4</span><span class="cm" style="left:34.02%;top:85.81%">5</span><span class="cm" style="left:36.37%;top:92.58%">6</span></div></div>
+    <figcaption><b>Guarda tu cuenta</b>Ruta /auth/save</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Tu nombre</span>. Aparece en el equipo y firma los primeros mensajes de la Caza de clientes.</li>
+      <li><span class="ui">Nombre del espacio de trabajo</span>: tu empresa o agencia.</li>
+      <li><span class="ui">Email</span> con el que entrarás.</li>
+      <li><span class="ui">Contraseña</span>: al menos 10 caracteres.</li>
+      <li>Pulsa <span class="ui">Guarda tu cuenta</span>. Conservas todo lo que has creado.</li>
+      <li>¿Ya la guardaste en otro momento? <span class="ui">Ya guardé mi cuenta: iniciar sesión</span>.</li>
+    </ol>
+  </figure>
+  <ol class="steps">
+    <li>Pulsa <span class="ui">Guarda tu cuenta</span> en la franja superior (o en <span class="ui">Cuenta</span>).</li>
+    <li>Rellena los cuatro campos y confirma. Seguirás en el mismo espacio de trabajo, con tus marcas, contenido y créditos.</li>
+    <li>Si prefieres seguir sin cuenta, pulsa <span class="ui">Ahora no</span>.</li>
+  </ol>
+
+  <h2><span class="eyebrow">Volver</span>Entrar con tu cuenta guardada</h2>
+  <figure class="shot side" data-fig="login" style="--w:72mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/login?account=1</div><div class="pic" style="aspect-ratio:860/800"><img src="fig/login.jpg" alt=""><span class="cm" style="left:46.80%;top:44.12%">1</span><span class="cm" style="left:46.80%;top:64.00%">2</span><span class="cm" style="left:36.57%;top:76.50%">3</span><span class="cm" style="left:4.47%;top:87.75%">4</span><span class="cm" style="left:57.85%;top:87.75%">5</span></div></div>
+    <figcaption><b>Iniciar sesión</b>Ruta /login?account=1</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Email</span> de tu cuenta guardada.</li>
+      <li><span class="ui">Contraseña</span>.</li>
+      <li><span class="ui">Iniciar sesión</span>.</li>
+      <li><span class="ui">¿Olvidaste tu contraseña?</span> te envía un enlace para crear otra.</li>
+      <li><span class="ui">Continuar sin cuenta</span> vuelve al modo invitado.</li>
+    </ol>
+  </figure>
+  <p>La web pública no tiene botón de «Entrar». Para volver a tu cuenta guardada, abre directamente <code>jagu.vercel.app/login?account=1</code> o pulsa <span class="ui">Ya guardé mi cuenta</span> en la franja de invitado. Si inicias sesión desde una sesión de invitado, el navegador pasa a tu cuenta guardada; el espacio del invitado se queda como estaba.</p>
+  <div class="note setup"><p>El email para restablecer la contraseña y las invitaciones al equipo necesita un servicio de envío (<code>RESEND_API_KEY</code> y <code>MAIL_FROM</code>). Sin él, la app avisa de que el envío de emails no está configurado.</p></div>
+
+  <h2><span class="eyebrow">Idioma</span>Cambiar el idioma de la app</h2>
+  <figure class="shot side" data-fig="usermenu" style="--w:70mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app</div><div class="pic" style="aspect-ratio:560/420"><img src="fig/usermenu.jpg" alt=""><span class="cm" style="left:45.01%;top:64.76%">1</span><span class="cm" style="left:4.48%;top:84.52%">2</span><span class="cm" style="left:1.80%;top:13.57%">3</span></div></div>
+    <figcaption><b>Tu cuenta</b>Menú de usuario, arriba a la derecha</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Idioma</span>: elige uno de los 10 idiomas de la app y la app se recarga en él.</li>
+      <li><span class="ui">Ajustes de la cuenta</span>: también allí está <span class="ui">Idioma de la aplicación</span>.</li>
+      <li>Tus créditos y tu plan, siempre a la vista.</li>
+    </ol>
+  </figure>
+  <p>Hay dos idiomas distintos y no se pisan:</p>
+  <ul class="dots">
+    <li><b>Idioma de la aplicación</b>: menús, mensajes y emails de JAGU. Español, English, Português, Français, Deutsch, Svenska, Norsk, العربية, 中文 y 日本語.</li>
+    <li><b>Idioma del contenido</b>: en el que se escriben tus piezas. Se elige en cada marca, incluso con su variante regional (por ejemplo, Español de España o de México).</li>
+  </ul>
+
+  <h2><span class="eyebrow">Límites</span>Qué necesita una cuenta guardada</h2>
+  <p>Un invitado puede crear marcas, contenido, planes y cazas. Para estas acciones, JAGU te pide primero guardar tu cuenta (verás <span class="ui">Primero guarda tu cuenta</span>):</p>
+  <ul class="dots">
+    <li>Invitar a personas a tu equipo.</li>
+    <li>Cambiar la contraseña.</li>
+    <li>Comprar o cambiar de plan, comprar créditos o abrir el portal de facturación.</li>
+    <li>Activar el gasto real en anuncios.</li>
+    <li>Crear claves de API.</li>
+  </ul>
+  <div class="note tip"><p>Hoy solo se pueden abrir unas pocas sesiones de invitado por red y día. Si ves <span class="ui">Ahora mismo no podemos abrir una nueva sesión de invitado</span>, vuelve a intentarlo mañana o inicia sesión con tu cuenta guardada.</p></div>
+</section>
+
+<!-- ============ 03 MARCA ============ -->
+<section class="ch" id="c03" style="page:c03"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 03</span><span class="op-part">Primeros pasos</span></div><div class="op-num">03</div><img class="op-pose" src="img/lupa-honey.jpg" alt=""><h1 class="op-title">Configurar tu marca</h1><div class="op-route">/app/onboarding · /app/brand</div>
+  <div class="op-body">
+    <p class="lead">Tu marca es la base de todo: de ella salen los textos, los colores, las fotos y el tono de cada pieza. Puedes crearla desde tu web en unos minutos o escribirla a mano.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Analizar tu web</li><li>Configurar la marca a mano, sin web</li><li>Revisar el ADN de marca: fuentes y confianza</li><li>Logo, imágenes y productos</li><li>Zona horaria, idioma y borrar una marca</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Paso 1 de 4</span>Web: empieza desde tu web o a mano</h2>
+  <figure class="shot" data-fig="onbweb"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/onboarding</div><div class="pic" style="aspect-ratio:1900/810"><img src="fig/onbweb.jpg" alt=""><span class="cm" style="left:46.75%;top:40.28%">1</span><span class="cm" style="left:46.75%;top:59.43%">2</span><span class="cm" style="left:46.75%;top:74.33%">3</span><span class="cm" style="left:3.48%;top:88.23%">4</span><span class="cm" style="left:15.80%;top:88.23%">5</span></div></div>
+    <figcaption><b>Configura tu marca</b>Primer paso de la configuración inicial</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Web</span>: la dirección de tu web (por ejemplo, <code>tumarca.com</code>).</li>
+      <li><span class="ui">Nombre de la marca (opcional)</span>.</li>
+      <li><span class="ui">Idioma del contenido</span>: <span class="ui">Detectar desde mi web</span> o uno fijo. Un análisis nunca cambia el que elijas.</li>
+      <li><span class="ui">Analizar mi web</span>: lee hasta 12 páginas públicas.</li>
+      <li><span class="ui">No tengo web: configurar a mano</span>.</li>
+    </ol>
+  </figure>
+  <h3>Con web: análisis automático</h3>
+  <ol class="steps">
+    <li>Escribe la dirección de tu web y, si quieres, el nombre de la marca.</li>
+    <li>Elige el <span class="ui">Idioma del contenido</span> o deja <span class="ui">Detectar desde mi web</span>.</li>
+    <li>Pulsa <span class="ui">Analizar mi web</span>. Verás <span class="ui">Extrayendo tu marca…</span> mientras JAGU lee las páginas. Leer la web no cuesta créditos.</li>
+    <li>Al terminar pasas a <span class="ui">Revisar marca</span>.</li>
+  </ol>
+  <div class="note tip"><p>Si el análisis no puede leer tu web (por ejemplo, porque está caída), JAGU te lo dice y puedes completar la marca a mano en la misma pantalla.</p></div>
+  <h3>Sin web: configurar a mano</h3>
+  <ol class="steps">
+    <li>Escribe el nombre de la marca y elige el idioma del contenido (en el ejemplo, <b>Español (España)</b>).</li>
+    <li>Pulsa <span class="ui">No tengo web: configurar a mano</span>. Pasas directamente a <span class="ui">Revisar marca</span> con los campos vacíos.</li>
+    <li>Rellena cada campo y pulsa su <span class="ui">Guardar</span>. Más abajo tienes un ejemplo completo.</li>
+  </ol>
+
+  <h2><span class="eyebrow">Paso 2 de 4</span>Revisar marca: tu ADN de marca</h2>
+  <p>Cada campo es una tarjeta. Arriba a la derecha de cada una verás su estado:</p>
+  <ul class="dots">
+    <li><span class="pill ok">85 % de confianza</span> lo encontró JAGU en tu web; debajo aparece <span class="ui">Fuente:</span> con la página exacta.</li>
+    <li><span class="pill">editado por ti</span> lo escribiste o cambiaste tú. Tus cambios mandan: un nuevo análisis no los pisa.</li>
+    <li><span class="pill warn">no encontrado — añádelo</span> no está en la web: escríbelo tú.</li>
+  </ul>
+  <figure class="shot" data-fig="review"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/onboarding</div><div class="pic" style="aspect-ratio:1900/1887"><img src="fig/review.jpg" alt=""><span class="cm" style="left:1.91%;top:21.65%">1</span><span class="cm" style="left:9.75%;top:21.54%">2</span><span class="cm" style="left:46.80%;top:37.91%">3</span><span class="cm" style="left:84.06%;top:34.62%">4</span><span class="cm" style="left:3.22%;top:43.74%">5</span><span class="cm" style="left:11.06%;top:43.74%">6</span></div></div>
+    <figcaption><b>Revisar marca</b>ADN de marca de Panadería Candela, rellenado a mano</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Logo</span>: súbelo con <span class="ui">Subir logo</span> o <span class="ui">Reemplazar logo</span>.</li>
+      <li>…o pega la URL de una imagen y pulsa <span class="ui">Usar URL</span>.</li>
+      <li>Cada campo se edita en su caja.</li>
+      <li>Estado del dato: aquí, <span class="ui">editado por ti</span>.</li>
+      <li><span class="ui">Guardar</span> guarda solo ese campo.</li>
+      <li><span class="ui">Usar el valor del sitio web</span> descarta tu cambio y vuelve al dato encontrado.</li>
+    </ol>
+  </figure>
+  <h3>Qué poner en cada campo</h3>
+  <table class="tbl">
+    <thead><tr><th>Campo</th><th>Qué es</th><th>Ejemplo (Panadería Candela)</th></tr></thead>
+    <tbody>
+      <tr><td>Nombre de la empresa</td><td>Cómo te llaman tus clientes.</td><td>Panadería Candela</td></tr>
+      <tr><td>Eslogan</td><td>Tu frase corta.</td><td>Pan de masa madre, horneado cada mañana en Ruzafa</td></tr>
+      <tr><td>Descripción</td><td>Qué haces, dónde y para quién.</td><td>Obrador de barrio en Ruzafa (València)…</td></tr>
+      <tr><td>Sector</td><td>Tu actividad.</td><td>Panadería artesana y obrador</td></tr>
+      <tr><td>Públicos</td><td>Uno por línea.</td><td>Vecinos de Ruzafa · Cafeterías y hoteles</td></tr>
+      <tr><td>Propuestas de valor</td><td>Por qué elegirte. Uno por línea.</td><td>Masa madre propia y 48 horas de fermentación</td></tr>
+      <tr><td>Voz (adjetivos)</td><td>Cómo hablas. Uno por línea.</td><td>cercana · artesana · honesta</td></tr>
+      <tr><td>Llamadas a la acción</td><td>Lo que pides al cliente. Uno por línea.</td><td>Reserva tu hogaza · Pide para tu cafetería</td></tr>
+      <tr><td>Colores de marca</td><td>Hexadecimales, separados por comas.</td><td><code>#7a3b16, #f3e4c8, #e39b3d</code></td></tr>
+      <tr><td>Tipografías</td><td>Uno por línea.</td><td>—</td></tr>
+      <tr><td>Idiomas</td><td>El primero es el idioma del contenido (p. ej., <code>es-ES</code>).</td><td>es-ES</td></tr>
+      <tr><td>Perfiles sociales</td><td>Enlaces, uno por línea.</td><td>instagram.com/…</td></tr>
+    </tbody>
+  </table>
+  <p>Cuando todo esté bien, pulsa <span class="ui">Todo bien: continuar</span>. Si analizaste una web, también tienes <span class="ui">Volver a analizar la web (conserva tus cambios)</span>.</p>
+
+  <h2><span class="eyebrow">Después</span>La pantalla Marca</h2>
+  <p>En <span class="ui">Marca</span> (menú Ajustes) tienes tres pestañas: <span class="ui">ADN de marca</span>, <span class="ui">Productos</span> y <span class="ui">Configuración</span>. Si la marca tiene web, arriba está <span class="ui">Volver a escanear el sitio</span>, que muestra el progreso de lectura y las páginas leídas.</p>
+  <h3>Logo e imágenes de tu web</h3>
+  <p>En <span class="ui">Imágenes de tu sitio web</span> verás las fotos encontradas. Se usan como fotografía real en tus creatividades. Con <span class="ui">Usar como logo</span> eliges el logo; con <span class="ui">Quitar</span> la descartas y no se vuelve a importar en el siguiente escaneo. Tu logo se conserva al volver a escanear.</p>
+
+  <h3>Productos</h3>
+  <figure class="shot" data-fig="products"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/brand</div><div class="pic" style="aspect-ratio:1900/1695"><img src="fig/products.jpg" alt=""><span class="cm" style="left:13.22%;top:10.92%">1</span><span class="cm" style="left:24.22%;top:23.87%">2</span><span class="cm" style="left:69.27%;top:31.88%">3</span><span class="cm" style="left:3.48%;top:48.08%">4</span><span class="cm" style="left:1.80%;top:87.83%">5</span><span class="cm" style="left:24.80%;top:95.08%">6</span></div></div>
+    <figcaption><b>Marca · Productos</b>Tres productos añadidos a mano, con foto importada</figcaption>
+    <ol class="legend">
+      <li>Pestaña <span class="ui">Productos (3)</span>.</li>
+      <li><span class="ui">Nombre</span> y <span class="ui">Precio</span> del producto.</li>
+      <li><span class="ui">URL de la imagen (se importa a tu biblioteca)</span>.</li>
+      <li><span class="ui">Añadir</span>.</li>
+      <li>Ficha del producto con su foto: el Estudio usará estas fotos reales.</li>
+      <li><span class="ui">Quitar</span>: un producto quitado no se vuelve a importar.</li>
+    </ol>
+  </figure>
+  <ol class="steps">
+    <li>Abre <span class="ui">Marca</span> › <span class="ui">Productos</span>.</li>
+    <li>En <span class="ui">Añadir producto</span>, rellena <span class="ui">Nombre</span>, <span class="ui">Precio</span>, <span class="ui">URL de la página del producto</span>, <span class="ui">URL de la imagen</span> y <span class="ui">Descripción</span>.</li>
+    <li>Pulsa <span class="ui">Añadir</span>. La imagen se copia a tu Biblioteca.</li>
+  </ol>
+  <p>Los productos encontrados en tu web muestran su confianza y la página donde aparecen (<span class="ui">Encontrado en</span>). Si tienes Shopify, puedes importar el catálogo automáticamente (capítulo 16).</p>
+
+  <h3>Configuración de la marca</h3>
+  <ul class="dots">
+    <li><span class="ui">Nombre</span> y <span class="ui">Sitio web</span>.</li>
+    <li><span class="ui">Zona horaria</span>: la programación la usa, incluidos los cambios de horario de verano. Para València, <code>Europe/Madrid</code>.</li>
+    <li><span class="ui">Idioma predeterminado del contenido</span>: un escaneo nunca lo cambia.</li>
+    <li><span class="ui">Eliminar marca</span>: desconecta las cuentas, cancela lo programado y borra el contenido. Para confirmar, escribe el nombre exacto de la marca.</li>
+  </ul>
+  <div class="note tip"><p><b>¿Más de una marca?</b> En el selector <span class="ui">Marca</span> del menú elige <span class="ui">+ Añadir marca…</span>. El número de marcas depende de tu plan (capítulo 18).</p></div>
+</section>
+
+<!-- ============ 04 PLAN ============ -->
+<section class="ch" id="c04" style="page:c04"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 04</span><span class="op-part">Primeros pasos</span></div><div class="op-num">04</div><img class="op-pose" src="img/operador-honey.jpg" alt=""><h1 class="op-title">Objetivo, estrategia y calendario</h1><div class="op-route">/app/calendar</div>
+  <div class="op-body">
+    <p class="lead">Con un objetivo, JAGU prepara un diagnóstico de tu marca, los pilares de contenido, las métricas a seguir y un calendario de cuatro semanas con las fechas especiales de ese periodo.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Elegir objetivo y canales</li><li>Leer tu estrategia</li><li>Usar el calendario: mover, omitir, añadir</li><li>Crear contenido desde el calendario, con su precio</li><li>Hacer un plan nuevo</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Paso 3 de 4</span>Objetivo</h2>
+  <figure class="shot" data-fig="goal"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/onboarding</div><div class="pic" style="aspect-ratio:1900/805"><img src="fig/goal.jpg" alt=""><span class="cm" style="left:48.22%;top:28.57%">1</span><span class="cm" style="left:46.75%;top:55.71%">2</span><span class="cm" style="left:2.27%;top:69.14%">3</span><span class="cm" style="left:2.27%;top:82.00%">4</span><span class="cm" style="left:3.54%;top:91.57%">5</span></div></div>
+    <figcaption><b>Objetivo</b>¿Qué debe conseguir tu marketing?</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Objetivo principal</span>: darte a conocer, llevar gente a tu web, conseguir contactos, vender productos, aumentar la interacción o lanzar algo nuevo.</li>
+      <li><span class="ui">¿Algo concreto? (opcional)</span>: tu meta en una frase.</li>
+      <li><span class="ui">Publicaciones por semana</span>.</li>
+      <li><span class="ui">Canales</span>: Instagram, Facebook, LinkedIn, TikTok, X, Pinterest, YouTube o Threads.</li>
+      <li><span class="ui">Crear mi estrategia · 2 créditos</span>.</li>
+    </ol>
+  </figure>
+  <ol class="steps">
+    <li>Marca tu <span class="ui">Objetivo principal</span>. En el ejemplo: <b>Vender productos</b>.</li>
+    <li>Si quieres, añade un detalle: «Que más cafeterías del barrio nos pidan pan cada mañana».</li>
+    <li>Mueve la barra de <span class="ui">Publicaciones por semana</span> y marca los <span class="ui">Canales</span>.</li>
+    <li>Pulsa <span class="ui">Crear mi estrategia · 2 créditos</span>. Verás <span class="ui">Preparando tu plan…</span>.</li>
+  </ol>
+
+  <h2><span class="eyebrow">Paso 4 de 4</span>Tu plan</h2>
+  <figure class="shot" data-fig="plan"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/onboarding</div><div class="pic" style="aspect-ratio:1900/1932"><img src="fig/plan.jpg" alt=""><span class="cm" style="left:1.80%;top:1.44%">1</span><span class="cm" style="left:2.27%;top:6.49%">2</span><span class="cm" style="left:2.33%;top:24.79%">3</span><span class="cm" style="left:2.27%;top:34.22%">4</span><span class="cm" style="left:2.27%;top:53.58%">5</span><span class="cm" style="left:2.27%;top:63.63%">6</span><span class="cm" style="left:81.06%;top:63.50%">7</span><span class="cm" style="left:2.27%;top:67.69%">8</span></div></div>
+    <figcaption><b>Plan</b>Resultado del paso 4 para Panadería Candela</figcaption>
+    <ol class="legend">
+      <li>Aviso de cómo se creó. Sin proveedor de IA, se usa el motor de plantillas con los datos de tu marca.</li>
+      <li><span class="ui">Auditoría</span>: <span class="ui">Fortalezas</span>, <span class="ui">Carencias</span> y <span class="ui">Oportunidades</span>.</li>
+      <li><span class="ui">Posicionamiento</span>.</li>
+      <li><span class="ui">Pilares de contenido</span>: los temas que se repiten.</li>
+      <li><span class="ui">Métricas a seguir</span>, con su meta.</li>
+      <li><span class="ui">Calendario de cuatro semanas</span>, con el número de piezas.</li>
+      <li><span class="ui">Estrategia completa</span> y <span class="ui">Abrir calendario</span>.</li>
+      <li><span class="pill warn">fecha</span>: pieza ligada a una fecha especial (aquí, Navidad).</li>
+    </ol>
+  </figure>
+  <p>Debajo tienes dos atajos: <span class="ui">Crear mi primera publicación</span> (abre el Estudio) y <span class="ui">Conectar canales</span> (abre Integraciones).</p>
+  <div class="note setup"><p>Con una clave de IA (<code>ANTHROPIC_API_KEY</code>), el diagnóstico y las ideas se redactan con Claude y son más ricos. Sin ella, todo funciona con el motor de plantillas de JAGU, que usa los datos de tu marca, y la app lo indica: <span class="ui">Creado con el motor de plantillas…</span></p></div>
+  <p>La estrategia completa siempre está en <span class="ui">Calendario</span> › <span class="ui">Estrategia</span>: diagnóstico, posicionamiento, pilares, <span class="ui">Plan por canal</span> (función y publicaciones por semana de cada red), métricas con su meta y <span class="ui">Fechas de este plan</span>.</p>
+
+  <h2><span class="eyebrow">Calendario</span>Tu mes de un vistazo</h2>
+  <figure class="shot" data-fig="calendar"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/calendar</div><div class="pic" style="aspect-ratio:1900/1296"><img src="fig/calendar.jpg" alt=""><span class="cm" style="left:1.80%;top:15.79%">1</span><span class="cm" style="left:10.75%;top:15.79%">2</span><span class="cm" style="left:43.69%;top:15.79%">3</span><span class="cm" style="left:40.17%;top:28.13%">4</span><span class="cm" style="left:51.96%;top:25.73%">5</span><span class="cm" style="left:21.54%;top:55.01%">6</span></div></div>
+    <figcaption><b>Calendario</b>Diciembre con el plan de 4 semanas</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Estrategia</span>: el plan completo.</li>
+      <li><span class="ui">Nuevo plan · 2 créditos</span>.</li>
+      <li><span class="ui">Mes anterior</span> / <span class="ui">Mes siguiente</span>.</li>
+      <li>Una pieza: red, título y estado (<span class="ui">planificada</span>).</li>
+      <li><span class="ui">+</span> añade una pieza ese día.</li>
+      <li><span class="pill warn">fecha</span>: fecha especial o temporada de ventas.</li>
+    </ol>
+  </figure>
+  <h3>Mover piezas</h3>
+  <ul class="dots">
+    <li>Arrastra una pieza a otro día. Verás <span class="ui">Movido al…</span>.</li>
+    <li>O selecciónala y pulsa <b>Alt + flechas</b>.</li>
+    <li>O ábrela y usa <span class="ui">Mover al día</span> › <span class="ui">Mover</span>.</li>
+  </ul>
+  <p>Las publicaciones programadas aparecen en su día según la zona horaria de la marca. Los estados de una pieza son: <span class="pill">planificada</span> <span class="pill">creando…</span> <span class="pill ok">creada</span> <span class="pill bad">fallida</span> <span class="pill">programada</span> <span class="pill ok">publicada</span> <span class="pill">omitida</span>.</p>
+
+  <h3>Crear contenido desde el calendario</h3>
+  <figure class="shot side" data-fig="calitem" style="--w:80mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/calendar</div><div class="pic" style="aspect-ratio:1280/1452"><img src="fig/calitem.jpg" alt=""><span class="cm" style="left:1.80%;top:23.00%">1</span><span class="cm" style="left:16.64%;top:57.58%">2</span><span class="cm" style="left:18.28%;top:67.98%">3</span><span class="cm" style="left:23.83%;top:82.78%">4</span><span class="cm" style="left:1.80%;top:87.88%">5</span><span class="cm" style="left:49.61%;top:93.11%">6</span></div></div>
+    <figcaption><b>Pieza planificada</b>Al pulsar una pieza</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Título</span> e <span class="ui">Idea</span>: edítalos y pulsa <span class="ui">Guardar</span>.</li>
+      <li><span class="ui">Omitir</span> la pieza (luego puedes <span class="ui">Restaurar</span>).</li>
+      <li><span class="ui">Mover al día</span>.</li>
+      <li><span class="ui">Tipo</span>: imagen, carrusel, video, publicación de texto, texto de anuncio, artículo o correo.</li>
+      <li>El precio, antes de crear: <span class="ui">Cuesta 2 créditos. Tienes 45.</span></li>
+      <li><span class="ui">Confirmar</span> o <span class="ui">Cambiar</span>.</li>
+    </ol>
+  </figure>
+  <ol class="steps">
+    <li>Pulsa la pieza en el calendario.</li>
+    <li>Revisa título, idea, canal y formato. Elige el <span class="ui">Tipo</span> (y la duración, si es video).</li>
+    <li>Pulsa <span class="ui">Crear este contenido · N créditos</span>. JAGU pregunta: <span class="ui">¿Gastar 2 créditos para crear esta imagen?</span></li>
+    <li>Pulsa <span class="ui">Confirmar</span>. La pieza pasa a <span class="pill">creando…</span> y luego a <span class="pill ok">creada</span>. Con <span class="ui">Abrir el contenido creado</span> llegas a la Biblioteca.</li>
+  </ol>
+  <div class="note warn"><p>Si no tienes créditos suficientes, verás <span class="ui">No tienes créditos suficientes.</span> y no se crea nada. Si la creación falla, los créditos vuelven a tu saldo.</p></div>
+
+  <h3>Hacer un plan nuevo</h3>
+  <p>Pulsa <span class="ui">Nuevo plan · 2 créditos</span>, elige objetivo, detalle, publicaciones por semana y canales, y confirma con <span class="ui">Crear nuevo plan</span>. El nuevo plan empieza hoy y cubre cuatro semanas. <b>Las piezas que ya creaste, programaste u omitiste se quedan como están</b>; solo se reemplazan las planificadas.</p>
+</section>
+
+<!-- ============ 05 ESTUDIO ============ -->
+<section class="ch" id="c05" style="page:c05"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 05</span><span class="op-part">Crear</span></div><div class="op-num">05</div><img class="op-pose" src="img/selfie-honey.jpg" alt=""><h1 class="op-title">Estudio: crea tu contenido</h1><div class="op-route">/app/studio</div>
+  <div class="op-body">
+    <p class="lead">El Estudio crea creatividades fieles a tu marca: anuncios estáticos, carruseles, videos cortos, textos, correos y artículos. Ves el coste en créditos antes de que se ejecute nada.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Los tipos de pieza</li><li>Fotos de referencia y clips propios</li><li>Formatos, plataforma e idioma</li><li>Coste y confirmación</li><li>Si algo falla</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">La pantalla</span>Cómo está organizado el Estudio</h2>
+  <figure class="shot" data-fig="studio"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/studio</div><div class="pic" style="aspect-ratio:1900/1439"><img src="fig/studio.jpg" alt=""><span class="cm" style="left:3.59%;top:17.81%">1</span><span class="cm" style="left:3.33%;top:23.96%">2</span><span class="cm" style="left:3.27%;top:37.30%">3</span><span class="cm" style="left:18.01%;top:51.20%">4</span><span class="cm" style="left:2.22%;top:61.26%">5</span><span class="cm" style="left:9.85%;top:71.81%">6</span><span class="cm" style="left:26.22%;top:71.81%">7</span><span class="cm" style="left:20.01%;top:81.71%">8</span><span class="cm" style="left:3.48%;top:90.89%">9</span><span class="cm" style="left:38.85%;top:31.71%">10</span></div></div>
+    <figcaption><b>Estudio</b>Dos variantes de un anuncio estático con la foto real del producto</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Qué quieres crear</span>: el tipo de pieza.</li>
+      <li><span class="ui">Requiere configuración</span>: el video con presentador necesita un proveedor.</li>
+      <li><span class="ui">Indicaciones</span>: de qué trata (oferta, enfoque, temporada…).</li>
+      <li><span class="ui">Producto (usa sus fotos reales)</span>.</li>
+      <li><span class="ui">Fotos de referencia</span> de tu Biblioteca, en orden.</li>
+      <li><span class="ui">Variantes</span>: cuántas versiones (1 a 6).</li>
+      <li><span class="ui">Relación de aspecto</span>: 1:1, 4:5, 9:16, 16:9, 1.91:1, 2:3.</li>
+      <li><span class="ui">Idioma</span>: <span class="ui">El de la marca</span> u otro.</li>
+      <li><span class="ui">Generar · N créditos</span> y cuántos tienes disponibles.</li>
+      <li><span class="ui">Resultados</span>: aparecen aquí y en la Biblioteca.</li>
+    </ol>
+  </figure>
+
+  <h2><span class="eyebrow">Tipos</span>Qué puedes crear</h2>
+  <table class="tbl">
+    <thead><tr><th>En «Qué quieres crear»</th><th>Para qué sirve</th><th>Opciones propias</th><th class="num">Créditos</th></tr></thead>
+    <tbody>
+      <tr><td>Anuncio estático / imagen</td><td>Anuncios y publicaciones con imagen.</td><td>Producto, fotos, relación de aspecto</td><td class="num">2</td></tr>
+      <tr><td>Carrusel</td><td>Varias diapositivas que se deslizan.</td><td>Diapositivas (2 a 10), productos</td><td class="num">4</td></tr>
+      <tr><td>Video corto (fotos y tus clips)</td><td>Reels, TikTok, Shorts.</td><td>Duración (5 a 60 s), clips propios</td><td class="num">17 / 10 s</td></tr>
+      <tr><td>Video con presentador (UGC)</td><td>Una persona presenta tu producto.</td><td>Presentador, voz, guion</td><td class="num">17 / 10 s</td></tr>
+      <tr><td>Texto de anuncio</td><td>Título, texto y llamada a la acción.</td><td>—</td><td class="num">1</td></tr>
+      <tr><td>Texto para redes sociales</td><td>Texto y hashtags de una publicación.</td><td>Plataforma</td><td class="num">1</td></tr>
+      <tr><td>Correo</td><td>Boletín, promoción, bienvenida, anuncio o paso de secuencia.</td><td>Tipo de correo</td><td class="num">1</td></tr>
+      <tr><td>Artículo SEO</td><td>Artículo completo para tu web.</td><td>Palabra clave objetivo</td><td class="num">3</td></tr>
+    </tbody>
+  </table>
+  <p>El coste es <b>por variante</b>: dos imágenes cuestan 4 créditos. En video, el precio se calcula por cada 10 segundos y se redondea hacia arriba: 10 s cuestan 17; 15 s, 26; 30 s, 51.</p>
+  <div class="note setup"><p><b>Video con presentador (UGC).</b> Necesita un proveedor de actores y voces con licencia (<code>UGC_PROVIDER_URL</code> y <code>UGC_PROVIDER_API_KEY</code>), conectado por quien administra JAGU. Hasta entonces aparece como <span class="ui">Video con presentador (UGC) — requiere configuración</span>, no se puede elegir y no se cobra nada. En el plan Gratis solo están los videos de plantilla.</p></div>
+
+  <h2><span class="eyebrow">Paso a paso</span>Crear una pieza</h2>
+  <ol class="steps">
+    <li>Abre <span class="ui">Estudio</span> (o pulsa <span class="ui">Crear</span> en Inicio o en la Biblioteca).</li>
+    <li>Elige el tipo en <span class="ui">Qué quieres crear</span>.</li>
+    <li>Escribe las <span class="ui">Indicaciones</span>. Ejemplo: «Hogaza de masa madre recién salida del horno. Reserva la tuya para el fin de semana.»</li>
+    <li>Elige un <span class="ui">Producto</span> para usar sus fotos reales, o marca <span class="ui">Fotos de referencia</span> en el orden en que quieras usarlas.</li>
+    <li>Ajusta <span class="ui">Variantes</span>, <span class="ui">Relación de aspecto</span>, <span class="ui">Plataforma</span> e <span class="ui">Idioma</span>.</li>
+    <li>Opcional: abre <span class="ui">Más opciones</span> y añade <span class="ui">Enfoques creativos (uno por línea)</span> —por ejemplo «Centrado en beneficios» o «Prueba social»— y un <span class="ui">Público</span>.</li>
+    <li>Pulsa <span class="ui">Generar · N créditos</span> y confirma.</li>
+  </ol>
+  <figure class="shot narrow" data-fig="studioconf" style="--w:110mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/studio</div><div class="pic" style="aspect-ratio:850/187"><img src="fig/studioconf.jpg" alt=""><span class="cm" style="left:1.80%;top:35.38%">1</span><span class="cm" style="left:37.62%;top:35.38%">2</span><span class="cm" style="left:62.80%;top:35.38%">3</span></div></div>
+    <figcaption><b>Confirmar gasto</b>Nada se ejecuta hasta que confirmas</figcaption>
+    <ol class="legend"><li>La pregunta con el coste exacto.</li><li><span class="ui">Confirmar</span> reserva los créditos y empieza.</li><li><span class="ui">Cancelar</span> no gasta nada.</li></ol>
+  </figure>
+
+  <h2><span class="eyebrow">Material propio</span>Fotos de referencia y clips en video</h2>
+  <figure class="shot side" data-fig="video" style="--w:86mm"><div class="frame" style="max-width:171.6mm"><div class="bar"><span class="host">jagu.vercel.app</span>/app/studio</div><div class="pic" style="aspect-ratio:828/965"><img src="fig/video.jpg" alt=""><span class="cm" style="left:40.04%;top:6.72%">1</span><span class="cm" style="left:23.37%;top:75.52%">2</span><span class="cm" style="left:5.25%;top:92.99%">3</span></div></div>
+    <figcaption><b>Video corto</b>Opciones del video</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Fotos y clips de referencia</span>: los clips se usan como metraje real, en el orden que marques.</li>
+      <li><span class="ui">Duración (segundos)</span>: de 5 a 60.</li>
+      <li>El precio se actualiza solo: 2 variantes de 10 s = 34 créditos.</li>
+    </ol>
+  </figure>
+  <ul class="dots">
+    <li><b>Fotos.</b> El selector muestra tu Biblioteca. Pulsa una foto para usarla; el número indica el orden. <span class="ui">Borrar selección</span> empieza de nuevo.</li>
+    <li><b>Carrusel.</b> Una foto por diapositiva, en el orden elegido. Con <span class="ui">Productos</span>, cada diapositiva muestra un producto distinto.</li>
+    <li><b>Clips.</b> Sube tus videos a la Biblioteca (<span class="ui">Subir</span>) y márcalos en el video corto. Formatos: MP4, MOV o WebM, hasta 200 MB. Imágenes: PNG, JPEG, WebP o GIF, hasta 20 MB.</li>
+  </ul>
+  <div class="note tip"><p><b>Idioma del contenido.</b> Por defecto se usa <span class="ui">El de la marca</span>. Si eliges otro idioma, solo afecta a esta pieza; tu marca no cambia.</p></div>
+
+  <h2><span class="eyebrow">Resultados</span>Si algo falla, recuperas tus créditos</h2>
+  <p>Mientras se crea, verás el estado (<span class="pill">en cola</span>, <span class="pill">en curso</span>) con una barra de progreso y el botón <span class="ui">Cancelar</span>. Al terminar, cada resultado aparece con su estado y un enlace <span class="ui">Abrir</span> a la Biblioteca.</p>
+  <ul class="dots">
+    <li>Si falla: <span class="ui">… — se devolvieron los créditos.</span></li>
+    <li>Si cancelas: <span class="ui">Cancelado — se devolvieron los créditos.</span></li>
+  </ul>
+  <div class="note setup"><p>Sin clave de IA, los textos usan el motor de plantillas de JAGU con los datos de tu marca, y las imágenes se componen con tus fotos, tu logo y tus colores. En la ficha de cada pieza, <span class="ui">Cómo se produjo</span> indica el método (por ejemplo, <code>builtin-template+brand-renderer</code>).</p></div>
+</section>
+
+<!-- ============ 06 BIBLIOTECA ============ -->
+<section class="ch" id="c06" style="page:c06"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 06</span><span class="op-part">Crear</span></div><div class="op-num">06</div><img class="op-pose" src="img/operador-ok-honey.jpg" alt=""><h1 class="op-title">Biblioteca: revisa, cambia y aprueba</h1><div class="op-route">/app/library</div>
+  <div class="op-body">
+    <p class="lead">Todo lo que generas o subes llega a la Biblioteca. Aquí lo revisas, lo cambias con tus palabras, lo apruebas o lo rechazas, y lo descargas en el formato que necesites.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Buscar y filtrar</li><li>Versiones: cada cambio crea una nueva</li><li>Editar en lenguaje normal, con ejemplos reales</li><li>Aprobar y rechazar</li><li>Descargas por tipo de pieza</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Vista general</span>Tu Biblioteca</h2>
+  <figure class="shot" data-fig="library"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/library</div><div class="pic" style="aspect-ratio:1900/1366"><img src="fig/library.jpg" alt=""><span class="cm" style="left:32.69%;top:12.94%">1</span><span class="cm" style="left:67.22%;top:12.94%">2</span><span class="cm" style="left:81.12%;top:12.94%">3</span><span class="cm" style="left:82.59%;top:5.88%">4</span><span class="cm" style="left:88.80%;top:5.88%">5</span><span class="cm" style="left:1.80%;top:52.44%">6</span><span class="cm" style="left:1.80%;top:52.44%">7</span></div></div>
+    <figcaption><b>Biblioteca</b>Piezas generadas, archivos subidos e imágenes importadas</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Buscar</span> en títulos, indicaciones y textos.</li>
+      <li>Filtro por tipo (<span class="ui">Todos los tipos</span>).</li>
+      <li>Filtro por estado (<span class="ui">Cualquier estado</span>).</li>
+      <li><span class="ui">Subir</span> fotos y videos propios.</li>
+      <li><span class="ui">Crear</span> abre el Estudio.</li>
+      <li>Estado de la pieza: <span class="pill">borrador</span>, <span class="pill ok">aprobado</span>, <span class="pill bad">rechazado</span>…</li>
+      <li>Versión actual (aquí, la 2 de 2).</li>
+    </ol>
+  </figure>
+
+  <h2><span class="eyebrow">Cambiar sin rehacer</span>Edita con tus palabras</h2>
+  <p>Abre una pieza y escribe lo que quieres cambiar en <span class="ui">Cámbialo con tus palabras</span>. JAGU te enseña qué va a hacer y cuánto cuesta antes de cobrar nada.</p>
+  <figure class="shot" data-fig="edit"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/library</div><div class="pic" style="aspect-ratio:1280/1319"><img src="fig/edit.jpg" alt=""><span class="cm" style="left:1.80%;top:4.72%">1</span><span class="cm" style="left:2.03%;top:37.64%">2</span><span class="cm" style="left:16.64%;top:37.64%">3</span><span class="cm" style="left:32.74%;top:37.64%">4</span><span class="cm" style="left:3.44%;top:60.85%">5</span><span class="cm" style="left:84.53%;top:60.85%">6</span><span class="cm" style="left:3.67%;top:83.21%">7</span><span class="cm" style="left:6.02%;top:91.98%">8</span></div></div>
+    <figcaption><b>Contenido</b>Editar un anuncio de imagen</figcaption>
+    <ol class="legend">
+      <li>Estado, tipo, formato, tamaño y cómo se produjo.</li>
+      <li><span class="ui">Aprobar</span>.</li>
+      <li><span class="ui">Rechazar</span> (te pregunta el motivo, opcional).</li>
+      <li>Descargas: <span class="ui">Descargar PNG</span>, <span class="ui">JPG</span>.</li>
+      <li>Tu instrucción: «titular: Reserva tu hogaza del sábado».</li>
+      <li><span class="ui">Vista previa</span>: ver el cambio antes de pagar.</li>
+      <li><span class="ui">Esto crea la versión 2:</span> lo que va a cambiar.</li>
+      <li><span class="ui">Crear versión · 2 créditos</span> o <span class="ui">Cancelar</span>.</li>
+    </ol>
+  </figure>
+  <ol class="steps">
+    <li>Abre la pieza en la Biblioteca.</li>
+    <li>Escribe el cambio en <span class="ui">Cámbialo con tus palabras</span> y pulsa <span class="ui">Vista previa</span>.</li>
+    <li>Lee lo que va a cambiar y el coste. Si el cambio no modifica nada, verás <span class="ui">Sin cambios</span> y <b>no se cobra nada</b>.</li>
+    <li>Pulsa <span class="ui">Crear versión · N créditos</span>. La versión anterior se conserva.</li>
+  </ol>
+  <h3>Ejemplos de instrucciones que entiende</h3>
+  <table class="tbl">
+    <thead><tr><th>Tipo de pieza</th><th>Escribe, por ejemplo…</th></tr></thead>
+    <tbody>
+      <tr><td>Imagen</td><td>«titular: Rebajas de invierno», «hazlo 9:16», «más corto», «otra foto», «más urgente»</td></tr>
+      <tr><td>Carrusel</td><td>«invierte el orden», «diapositiva 3 al principio», «más corto», «más largo», «hazlo 4:5», «otra foto»</td></tr>
+      <tr><td>Video</td><td>«15 segundos», «más corto», «titular: Recién horneado», «hazlo cuadrado», «botón: Reserva»</td></tr>
+      <tr><td>Texto de anuncio</td><td>«titular: Rebajas de verano», «más corto», «más urgente», «botón: Compra ahora»</td></tr>
+      <tr><td>Publicación</td><td>«texto: …», «más corto», «enfoque en prueba social»</td></tr>
+      <tr><td>Correo</td><td>«asunto: …», «titular: …», «botón: Reserva ya», «más corto», «invierte el orden»</td></tr>
+      <tr><td>Artículo</td><td>«título: …», «meta descripción: …», «más corto»</td></tr>
+    </tbody>
+  </table>
+  <p>En imágenes, carruseles y videos tienes además <span class="ui">Usar otra foto</span>: eliges la foto que quieres usar de tu Biblioteca.</p>
+
+  <div class="duo">
+    <figure class="shot" data-fig="approved"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/library</div><div class="pic" style="aspect-ratio:1280/1341"><img src="fig/approved.jpg" alt=""><span class="cm" style="left:1.80%;top:80.27%">1</span><span class="cm" style="left:1.80%;top:97.08%">2</span></div></div>
+      <figcaption><b>Versión 2 aprobada</b>El cambio aplicado</figcaption>
+      <ol class="legend"><li>El nuevo titular en la imagen y en el texto.</li><li>Estado <span class="pill ok">aprobado</span>.</li></ol>
+    </figure>
+    <div>
+      <h3 style="margin-top:0">Versiones</h3>
+      <p>Al final de la ficha, <span class="ui">Versiones</span> lista cada versión con su estado (por ejemplo, <span class="ui">v1 · borrador</span>, <span class="ui">v2 · aprobado</span>). Cada cambio crea una versión nueva; ninguna se pierde.</p>
+      <h3>Aprobar y rechazar</h3>
+      <ul class="dots">
+        <li><span class="ui">Aprobar</span> deja la pieza lista para publicar. Aparecen <span class="ui">Programar publicación</span> (redes), <span class="ui">Publicar artículo</span> (SEO) o <span class="ui">Abrir en correo</span> (email).</li>
+        <li><span class="ui">Rechazar</span> te pide un motivo opcional, que se muestra en la ficha.</li>
+        <li><span class="ui">Regenerar…</span> crea un elemento nuevo con la misma configuración y te muestra el coste antes.</li>
+        <li><span class="ui">Eliminar</span> borra la pieza (te pide confirmación).</li>
+      </ul>
+      <div class="note tip"><p>En <span class="ui">Cuenta</span> › <span class="ui">Espacios de trabajo</span> decides quién puede aprobar: <span class="ui">Editores y roles superiores</span> o <span class="ui">Solo administradores y propietarios</span>.</p></div>
+    </div>
+  </div>
+
+  <h2><span class="eyebrow">Descargas</span>Qué puedes descargar de cada pieza</h2>
+  <table class="tbl">
+    <thead><tr><th>Pieza</th><th>Botones de descarga</th></tr></thead>
+    <tbody>
+      <tr><td>Imagen</td><td><span class="ui">Descargar PNG</span>, <span class="ui">JPG</span></td></tr>
+      <tr><td>Carrusel</td><td><span class="ui">Todas las diapositivas (ZIP)</span>, <span class="ui">PDF</span> y cada diapositiva por separado (<span class="ui">Descargar la diapositiva N</span>)</td></tr>
+      <tr><td>Video</td><td><span class="ui">Descargar MP4</span></td></tr>
+      <tr><td>Artículo</td><td><span class="ui">HTML</span>, <span class="ui">Markdown</span></td></tr>
+      <tr><td>Textos (anuncio, publicación)</td><td><span class="ui">Descargar texto</span></td></tr>
+      <tr><td>Correo</td><td>Desde la pantalla Email: <span class="ui">Descargar .html</span>, <span class="ui">.txt</span> o <span class="ui">.eml</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 07 CHAT ============ -->
+<section class="ch" id="c07" style="page:c07"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 07</span><span class="op-part">Crear</span></div><div class="op-num">07</div><img class="op-pose" src="img/operador-honey.jpg" alt=""><h1 class="op-title">Chat con Jagu</h1><div class="op-route">/app/chat</div>
+  <div class="op-body">
+    <p class="lead">Pide planes, contenido, programaciones o resultados escribiendo como hablarías con alguien de tu equipo. Todo lo que gaste créditos, publique o gaste dinero en anuncios te pide confirmación.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Qué puedes pedir</li><li>Tarjetas de confirmación</li><li>Adjuntar fotos y videos</li><li>Modo comandos (sin IA)</li></ul></div>
+  </div></div>
+
+  <figure class="shot" data-fig="chat"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/chat</div><div class="pic" style="aspect-ratio:1900/1134"><img src="fig/chat.jpg" alt=""><span class="cm" style="left:6.54%;top:17.53%">1</span><span class="cm" style="left:77.06%;top:18.44%">2</span><span class="cm" style="left:22.38%;top:26.55%">3</span><span class="cm" style="left:48.38%;top:54.41%">4</span><span class="cm" style="left:24.43%;top:62.21%">5</span><span class="cm" style="left:40.17%;top:62.21%">6</span><span class="cm" style="left:22.75%;top:90.37%">7</span></div></div>
+    <figcaption><b>Chat</b>Una conversación en modo comandos</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Nuevo chat</span> y la lista de <span class="ui">Conversaciones</span>.</li>
+      <li>Tu mensaje.</li>
+      <li><span class="pill warn">modo comandos</span>: no hay proveedor de IA; JAGU entiende peticiones habituales.</li>
+      <li>Tarjeta de confirmación: qué va a hacer y cuánto cuesta.</li>
+      <li><span class="ui">Confirmar · 4 créditos</span>: solo entonces se ejecuta.</li>
+      <li><span class="ui">Cambiar</span>: ajusta la petición antes de gastar.</li>
+      <li>Adjuntar: hasta 4 archivos.</li>
+    </ol>
+  </figure>
+  <h2><span class="eyebrow">Ideas</span>Qué puedes pedir</h2>
+  <table class="tbl">
+    <thead><tr><th>Quieres…</th><th>Escribe, por ejemplo…</th></tr></thead>
+    <tbody>
+      <tr><td>Un plan</td><td>«Planifica 3 publicaciones a la semana en Instagram para vender»</td></tr>
+      <tr><td>Imágenes</td><td>«Crea 2 imágenes cuadradas para Hogaza de masa madre»</td></tr>
+      <tr><td>Un video</td><td>«Haz un video vertical de 10 segundos»</td></tr>
+      <tr><td>Otras piezas</td><td>«Haz un carrusel…», «Escribe un email…», «Escribe un artículo sobre…», «Texto para una publicación…»</td></tr>
+      <tr><td>Tu saldo</td><td>«¿Cuántos créditos tengo?»</td></tr>
+      <tr><td>Tu agenda</td><td>«Muéstrame el calendario», «¿Qué publicaciones hay programadas?»</td></tr>
+      <tr><td>Recomendaciones</td><td>«¿Qué me recomiendas?»</td></tr>
+      <tr><td>Reanalizar la web</td><td>«Vuelve a escanear mi web»</td></tr>
+      <tr><td>Clientes</td><td>«Busca fontaneros en Valencia…» (prepara una caza y pide confirmación)</td></tr>
+    </tbody>
+  </table>
+  <h2><span class="eyebrow">Seguridad</span>Confirmaciones</h2>
+  <ol class="steps">
+    <li>Escribe tu petición y pulsa <span class="ui">Enviar</span>.</li>
+    <li>Si la acción gasta créditos, verás una tarjeta: <span class="ui">Cuesta 4 créditos. No se gasta nada hasta que confirmes.</span></li>
+    <li>Pulsa <span class="ui">Confirmar · N créditos</span>, o <span class="ui">Cambiar</span> para ajustar. Al confirmar verás <span class="ui">Confirmado</span> y un enlace <span class="ui">Abrir contenido</span>.</li>
+  </ol>
+  <h3>Adjuntar fotos y videos</h3>
+  <p>Con el clip (<span class="ui">Adjuntar</span>) añades hasta 4 archivos: PNG, JPEG, WebP o GIF (hasta 20 MB) o MP4, MOV o WebM (hasta 200 MB). Se usan como referencias para lo que pidas.</p>
+  <div class="note setup"><p>Con <code>ANTHROPIC_API_KEY</code>, el chat entiende peticiones libres y conversa. Sin ella funciona en <span class="pill warn">modo comandos</span>: reconoce las peticiones habituales en los 10 idiomas de la app y, si no te entiende, te dice qué puede hacer.</p></div>
+  <div class="note tip"><p>Conversar con Jagu no gasta créditos. Solo gastan las acciones que confirmas.</p></div>
+</section>
+
+<!-- ============ 08 REDES ============ -->
+<section class="ch" id="c08" style="page:c08"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 08</span><span class="op-part">Publicar y vender</span></div><div class="op-num">08</div><img class="op-pose" src="img/selfie-honey.jpg" alt=""><h1 class="op-title">Redes sociales: publica y programa</h1><div class="op-route">/app/socials</div>
+  <div class="op-body">
+    <p class="lead">Publica o programa tus piezas aprobadas en Instagram, Facebook, LinkedIn, TikTok, X, Pinterest, YouTube y Threads, con un texto adaptado a cada red. Verás dónde salió cada publicación, con su enlace o su error.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Conectar tus redes</li><li>Publicar ahora o programar</li><li>Texto propio para cada red</li><li>Historias e hilos de X</li><li>Errores y reintentos</li></ul></div>
+    <div class="op-flag">⚙ Cada red necesita que el administrador active su app</div>
+  </div></div>
+
+  <h2><span class="eyebrow">Antes de nada</span>Conecta tus cuentas</h2>
+  <p>Las conexiones pertenecen a cada marca. Se hacen en <span class="ui">Integraciones</span> (capítulo 16). Mientras no haya ninguna, el compositor lo indica:</p>
+  <figure class="shot" data-fig="socials"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/socials</div><div class="pic" style="aspect-ratio:1900/700"><img src="fig/socials.jpg" alt=""><span class="cm" style="left:76.54%;top:11.48%">1</span><span class="cm" style="left:45.91%;top:35.74%">2</span><span class="cm" style="left:20.27%;top:49.18%">3</span><span class="cm" style="left:38.12%;top:84.59%">4</span></div></div>
+    <figcaption><b>Redes sociales</b>Sin cuentas conectadas todavía</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Nueva publicación de texto</span> abre el compositor.</li>
+      <li><span class="ui">Conecta una cuenta social o tu sitio web</span>.</li>
+      <li>Filtro por estado: todas, borrador, programado, publicado, publicado en parte, falló, cancelado.</li>
+      <li><span class="ui">Elige contenido de la biblioteca</span>: el camino para publicar imágenes y videos.</li>
+    </ol>
+  </figure>
+  <div class="note setup"><p>Para que aparezca el botón de conectar cada red, quien administra JAGU debe configurar la app de esa red en el servidor y, en muchos casos, pasar la revisión de la plataforma: Meta (Facebook e Instagram), Threads, LinkedIn, TikTok, X, Pinterest y Google (YouTube). Hasta entonces, la red aparece como <span class="pill warn">needs setup</span> en Integraciones. La tabla del capítulo 22 detalla cada clave.</p></div>
+
+  <h2><span class="eyebrow">Paso a paso</span>Publicar o programar</h2>
+  <ol class="steps">
+    <li>Aprueba la pieza en la <span class="ui">Biblioteca</span> y pulsa <span class="ui">Programar publicación</span>. (Para solo texto, usa <span class="ui">Nueva publicación de texto</span>.)</li>
+    <li>En <span class="ui">Publicar en</span>, marca los destinos: cada cuenta conectada de esta marca.</li>
+    <li>Escribe el <span class="ui">Texto</span>. El contador muestra los caracteres frente al límite de la red más estricta que usa ese texto.</li>
+    <li>Si quieres, añade un <span class="ui">Enlace (opcional)</span>.</li>
+    <li>En <span class="ui">Cuándo (hora local, zona horaria de la marca)</span> elige fecha y hora. Déjalo vacío para publicar justo después de aprobar.</li>
+    <li>Pulsa <span class="ui">Aprobar y programar</span> (o <span class="ui">Aprobar y publicar ahora</span>). También puedes <span class="ui">Guardar borrador</span>.</li>
+  </ol>
+  <div class="note tip"><p>Si la hora elegida no existe por el cambio de horario de verano, JAGU la adelanta y te avisa: <span class="ui">Programada (se adelantó…)</span>.</p></div>
+
+  <h3>Texto propio para cada red</h3>
+  <p>Marca <span class="ui">Texto y hashtags propios para Instagram</span> (o la red que sea) para escribir un texto distinto. <span class="ui">Adaptar del texto principal</span> lo prepara por ti respetando el límite de esa red. Las redes con texto propio usan ese en lugar del principal.</p>
+  <table class="tbl">
+    <thead><tr><th>Red</th><th>Lo que debes saber</th></tr></thead>
+    <tbody>
+      <tr><td>Instagram</td><td>Solo cuentas profesionales (Business o Creator) vinculadas a una página de Facebook. Imagen, carrusel (2 a 10) o video como Reel.</td></tr>
+      <tr><td>Facebook</td><td>Páginas en las que eres administrador. Texto, enlace, foto, varias fotos o video.</td></tr>
+      <tr><td>X</td><td>280 caracteres; el enlace cuenta como 23. Publicar necesita un plan de pago de la API de X.</td></tr>
+      <tr><td>Threads</td><td>Hasta 500 caracteres. Texto, imagen, video o carrusel.</td></tr>
+      <tr><td>LinkedIn</td><td>Un destino por marca: tu perfil <i>o</i> una página de empresa.</td></tr>
+      <tr><td>TikTok</td><td>Eliges la privacidad: <span class="ui">Solo yo</span>, <span class="ui">Amigos</span>, <span class="ui">Seguidores</span> o <span class="ui">Todos</span>. Hasta que la app de TikTok pase su auditoría, solo «Solo yo».</td></tr>
+      <tr><td>Pinterest</td><td>Cada Pin necesita un tablero; el compositor carga tus tableros.</td></tr>
+      <tr><td>YouTube</td><td>Los videos verticales de 3 minutos o menos aparecen como Shorts.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Historias (Instagram y Facebook)</h3>
+  <p>En <span class="ui">Formato</span> elige <span class="ui">Historia (una imagen o un video, sin texto)</span>. Una historia lleva una imagen o un video de hasta 60 segundos.</p>
+  <h3>Hilos de X</h3>
+  <p>Marca <span class="ui">Publicar como hilo: el texto largo se divide en una cadena de respuestas numeradas</span>. El contador pasa a mostrar <span class="ui">N caracteres (dividido en un hilo)</span>. Un hilo puede tener hasta 25 publicaciones.</p>
+
+  <h2><span class="eyebrow">Seguimiento</span>Estados, errores y reintentos</h2>
+  <p>La tabla de <span class="ui">Redes sociales</span> muestra <span class="ui">Cuándo</span>, <span class="ui">Publicación</span>, <span class="ui">Destinos</span> (con enlace <span class="ui">en vivo</span>), <span class="ui">Estado</span> y <span class="ui">Acciones</span>.</p>
+  <ul class="dots">
+    <li><span class="pill">programado</span> → <span class="pill">publicando</span> → <span class="pill ok">publicado</span>. Si una red falla y otras no: <span class="pill warn">publicado en parte</span>.</li>
+    <li><span class="ui">Reintentar</span> vuelve a enviar <b>solo los destinos que fallaron</b>. No se duplica nada.</li>
+    <li><span class="pill bad">hay que reconectar</span>: el permiso de la cuenta caducó. Reconecta en Integraciones y reintenta.</li>
+    <li><span class="ui">Cancelar</span> anula una publicación programada.</li>
+  </ul>
+  <p>Desde el <span class="ui">Calendario</span> también puedes abrir una publicación programada para <span class="ui">Reprogramar</span> (<span class="ui">Nueva hora</span>), <span class="ui">Cancelar publicación</span> o <span class="ui">Reintentar los destinos fallidos</span>. Si una publicación falla, recibes una notificación (capítulo 17).</p>
+  <div class="note warn"><p>Si un hilo de X falla a mitad, no se reenvía automáticamente, para no duplicar publicaciones.</p></div>
+</section>
+
+<!-- ============ 09 ANUNCIOS ============ -->
+<section class="ch" id="c09" style="page:c09"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 09</span><span class="op-part">Publicar y vender</span></div><div class="op-num">09</div><img class="op-pose" src="img/phone-honey.jpg" alt=""><h1 class="op-title">Anuncios en Meta y Google</h1><div class="op-route">/app/ads</div>
+  <div class="op-body">
+    <p class="lead">Prepara campañas para Meta (Facebook e Instagram) y Google con varias versiones del anuncio, ubicación por ciudad o código postal y topes de gasto. Meta y Google cobran el gasto directamente en tu cuenta publicitaria.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Control del gasto y parada de emergencia</li><li>Crear una campaña con versiones</li><li>Dónde mostrar los anuncios</li><li>Tope mensual por campaña</li><li>Aprobar, lanzar y elegir la mejor versión</li></ul></div>
+    <div class="op-flag">⚙ Necesita una cuenta de Meta Ads o Google Ads conectada</div>
+  </div></div>
+
+  <div class="ads-row"><img src="img/pan.jpg" alt=""><img src="img/brasa.jpg" alt=""><img src="img/vivero.jpg" alt=""><img src="img/ambar.jpg" alt=""></div>
+  <p class="ads-cap">Ejemplos de anuncios creados con IA para negocios ficticios (web pública de JAGU).</p>
+
+  <h2><span class="eyebrow">Seguridad primero</span>Control del gasto</h2>
+  <figure class="shot" data-fig="ads"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/ads</div><div class="pic" style="aspect-ratio:1900/838"><img src="fig/ads.jpg" alt=""><span class="cm" style="left:66.85%;top:9.59%">1</span><span class="cm" style="left:82.75%;top:9.59%">2</span><span class="cm" style="left:2.33%;top:31.78%">3</span><span class="cm" style="left:69.91%;top:33.97%">4</span><span class="cm" style="left:37.12%;top:51.23%">5</span></div></div>
+    <figcaption><b>Anuncios</b>Antes de conectar una cuenta publicitaria</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Parada de emergencia</span>: pausa todas las campañas activas del espacio.</li>
+      <li><span class="ui">Nueva campaña</span>.</li>
+      <li><span class="ui">Límite mensual</span> del espacio de trabajo, <span class="ui">Gastado este mes</span> y <span class="ui">Previsto</span>.</li>
+      <li><span class="ui">Estado</span>: aquí, <span class="ui">Modo solo en pausa</span>.</li>
+      <li><span class="ui">Guardar límite (propietario)</span>.</li>
+    </ol>
+  </figure>
+  <ul class="dots">
+    <li><b>Límite mensual del espacio.</b> Lo fija el propietario en <span class="ui">Límite mensual (USD)</span>. Sin límite, no se puede lanzar nada en real.</li>
+    <li><b>Parada de emergencia.</b> Pregunta <span class="ui">¿Pausar todas las campañas activas de este espacio de trabajo?</span> y las pausa. Solo el propietario puede levantarla (<span class="ui">Levantar la parada de emergencia (propietario)</span>).</li>
+    <li><b>Estados.</b> <span class="ui">Gasto real activado</span>, <span class="ui">Modo solo en pausa</span> o <span class="ui">Parada de emergencia activada</span>.</li>
+  </ul>
+  <div class="note setup"><p>Por seguridad, el servidor crea las campañas <b>en pausa</b> mientras <code>ADS_LIVE_SPEND_ENABLED</code> esté desactivado. No se gasta nada hasta que un operador lo active. Además, conectar Meta Ads necesita <code>META_APP_ID</code>/<code>META_APP_SECRET</code> con la revisión de Meta, y Google Ads necesita <code>GOOGLE_CLIENT_ID</code>, <code>GOOGLE_CLIENT_SECRET</code> y <code>GOOGLE_ADS_DEVELOPER_TOKEN</code>.</p></div>
+
+  <h2><span class="eyebrow">Paso a paso</span>Crear una campaña</h2>
+  <div class="duo">
+    <figure class="shot" data-fig="adsnew"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/ads</div><div class="pic" style="aspect-ratio:1280/252"><img src="fig/adsnew.jpg" alt=""></div></div><figcaption><b>Nueva campaña</b>Sin cuenta publicitaria conectada, el formulario te manda a Integraciones</figcaption></figure>
+    <div class="note warn" style="margin:0"><p>El plan <b>Gratis</b> no incluye anuncios en Meta y Google. Los planes Starter, Scale y Agencia sí (capítulo 18).</p></div>
+  </div>
+  <ol class="steps">
+    <li>Pulsa <span class="ui">Nueva campaña</span> y elige la <span class="ui">Cuenta publicitaria</span>.</li>
+    <li>Escribe el <span class="ui">Nombre de la campaña</span> y elige el <span class="ui">Objetivo</span>: Tráfico, Ventas, Clientes potenciales, Reconocimiento, Interacción o Clics en búsqueda.</li>
+    <li>En Google, elige el <span class="ui">Tipo de campaña</span>. Las de <b>Búsqueda</b> se crean por API; Máximo rendimiento, Display, Generación de demanda y Video se preparan y aprueban aquí, pero se terminan en Google Ads.</li>
+    <li>Fija el <span class="ui">Presupuesto diario (USD)</span> y el <span class="ui">Tope mensual (USD)</span>. Por defecto, el tope es 30 días de presupuesto.</li>
+    <li>Define la audiencia: <span class="ui">Países (códigos ISO)</span> o lugares concretos (ver abajo), <span class="ui">Edad mínima</span> y <span class="ui">Edad máxima</span>, <span class="ui">Fecha de inicio</span> y <span class="ui">Fecha de fin</span>.</li>
+    <li>Pon la <span class="ui">URL de destino</span>. En Google, las <span class="ui">Palabras clave (una por línea)</span>. Para el objetivo Ventas en Meta, el <span class="ui">ID del píxel</span>. Opcional: <span class="ui">Parámetros de URL</span>.</li>
+    <li>Escribe las <span class="ui">Variantes</span>: <span class="ui">Título</span>, <span class="ui">Texto principal</span>, <span class="ui">Llamada a la acción</span> e <span class="ui">Imagen</span>. Usa <span class="ui">Añadir variante</span> para probar versiones. En Google necesitas al menos 3: cada título se convierte en un título del anuncio de búsqueda adaptable.</li>
+    <li>Pulsa <span class="ui">Guardar borrador</span>.</li>
+  </ol>
+
+  <h3>Dónde mostrar los anuncios: ciudad, código postal o barrio</h3>
+  <ol class="steps">
+    <li>En <span class="ui">Dónde mostrar los anuncios</span>, escribe tu ciudad, región, código postal o barrio (p. ej., «Valencia», «28013», «Palermo») y pulsa <span class="ui">Buscar</span>.</li>
+    <li>Cada resultado indica su tipo: País, Región, Ciudad, Código postal, Barrio o Lugar. Pulsa <span class="ui">Añadir</span>.</li>
+    <li>En las ciudades de Meta puedes añadir un radio de 17 a 80 km (<span class="ui">Radio alrededor de…</span>), o dejar <span class="ui">solo la ciudad</span>.</li>
+  </ol>
+  <p>Los lugares elegidos sustituyen a la lista de países. Si no eliges ninguno, se usan los países.</p>
+
+  <h2><span class="eyebrow">Lanzar</span>Aprobación, tope y lanzamiento</h2>
+  <ol class="steps">
+    <li>Un administrador pulsa <span class="ui">Aprobar</span> en la campaña.</li>
+    <li>Pulsa <span class="ui">Crear en pausa</span>: la campaña se crea en la red sin gastar.</li>
+    <li>Pulsa <span class="ui">Lanzar en real</span> y confirma <span class="ui">¿Lanzar y empezar a gastar?</span>. Solo funciona si el gasto real está activado, hay un límite mensual, la previsión cabe en él y la parada de emergencia está apagada.</li>
+    <li>Después puedes <span class="ui">Pausar</span> y <span class="ui">Reanudar</span>.</li>
+  </ol>
+  <p>Cada campaña muestra <span class="ui">Tope mensual: … · gastado este mes …</span> y el botón <span class="ui">Cambiar tope</span>. JAGU revisa el gasto <b>cada hora</b> y pausa la campaña antes de que otro día supere su tope; también si el espacio de trabajo superaría su límite. Verás <span class="ui">En pausa por el tope</span> y recibirás una notificación. Las campañas pausadas así no se reanudan solas.</p>
+
+  <h2><span class="eyebrow">Optimizar</span>La mejor versión y las recomendaciones</h2>
+  <ul class="dots">
+    <li><b>Mejor versión.</b> En <span class="ui">Analítica</span> › <span class="ui">Qué versión del anuncio funciona mejor</span> verás <span class="ui">Mejor: versión A por …</span> (retorno de la inversión publicitaria, coste por conversión o porcentaje de clics). Cada versión necesita un mínimo de impresiones en el periodo antes de poder elegir. Google combina las versiones en un solo anuncio y no informa por versión.</li>
+    <li><b>Recomendaciones.</b> La tarjeta <span class="ui">Recomendaciones</span> propone <span class="ui">pausar anuncio</span>, <span class="ui">subir presupuesto</span> o indica <span class="ui">datos insuficientes</span>, con su <span class="ui">Evidencia</span>. Se aprueban en la cola del <span class="ui">Piloto automático</span>.</li>
+  </ul>
+  <div class="note warn"><p>Las conversiones de Meta usan su ventana de atribución (7 días tras clic / 1 día tras visualización). El gasto en anuncios no forma parte de tu suscripción a JAGU.</p></div>
+</section>
+
+<!-- ============ 10 SEO ============ -->
+<section class="ch" id="c10" style="page:c10"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 10</span><span class="op-part">Publicar y vender</span></div><div class="op-num">10</div><img class="op-pose" src="img/lupa-honey.jpg" alt=""><h1 class="op-title">SEO: artículos para Google</h1><div class="op-route">/app/seo</div>
+  <div class="op-body">
+    <p class="lead">JAGU sugiere temas a partir de tu marca y tus productos, escribe artículos completos con sus campos SEO y los publica en tu web, a mano o con una programación automática.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Ideas de temas</li><li>Escribir y editar un artículo</li><li>Campos SEO e imagen destacada</li><li>Publicar y programar</li><li>Publicación automática</li></ul></div>
+    <div class="op-flag">⚙ Para publicar: WordPress, Shopify o tu web conectada</div>
+  </div></div>
+
+  <figure class="shot" data-fig="seo"><div class="frame" style="max-width:175.2mm"><div class="bar"><span class="host">jagu.vercel.app</span>/app/seo</div><div class="pic" style="aspect-ratio:1900/2169"><img src="fig/seo.jpg" alt=""><span class="cm" style="left:23.27%;top:16.10%">1</span><span class="cm" style="left:2.33%;top:20.97%">2</span><span class="cm" style="left:2.33%;top:25.42%">3</span><span class="cm" style="left:2.22%;top:33.58%">4</span><span class="cm" style="left:82.27%;top:9.64%">5</span><span class="cm" style="left:78.27%;top:14.51%">6</span><span class="cm" style="left:65.80%;top:79.77%">7</span><span class="cm" style="left:2.33%;top:87.18%">8</span></div></div>
+    <figcaption><b>SEO</b>Ajustes, ideas de temas, artículos y calendario de publicación</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Sitio web</span> donde se publica (WordPress, Shopify o tu sitio propio).</li>
+      <li><span class="ui">Artículos por semana</span>.</li>
+      <li><span class="ui">Días de publicación</span> y <span class="ui">Hora (zona horaria de la marca)</span>.</li>
+      <li><span class="ui">Escribir y publicar artículos con esta programación</span>.</li>
+      <li><span class="ui">Sugerir temas</span>.</li>
+      <li><span class="ui">Escribir (3 créditos)</span>: redacta el artículo de ese tema.</li>
+      <li><span class="ui">Editar y publicar</span>.</li>
+      <li><span class="ui">Calendario de publicación</span>: próximas franjas, URL publicada e indexación.</li>
+    </ol>
+  </figure>
+  <h2><span class="eyebrow">Paso a paso</span>De la idea al artículo publicado</h2>
+  <ol class="steps">
+    <li>Pulsa <span class="ui">Sugerir temas</span>. Cada idea muestra su palabra clave, la intención de búsqueda (informativa, comercial, transaccional o de navegación) y de dónde sale.</li>
+    <li>En la idea que te guste, pulsa <span class="ui">Escribir (3 créditos)</span>. El artículo aparece en <span class="ui">Artículos</span> como borrador.</li>
+    <li>Pulsa <span class="ui">Editar y publicar</span> para revisarlo.</li>
+    <li>Ajusta los campos SEO (abajo), pulsa <span class="ui">Guardar cambios</span> y luego <span class="ui">Aprobar</span>.</li>
+    <li>En <span class="ui">Publicar</span>, elige el <span class="ui">Sitio web</span> y la <span class="ui">Hora de publicación</span>, y pulsa <span class="ui">Programar</span> (o <span class="ui">Publicar ahora</span> si dejas la hora vacía).</li>
+  </ol>
+  <figure class="shot narrow" data-fig="seoeditor" style="--w:118mm"><div class="frame" style="max-width:155.2mm"><div class="bar"><span class="host">jagu.vercel.app</span>/app/seo</div><div class="pic" style="aspect-ratio:1280/1650"><img src="fig/seoeditor.jpg" alt=""></div></div>
+    <figcaption><b>Artículo</b>El editor con los campos SEO</figcaption>
+  </figure>
+  <h3>Campos SEO</h3>
+  <table class="tbl">
+    <thead><tr><th>Campo</th><th>Para qué sirve</th></tr></thead>
+    <tbody>
+      <tr><td>Título</td><td>El título del artículo.</td></tr>
+      <tr><td>Slug</td><td>El final de la URL: minúsculas, números y guiones.</td></tr>
+      <tr><td>Título SEO (n/60)</td><td>El enlace azul en Google. Se envía a Rank Math o Yoast en WordPress y como título SEO en Shopify.</td></tr>
+      <tr><td>Meta descripción (n/155)</td><td>El texto bajo el enlace en Google.</td></tr>
+      <tr><td>Palabra clave principal</td><td>La búsqueda a la que responde.</td></tr>
+      <tr><td>URL canónica (opcional)</td><td>Solo si este artículo también está en otra dirección.</td></tr>
+      <tr><td>Imagen destacada</td><td><span class="ui">Elegir imagen</span> de tu Biblioteca, <span class="ui">Cambiar</span> o <span class="ui">Quitar</span>.</td></tr>
+      <tr><td>Cuerpo (Markdown)</td><td>El texto. Los encabezados escritos como preguntas se publican también como preguntas frecuentes (datos estructurados).</td></tr>
+    </tbody>
+  </table>
+  <p>Con <span class="ui">Descargar .md</span> te llevas el artículo en Markdown.</p>
+
+  <h2><span class="eyebrow">Automático</span>Publicación programada</h2>
+  <ol class="steps">
+    <li>Elige <span class="ui">Sitio web</span>, <span class="ui">Artículos por semana</span>, <span class="ui">Días de publicación</span> y <span class="ui">Hora</span>.</li>
+    <li>Marca <span class="ui">Escribir y publicar artículos con esta programación</span> y pulsa <span class="ui">Guardar</span>.</li>
+  </ol>
+  <p>JAGU redacta cada artículo (3 créditos) hasta 24 horas antes de su franja a partir de tus ideas de temas. <b>Solo publica por su cuenta si el Piloto automático puede publicar</b>; si no, el borrador espera tu aprobación en el <span class="ui">Piloto automático</span>. Lo verás en <span class="ui">Borradores automáticos</span> del calendario de publicación, y recibirás la notificación <span class="ui">Artículo listo para revisar</span>.</p>
+  <div class="note warn"><p>Publicar un artículo no es lo mismo que estar indexado ni recibir tráfico. La columna <span class="ui">Indexación</span> muestra <span class="ui">desconocido</span> hasta que una integración de Search Console lo informe.</p></div>
+  <div class="note setup"><p>Para publicar necesitas conectar <b>WordPress</b> (contraseña de aplicación), <b>Shopify</b> (app personalizada con permiso <code>write_content</code>) o <b>tu sitio propio</b> (webhook) en Integraciones. Sin conexión, el editor dice <span class="ui">Primero conecta un sitio web.</span> y puedes descargar el artículo.</p></div>
+</section>
+
+<!-- ============ 11 EMAIL ============ -->
+<section class="ch" id="c11" style="page:c11"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 11</span><span class="op-part">Publicar y vender</span></div><div class="op-num">11</div><img class="op-pose" src="img/email-honey.jpg" alt=""><h1 class="op-title">Email: campañas, contactos y secuencias</h1><div class="op-route">/app/email</div>
+  <div class="op-body">
+    <p class="lead">Escribe y aprueba emails, y envíalos o prográmalos con Resend, Mailchimp o Klaviyo, a todo el mundo o a un segmento. Crea secuencias automáticas que salen solas tras un disparador.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Remitente</li><li>Contactos, etiquetas y segmentos</li><li>Importar un CSV</li><li>Crear, aprobar y enviar una campaña</li><li>Secuencias automáticas y métricas</li></ul></div>
+    <div class="op-flag">⚙ Para enviar: Resend, Mailchimp o Klaviyo conectado</div>
+  </div></div>
+
+  <p>La pantalla <span class="ui">Email</span> tiene cuatro pestañas: <span class="ui">Campañas</span>, <span class="ui">Contactos y segmentos</span>, <span class="ui">Secuencias</span> y <span class="ui">Ajustes</span>.</p>
+
+  <h2><span class="eyebrow">Primero</span>Remitente</h2>
+  <ol class="steps">
+    <li>Abre <span class="ui">Email</span> › <span class="ui">Ajustes</span>.</li>
+    <li>En <span class="ui">Remitente</span>, escribe el <span class="ui">Nombre del remitente</span> (lo que ven en su bandeja, por ejemplo «Panadería Candela») y la <span class="ui">Dirección de respuesta</span>.</li>
+    <li>Si usas Klaviyo, añade la <span class="ui">Dirección de envío para Klaviyo (opcional)</span>. Pulsa <span class="ui">Guardar remitente</span>.</li>
+  </ol>
+  <div class="note warn"><p>Las campañas de Mailchimp y Klaviyo no se pueden enviar sin remitente. En Mailchimp, la dirección de respuesta debe estar en un dominio verificado. Resend siempre envía desde la dirección de su conexión.</p></div>
+
+  <h2><span class="eyebrow">Tu lista</span>Contactos y segmentos</h2>
+  <figure class="shot" data-fig="contacts"><div class="frame" style="max-width:171.8mm"><div class="bar"><span class="host">jagu.vercel.app</span>/app/email/contacts</div><div class="pic" style="aspect-ratio:1900/2212"><img src="fig/contacts.jpg" alt=""><span class="cm" style="left:2.33%;top:16.74%">1</span><span class="cm" style="left:16.64%;top:27.24%">2</span><span class="cm" style="left:2.27%;top:30.23%">3</span><span class="cm" style="left:37.38%;top:35.03%">4</span><span class="cm" style="left:68.17%;top:21.11%">5</span><span class="cm" style="left:36.64%;top:49.95%">6</span><span class="cm" style="left:2.27%;top:64.16%">7</span><span class="cm" style="left:49.33%;top:64.16%">8</span></div></div>
+    <figcaption><b>Contactos y segmentos</b>Contactos importados y un segmento de compradores recientes</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Creador de segmentos</span>: cumplir <span class="ui">todas</span> o <span class="ui">alguna de</span> las condiciones.</li>
+      <li><span class="ui">Empezar con un modelo…</span> (compradores de 90 días, antiguos clientes, abrieron o hicieron clic en 30 días, nunca compraron).</li>
+      <li>Cuántos coinciden y cuántos pueden recibir emails de marketing.</li>
+      <li><span class="ui">Nombre del segmento</span> y <span class="ui">Guardar segmento</span>.</li>
+      <li><span class="ui">Etiquetas</span>, con su número de contactos.</li>
+      <li><span class="ui">Consentimiento</span> y de dónde salió.</li>
+      <li><span class="ui">Añadir un contacto</span>.</li>
+      <li><span class="ui">Importar CSV</span>.</li>
+    </ol>
+  </figure>
+  <h3>Añadir un contacto</h3>
+  <p>Rellena <span class="ui">Email</span>, <span class="ui">Nombre</span>, <span class="ui">Etiquetas (separadas por comas)</span>, <span class="ui">¿Dónde dieron su consentimiento?</span> (obligatorio; por ejemplo, «hoja de registro en recepción») y, si quieres, <span class="ui">Última visita / estancia</span> y <span class="ui">Última compra</span>. Pulsa <span class="ui">Añadir contacto</span>.</p>
+  <h3>Importar un CSV</h3>
+  <ol class="steps">
+    <li>En <span class="ui">Importar CSV</span>, elige el <span class="ui">Archivo CSV</span> o pega las filas en <span class="ui">…o pega las filas</span>.</li>
+    <li>Columnas: <code>email</code>, <code>name</code>, <code>tags</code> (separadas por ; o |), <code>last_purchase</code>, <code>last_visit</code>. El encabezado puede estar en inglés o en español.</li>
+    <li>Escribe <span class="ui">¿Dónde dieron su consentimiento?</span> para todo el archivo y, si quieres, <span class="ui">Etiquetas para todos los de este archivo</span>.</li>
+    <li>Pulsa <span class="ui">Importar</span>. Verás <span class="ui">N añadidos · N actualizados · N omitidos</span>.</li>
+  </ol>
+  <h3>Gestionar un contacto</h3>
+  <p>Con <span class="ui">Editar</span> puedes añadir o quitar etiquetas, <span class="ui">Dar de baja</span> (de todos los emails de marketing) o <span class="ui">Borrar contacto</span> (no se puede deshacer). Añadir una etiqueta puede iniciar una secuencia que la use como disparador.</p>
+  <p>Estados de consentimiento: <span class="pill ok">suscrito</span> <span class="pill">dado de baja</span> <span class="pill bad">bloqueado</span> <span class="pill">sin consentimiento</span>. Los contactos que vienen de la Caza de clientes entran como <b>prospectos</b>, sin consentimiento, y nunca reciben campañas ni secuencias.</p>
+
+  <h2><span class="eyebrow">Enviar</span>Crear y enviar una campaña</h2>
+  <figure class="shot narrow" data-fig="email" style="--w:150mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/email</div><div class="pic" style="aspect-ratio:1900/1903"><img src="fig/email.jpg" alt=""></div></div>
+    <figcaption><b>Email · Campañas</b>Editor, vista previa, exportar y enviar</figcaption>
+  </figure>
+  <ol class="steps">
+    <li>En <span class="ui">Campañas</span>, pulsa <span class="ui">Nuevo email (1 crédito)</span>. Verás <span class="ui">Escribiendo tu email…</span>.</li>
+    <li>Revisa el <span class="ui">Contenido</span>: <span class="ui">Asunto</span>, <span class="ui">Texto de vista previa</span>, <span class="ui">Encabezado</span>, las secciones, <span class="ui">Texto del botón</span> y <span class="ui">Enlace del botón</span>. Pulsa <span class="ui">Guardar</span>.</li>
+    <li>Mira la <span class="ui">Vista previa</span> en <span class="ui">Escritorio</span> y <span class="ui">Móvil</span>.</li>
+    <li>Pulsa <span class="ui">Aprobar</span>. Solo los emails aprobados se pueden enviar o programar.</li>
+    <li>En <span class="ui">Enviar o programar</span>, elige <span class="ui">Enviar con</span> (Resend, Mailchimp o Klaviyo) y la <span class="ui">Audiencia</span>: <span class="ui">Todo el mundo</span> o un segmento (en Klaviyo, también sus listas y segmentos).</li>
+    <li>En <span class="ui">Cuándo</span>: <span class="ui">Enviar ahora</span>, <span class="ui">Programar</span> (Mailchimp redondea al cuarto de hora) o <span class="ui">Crear como borrador en…</span>. Confirma.</li>
+  </ol>
+  <div class="note warn"><p>Enviar o programar requiere el rol de <b>administrador</b>. Las direcciones dadas de baja, rebotadas o con quejas siempre se excluyen. <span class="ui">Exportar</span> (<span class="ui">Descargar .html</span>, <span class="ui">.txt</span>, <span class="ui">.eml</span>) <b>no envía</b> nada.</p></div>
+  <h3>Métricas</h3>
+  <p>En <span class="ui">Resultados</span> verás cada envío con <span class="ui">Enviados</span>, <span class="ui">Abiertos</span>, <span class="ui">Con clic</span>, <span class="ui">Rebotes</span>, <span class="ui">Bajas</span> y <span class="ui">Pedidos · ingresos</span>. Se actualizan cada hora o con <span class="ui">Actualizar métricas</span>. «—» significa que el proveedor no lo informa.</p>
+
+  <h2><span class="eyebrow">Automático</span>Secuencias</h2>
+  <p>Emails que salen solos tras un disparador. Abre <span class="ui">Secuencias</span> y, en <span class="ui">Empezar una secuencia nueva</span>, pulsa <span class="ui">Usar esta plantilla</span> en una de estas:</p>
+  <table class="tbl">
+    <thead><tr><th>Plantilla</th><th>Para qué</th><th>Empieza cuando</th></tr></thead>
+    <tbody>
+      <tr><td>Serie de bienvenida</td><td>Saluda a cada nuevo suscriptor.</td><td>Se añade un contacto</td></tr>
+      <tr><td>Carrito abandonado</td><td>Recuerda un checkout de Shopify; se detiene si compran.</td><td>Se abandona un checkout de Shopify</td></tr>
+      <tr><td>Recuperación</td><td>Vuelve a atraer a quien no compra hace tiempo.</td><td>Sin compras durante N días</td></tr>
+      <tr><td>Poscompra</td><td>Gracias, consejos y petición de reseña.</td><td>Se hace un pedido en Shopify</td></tr>
+      <tr><td>Antiguos huéspedes / clientes</td><td>Todo un segmento y quien entre después.</td><td>Un contacto está en un segmento</td></tr>
+      <tr><td>Secuencia de lanzamiento</td><td>Adelanto, lanzamiento y última llamada.</td><td>Un contacto recibe una etiqueta</td></tr>
+      <tr><td>Secuencia personalizada</td><td>La que tú diseñes.</td><td>Un contacto recibe una etiqueta</td></tr>
+    </tbody>
+  </table>
+  <figure class="shot narrow" data-fig="sequence" style="--w:150mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/email/sequences</div><div class="pic" style="aspect-ratio:1900/1618"><img src="fig/sequence.jpg" alt=""></div></div>
+    <figcaption><b>Secuencias</b>Disparador, envío y pasos de una serie de bienvenida</figcaption>
+  </figure>
+  <ol class="steps">
+    <li>En <span class="ui">Disparador y envío</span>, elige <span class="ui">Enviar con</span> (una cuenta de Resend) y <span class="ui">Empieza cuando</span>.</li>
+    <li>En cada <span class="ui">Paso</span>, fija la espera (<span class="ui">Espera tras el disparador</span> o <span class="ui">tras el paso anterior</span>), la <span class="ui">Unidad</span> y la <span class="ui">Condición</span> (por ejemplo, <span class="ui">Solo si no abrieron los emails anteriores</span>).</li>
+    <li>Elige el email del paso o pulsa <span class="ui">Escribirlo con IA (1 crédito)</span>. Revísalo con <span class="ui">Vista previa</span> y <span class="ui">Aprobar email</span>.</li>
+    <li>Pulsa <span class="ui">Aprobar y activar</span>. Los emails se congelan tal como están y los contactos empiezan a recibirlos.</li>
+  </ol>
+  <p>Una secuencia activa se puede <span class="ui">Pausar</span>, <span class="ui">Reanudar</span> o <span class="ui">Archivar</span>. Para cambiarla, páusala: al guardar vuelve a borrador y necesita una nueva aprobación. En <span class="ui">Contactos en esta secuencia</span> verás cuántos están en curso, completados o salieron antes, y las estadísticas de cada paso.</p>
+  <div class="note setup"><p><b>Envío.</b> Conecta Resend (desde tu dominio verificado), Mailchimp o Klaviyo en Integraciones. Las secuencias se envían solo con Resend. <b>Aperturas y clics de Resend:</b> en Resend › Webhooks añade el endpoint que muestra <span class="ui">Email</span> › <span class="ui">Ajustes</span> y copia su secreto en la conexión. <b>Shopify:</b> para carrito abandonado y poscompra, crea los webhooks que indica <span class="ui">Checkouts y pedidos de Shopify</span> y pega su secreto de firma.</p></div>
+</section>
+
+<!-- ============ 12 CAZA ============ -->
+<section class="ch" id="c12" style="page:c12"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 12</span><span class="op-part">Publicar y vender</span></div><div class="op-num">12</div><img class="op-pose wide" src="img/caza-honey.jpg" alt=""><h1 class="op-title">Caza de clientes</h1><div class="op-route">/app/hunt</div>
+  <div class="op-body">
+    <p class="lead">JAGU lee los negocios de una zona y se queda solo con los que demuestran, con sus propias palabras publicadas, que necesitan lo que vendes. Cada negocio que se queda es una «presa». Nunca se envía nada por ti.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Crear una búsqueda y ajustar los criterios</li><li>Coste: solo pagas lo que se queda</li><li>La lista de presas y la ficha de cada una</li><li>Señales de «por qué ahora» y primeros mensajes</li><li>Estados, exportar, prospectos y repeticiones</li></ul></div>
+    <div class="op-flag">⚙ Necesita una clave de Google Places API en el servidor</div>
+  </div></div>
+
+  <h2><span class="eyebrow">Antes de empezar</span>¿Está lista la caza?</h2>
+  <figure class="shot" data-fig="huntneeds"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt</div><div class="pic" style="aspect-ratio:1900/962"><img src="fig/huntneeds.jpg" alt=""><span class="cm" style="left:1.96%;top:24.25%">1</span><span class="cm" style="left:1.91%;top:35.36%">2</span><span class="cm" style="left:1.80%;top:43.61%">3</span></div></div>
+    <figcaption><b>Caza de clientes</b>Así se ve si el servidor no tiene la clave de Google Places</figcaption>
+    <ol class="legend">
+      <li><span class="ui">La caza de clientes necesita configuración</span>. No se ejecuta ni se cobra nada.</li>
+      <li>La clave que falta: <code>GOOGLE_PLACES_API_KEY</code>.</li>
+      <li><span class="ui">Señales de «por qué ahora»</span>: cuáles están activas.</li>
+    </ol>
+  </figure>
+  <div class="note setup"><p><b>Obligatorio:</b> <code>GOOGLE_PLACES_API_KEY</code> (Places API New). <b>Opcional:</b> un proveedor de búsqueda (<code>SERP_PROVIDER</code> con SerpApi o DataForSEO) activa las señales «Anuncia en Google», «Reseña negativa sin respuesta» y, con SerpApi, las ofertas de Google Empleos. <b>Opcional:</b> <code>ANTHROPIC_API_KEY</code> hace que los criterios, las pruebas y los mensajes se escriban con Claude; sin ella se usan las reglas propias de JAGU. Las señales sin proveedor se ocultan, nunca se inventan.</p></div>
+  <p>Cuando todo está listo, la tarjeta dice <span class="ui">Listo para cazar</span>. Las capturas de este capítulo muestran una caza real sobre negocios de ejemplo en València.</p>
+
+  <h2><span class="eyebrow">Paso 1</span>Describe a quién buscas</h2>
+  <figure class="shot" data-fig="huntnew"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt</div><div class="pic" style="aspect-ratio:1900/847"><img src="fig/huntnew.jpg" alt=""><span class="cm" style="left:1.96%;top:27.54%">1</span><span class="cm" style="left:46.59%;top:70.15%">2</span><span class="cm" style="left:2.22%;top:92.81%">3</span><span class="cm" style="left:36.33%;top:92.81%">4</span></div></div>
+    <figcaption><b>Nueva caza</b>La petición, en tus palabras</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Listo para cazar</span> y qué motor escribe los criterios.</li>
+      <li><span class="ui">¿A quién quieres encontrar?</span> Viene sugerido desde tu ADN de marca; cámbialo como quieras.</li>
+      <li><span class="ui">Preparar los criterios</span>.</li>
+      <li><span class="ui">Prepararla es gratis.</span> Verás criterios y coste antes de ejecutar nada.</li>
+    </ol>
+  </figure>
+  <ol class="steps">
+    <li>Abre <span class="ui">Caza de clientes</span>.</li>
+    <li>Escribe a quién quieres encontrar, con zona y radio. Ejemplo de Panadería Candela: «cafeterías y hoteles a 5 km de Valencia que sirvan desayunos con pan artesano». Déjalo vacío para usar tu ADN de marca.</li>
+    <li>Pulsa <span class="ui">Preparar los criterios</span>. Se abre la ficha de la caza.</li>
+  </ol>
+
+  <h2><span class="eyebrow">Paso 2</span>Revisa los criterios y el coste</h2>
+  <figure class="shot" data-fig="hunt"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt/…</div><div class="pic" style="aspect-ratio:1900/1444"><img src="fig/hunt.jpg" alt=""><span class="cm" style="left:2.33%;top:55.06%">1</span><span class="cm" style="left:2.27%;top:72.81%">2</span><span class="cm" style="left:14.59%;top:84.83%">3</span><span class="cm" style="left:59.59%;top:24.16%">4</span><span class="cm" style="left:72.33%;top:24.04%">5</span><span class="cm" style="left:50.64%;top:37.42%">6</span><span class="cm" style="left:56.85%;top:58.99%">7</span></div></div>
+    <figcaption><b>Caza · criterios y ejecución</b>«cafeterías, hoteles · Valencia» después de ejecutarla</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Pruebas que buscar</span>: frases que demuestran la necesidad.</li>
+      <li><span class="ui">Excluir negocios que mencionen</span> (aquí, «franquicia»).</li>
+      <li>Quedarse solo con negocios que tengan alguna señal (opcional).</li>
+      <li><span class="ui">Máximo de presas</span> (de 1 a 200).</li>
+      <li><span class="ui">Repetir</span>: solo cuando la inicies, o cada día, semana o mes.</li>
+      <li>El botón con el coste máximo: <span class="ui">Volver a cazar · hasta 20 créditos</span>.</li>
+      <li><span class="ui">Resultados hasta ahora</span>: presas, contactadas, ganadas, perdidas y créditos cobrados.</li>
+    </ol>
+  </figure>
+  <h3>Los criterios («Qué busca JAGU»)</h3>
+  <ul class="dots">
+    <li><span class="ui">Tipos de negocio</span>: hasta 5, como los escribirías en Google Maps.</li>
+    <li><span class="ui">Zona</span> y <span class="ui">Radio (km)</span>.</li>
+    <li><span class="ui">Pruebas que buscar</span>: palabras o frases que demuestran la necesidad cuando un negocio las publica. En el ejemplo: «pan artesano», «masa madre», «pan del día», «pan recién horneado», «desayunos».</li>
+    <li><span class="ui">Excluir negocios que mencionen</span> y <span class="ui">Quedarse solo con negocios que tengan alguna de estas señales</span>.</li>
+  </ul>
+  <p>Cada lista es de «chips»: escribe y pulsa Intro (o <span class="ui">Añadir</span>); quita uno con su ×. Pulsa <span class="ui">Guardar criterios</span>. Si falta algo, JAGU lo dice: <span class="ui">Añade la zona donde buscar.</span> o <span class="ui">Añade al menos un tipo de negocio.</span></p>
+  <h3>Cuánto cuesta</h3>
+  <p>Leer y filtrar negocios es gratis. Pagas <b>1 crédito por cada presa que JAGU se queda</b>. Antes de empezar ves el máximo: <span class="ui">Hasta 20 créditos · 1 por presa que se queda · 45 disponibles</span>. Si no te alcanza, verás <span class="ui">Necesitas N créditos…</span> con <span class="ui">Añadir créditos</span>.</p>
+
+  <h2><span class="eyebrow">Paso 3</span>Empieza la caza</h2>
+  <figure class="shot narrow" data-fig="huntconf" style="--w:120mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt/…</div><div class="pic" style="aspect-ratio:1324/446"><img src="fig/huntconf.jpg" alt=""><span class="cm" style="left:42.49%;top:53.55%">1</span><span class="cm" style="left:68.70%;top:78.71%">2</span></div></div>
+    <figcaption><b>¿Empezar esta caza?</b>La confirmación</figcaption>
+    <ol class="legend"><li>JAGU reserva hasta el máximo y lee los negocios de la zona. El resto vuelve a tu saldo al terminar.</li><li><span class="ui">Confirmar y empezar</span>.</li></ol>
+  </figure>
+  <ol class="steps">
+    <li>Pulsa <span class="ui">Empezar la caza · hasta N créditos</span> y luego <span class="ui">Confirmar y empezar</span>.</li>
+    <li>Sigue el progreso: <span class="ui">Localizando la zona</span>, <span class="ui">Buscando negocios</span>, <span class="ui">Leyendo negocios</span>, <span class="ui">Ordenando</span>, <span class="ui">Escribiendo los primeros mensajes</span>. El contador dice <span class="ui">leídos 8 · presas 6</span>.</li>
+    <li>Las presas aparecen a medida que JAGU se las queda. Al final: <span class="ui">Terminada: 6 presas.</span></li>
+    <li>Puedes pararla con <span class="ui">Detener la caza</span>: solo se cobran las presas que ya se quedó.</li>
+  </ol>
+
+  <h2><span class="eyebrow">Paso 4</span>La ficha de cada presa</h2>
+  <p>Pulsa el nombre de un negocio para abrir su ficha a la derecha.</p>
+  <figure class="shot side" data-fig="drawer1" style="--w:82mm"><div class="frame" style="max-width:123.4mm"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt/…</div><div class="pic" style="aspect-ratio:1200/1945"><img src="fig/drawer1.jpg" alt=""><span class="cm" style="left:-2.45%;top:17.64%">1</span><span class="cm" style="left:-2.45%;top:41.89%">2</span><span class="cm" style="left:-2.45%;top:58.49%">3</span><span class="cm" style="left:-2.45%;top:73.30%">4</span><span class="cm" style="left:-2.45%;top:97.74%">5</span></div></div>
+    <figcaption><b>Café Alborada · 1/2</b>Prueba, señales y contacto</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Prueba</span>: citas literales de su web, con la palabra que coincide resaltada, la fuente y la fecha de lectura.</li>
+      <li><span class="ui">Por qué ahora</span>: aquí, <span class="ui">Está contratando</span> («lo dice en su web») y <span class="ui">Web anticuada</span> («sin HTTPS»).</li>
+      <li><span class="ui">Contacto</span>: teléfono del perfil de Google, propietario (solo si su web lo publica, con la frase como prueba) y emails publicados.</li>
+      <li><span class="ui">Mejor momento para llamar</span>, según su horario.</li>
+      <li><span class="ui">Añadir a contactos de Email</span>, como prospecto.</li>
+    </ol>
+  </figure>
+  <figure class="shot side" data-fig="drawer2" style="--w:82mm"><div class="frame" style="max-width:139.9mm"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt/…</div><div class="pic" style="aspect-ratio:1200/1716"><img src="fig/drawer2.jpg" alt=""><span class="cm" style="left:-2.45%;top:2.67%">1</span><span class="cm" style="left:-2.45%;top:8.98%">2</span><span class="cm" style="left:-2.45%;top:23.53%">3</span><span class="cm" style="left:-2.45%;top:30.91%">4</span><span class="cm" style="left:-2.45%;top:65.24%">5</span><span class="cm" style="left:-2.45%;top:74.97%">6</span></div></div>
+    <figcaption><b>Café Alborada · 2/2</b>Mensajes, puntuación, estado y notas</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Primer mensaje</span>, escrito para este negocio en el idioma de tu marca.</li>
+      <li>Pestañas: <span class="ui">Texto / SMS</span>, <span class="ui">Email</span> (con asunto) y <span class="ui">Guion de llamada</span>.</li>
+      <li><span class="ui">Copiar</span>: JAGU nunca lo envía; lo envías tú.</li>
+      <li><span class="ui">Puntuación</span>: pruebas (hasta 45), señales (30), distancia (15) y actividad del perfil (10).</li>
+      <li><span class="ui">Estado</span>: Nueva, Contactada, Ganada o Perdida.</li>
+      <li><span class="ui">Notas</span>: <span class="ui">Añadir una nota</span> y <span class="ui">Añadir nota</span>.</li>
+    </ol>
+  </figure>
+  <div class="note tip"><p>El primer mensaje se firma con tu nombre. Si usas JAGU como invitado, aparecerá «Invitado»: guarda tu cuenta con tu nombre real antes de copiar los mensajes.</p></div>
+  <h3>Señales de «por qué ahora»</h3>
+  <table class="tbl">
+    <thead><tr><th>Señal</th><th>Cómo la detecta JAGU</th><th>Necesita</th></tr></thead>
+    <tbody>
+      <tr><td>Está contratando</td><td>Lo dice en su web, o tiene una oferta en Google Empleos.</td><td>Web · Empleos: SerpApi</td></tr>
+      <tr><td>Recién abierto</td><td>Lo dice en su web, o su primera reseña es reciente.</td><td>Places</td></tr>
+      <tr><td>Anuncia en Google</td><td>Anuncio visto hoy en una búsqueda.</td><td>Proveedor SERP</td></tr>
+      <tr><td>Reseña negativa sin respuesta</td><td>Reseña de 1–2★ en los últimos 30 días sin respuesta del propietario.</td><td>Proveedor SERP</td></tr>
+      <tr><td>Reseña negativa reciente</td><td>Valoración baja en las últimas semanas (sin saber si respondieron). Solo sin proveedor SERP.</td><td>Places</td></tr>
+      <tr><td>Web anticuada</td><td>Sin web, la web no carga, copyright antiguo, sin HTTPS, no adaptada al móvil o sin reservas online cuando otros cercanos sí.</td><td>Places</td></tr>
+      <tr><td>Sin redes sociales</td><td>Su web no enlaza a ninguna red.</td><td>Places</td></tr>
+    </tbody>
+  </table>
+
+  <h2><span class="eyebrow">Paso 5</span>Trabaja la lista</h2>
+  <figure class="shot" data-fig="huntlist"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt/…</div><div class="pic" style="aspect-ratio:1900/1606"><img src="fig/huntlist.jpg" alt=""><span class="cm" style="left:3.69%;top:10.30%">1</span><span class="cm" style="left:63.48%;top:19.90%">2</span><span class="cm" style="left:74.43%;top:19.90%">3</span><span class="cm" style="left:5.64%;top:28.18%">4</span><span class="cm" style="left:4.38%;top:32.93%">5</span><span class="cm" style="left:78.91%;top:25.45%">6</span></div></div>
+    <figcaption><b>Caza · presas</b>Seis presas de 8 negocios leídos, mejores primero</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Filtros</span>: señal, distancia, puntuación, estado, buscar y ordenar.</li>
+      <li><span class="ui">Exportar CSV</span>.</li>
+      <li><span class="ui">Añadir a contactos de Email</span>.</li>
+      <li>La prueba: una cita literal de su web, con la palabra resaltada, la fuente y la fecha.</li>
+      <li>Señales de «por qué ahora».</li>
+      <li><span class="ui">Puntuación</span> de 0 a 100 y distancia.</li>
+    </ol>
+  </figure>
+  <ul class="dots">
+    <li><b>Filtrar y ordenar.</b> Por <span class="ui">Señal</span>, <span class="ui">Distancia máxima (km)</span>, <span class="ui">Puntuación mínima</span>, <span class="ui">Estado</span> o <span class="ui">Buscar</span> (nombre o dirección). Ordena por <span class="ui">Mejores primero</span>, <span class="ui">Más cercanas</span>, <span class="ui">Valoración</span>, <span class="ui">Más recientes</span> o <span class="ui">Nombre</span>. <span class="ui">Solo las nuevas de la última caza</span> muestra lo recién encontrado.</li>
+    <li><b>Seleccionar.</b> Marca presas una a una o con <span class="ui">Seleccionar todas las visibles</span>.</li>
+    <li><b>Exportar.</b> <span class="ui">Exportar CSV</span> descarga las presas filtradas (hasta 500 filas).</li>
+    <li><b>Estados.</b> Marca cada presa como Contactada, Ganada o Perdida: lo verás en <span class="ui">Resultados hasta ahora</span>.</li>
+  </ul>
+  <figure class="shot narrow" data-fig="bulk" style="--w:130mm"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/hunt/…</div><div class="pic" style="aspect-ratio:1282/485"><img src="fig/bulk.jpg" alt=""><span class="cm" style="left:65.91%;top:84.27%">1</span></div></div>
+    <figcaption><b>Añadir a contactos de Email</b>Las presas entran como prospectos</figcaption>
+    <ol class="legend"><li><span class="ui">Añadir como prospectos</span>.</li></ol>
+  </figure>
+  <div class="note warn"><p>Las presas se añaden como <b>prospectos</b> (origen «hunt», sin consentimiento) con las etiquetas <code>hunt</code> y <code>prospect</code>. Los prospectos nunca se inscriben automáticamente en campañas ni secuencias: el contacto con empresas debe respetar CAN-SPAM, el RGPD/ePrivacy y normas similares. Solo se añaden las presas con un email publicado en su web; verás <span class="ui">Añadidos N, actualizados N, omitidos N sin email publicado.</span></p></div>
+
+  <h2><span class="eyebrow">Repetir</span>Búsquedas programadas</h2>
+  <ol class="steps">
+    <li>En <span class="ui">Repetir</span>, elige <span class="ui">Cada día</span>, <span class="ui">Cada semana</span> o <span class="ui">Cada mes</span> (también desde la tabla <span class="ui">Cazas guardadas</span>).</li>
+    <li>Cada repetición se salta los negocios que ya tienes y <b>solo cobra las presas nuevas</b>.</li>
+    <li>Recibes una notificación: <span class="ui">Caza de clientes «…»: N presas nuevas</span> (también por email a propietarios y administradores), o <span class="ui">ninguna presa nueva</span> sin cobrar nada.</li>
+  </ol>
+  <p>Si una repetición no puede ejecutarse (sin créditos suficientes, sin configuración o con criterios incompletos), JAGU te avisa con el motivo y lo intenta en la próxima fecha. En <span class="ui">Cazas guardadas</span> puedes <span class="ui">Abrir</span> o <span class="ui">Eliminar</span> cada caza (se borran sus presas y se detiene su programación).</p>
+</section>
+
+<!-- ============ 13 COMPETENCIA ============ -->
+<section class="ch" id="c13" style="page:c13"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 13</span><span class="op-part">Crecer</span></div><div class="op-num">13</div><img class="op-pose" src="img/lupa-honey.jpg" alt=""><h1 class="op-title">Competencia</h1><div class="op-route">/app/competitors</div>
+  <div class="op-body">
+    <p class="lead">Guarda anuncios o publicaciones de la competencia, descubre qué ángulos usan y recibe variantes originales para tu marca, listas para convertir en imagen.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Añadir un competidor</li><li>Guardar inspiración</li><li>Analizar ángulos</li><li>Crear una imagen a partir de una variante</li></ul></div>
+  </div></div>
+
+  <figure class="shot" data-fig="competitors"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/competitors</div><div class="pic" style="aspect-ratio:1900/1018"><img src="fig/competitors.jpg" alt=""></div></div>
+    <figcaption><b>Competencia</b>Un competidor con un anuncio guardado y su análisis</figcaption>
+  </figure>
+  <ol class="steps">
+    <li>En <span class="ui">Añadir competidor</span>, escribe <span class="ui">Nombre</span> y <span class="ui">Sitio web</span> y pulsa <span class="ui">Añadir</span>.</li>
+    <li>Busca sus anuncios con el enlace <span class="ui">Biblioteca de anuncios de Meta ↗</span>.</li>
+    <li>En <span class="ui">Guarda un anuncio o publicación (pega su texto o un enlace público)</span>, pega el texto (y la <span class="ui">URL de origen</span>, si la tienes) y pulsa <span class="ui">Guardar inspiración</span>.</li>
+    <li>Pulsa <span class="ui">Analizar ángulos</span>. Verás <span class="ui">Ángulos que usan</span> (por ejemplo, «Beneficios — Mensajes centrados en beneficios») y <span class="ui">Variantes originales para ti</span>.</li>
+    <li>En una variante, pulsa <span class="ui">Crear una imagen (2 créditos)</span>. Se abre la pieza en la Biblioteca.</li>
+  </ol>
+  <div class="note tip"><p>Analizar ángulos no gasta créditos. Las variantes son <b>originales</b>: se inspiran en el ángulo, no copian el anuncio. Debajo verás <span class="ui">Analizado el … · …</span> con la fecha y el motor usado; con <code>ANTHROPIC_API_KEY</code> el análisis lo hace Claude.</p></div>
+  <p>Para quitar un competidor, pulsa <span class="ui">Quitar</span>.</p>
+</section>
+
+<!-- ============ 14 PILOTO ============ -->
+<section class="ch" id="c14" style="page:c14"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 14</span><span class="op-part">Crecer</span></div><div class="op-num">14</div><img class="op-pose" src="img/operador-ok-honey.jpg" alt=""><h1 class="op-title">Piloto automático</h1><div class="op-route">/app/autopilot</div>
+  <div class="op-body">
+    <p class="lead">Trabajo recurrente y una cola de revisión. El Piloto automático propone ideas con evidencia y ejecuta tareas programadas, pero solo actúa por su cuenta en lo que tú permites.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Permisos: qué puede hacer sin preguntar</li><li>La cola de propuestas</li><li>Tareas recurrentes</li><li>El informe semanal</li></ul></div>
+    <div class="op-flag">Incluido en Starter, Scale y Agencia</div>
+  </div></div>
+
+  <figure class="shot" data-fig="autopilot"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/autopilot</div><div class="pic" style="aspect-ratio:1900/2090"><img src="fig/autopilot.jpg" alt=""><span class="cm" style="left:2.33%;top:9.78%">1</span><span class="cm" style="left:2.27%;top:14.51%">2</span><span class="cm" style="left:49.38%;top:9.78%">3</span><span class="cm" style="left:74.06%;top:49.20%">4</span><span class="cm" style="left:3.33%;top:53.36%">5</span><span class="cm" style="left:3.33%;top:60.13%">6</span><span class="cm" style="left:4.69%;top:62.80%">7</span><span class="cm" style="left:22.85%;top:62.80%">8</span><span class="cm" style="left:2.27%;top:84.81%">9</span></div></div>
+    <figcaption><b>Piloto automático</b>Dos propuestas de JAGU para Panadería Candela</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Qué puede hacer el piloto automático sin preguntar</span>.</li>
+      <li>Los tres permisos (ver abajo).</li>
+      <li><span class="ui">Nueva tarea recurrente</span>.</li>
+      <li><span class="ui">Buscar oportunidades ahora</span>.</li>
+      <li>Una propuesta con su explicación.</li>
+      <li><span class="ui">Evidencia (métrica, periodo, valores)</span>.</li>
+      <li><span class="ui">Aprobar: crear borradores</span>.</li>
+      <li><span class="ui">Rechazar (no se volverá a proponer en 30 días)</span>.</li>
+      <li><span class="ui">Tareas recurrentes</span> y, debajo, el <span class="ui">Historial de ejecuciones</span>.</li>
+    </ol>
+  </figure>
+  <h2><span class="eyebrow">Tú decides</span>Permisos</h2>
+  <ul class="dots">
+    <li><span class="ui">Crear borradores (usa créditos)</span>.</li>
+    <li><span class="ui">Programar publicaciones después de redactarlas</span>.</li>
+    <li><span class="ui">Pausar anuncios y cambiar presupuestos dentro de tu límite de gasto (solo propietarios)</span>.</li>
+  </ul>
+  <p>Todo lo demás va a la cola de propuestas para que lo apruebes, edites o rechaces.</p>
+
+  <h2><span class="eyebrow">Ideas con datos</span>La cola de propuestas</h2>
+  <p>Pulsa <span class="ui">Buscar oportunidades ahora</span> o espera a que se ejecuten las tareas. Ejemplos de propuestas:</p>
+  <ul class="dots">
+    <li><b>Haz más videos</b> si tus videos consiguen más interacción que tus imágenes.</li>
+    <li><b>Publica a una hora concreta</b> si esa franja funciona mejor que la media.</li>
+    <li><b>Lanza una oferta</b> para una fecha cercana (San Valentín, Black Friday, Navidad…): dos publicaciones y un email; tú fijas el descuento real.</li>
+    <li><b>Escribe artículos</b> para búsquedas de tus temas que aún no cubres.</li>
+    <li><b>Anuncios:</b> pausar una variante con poco CTR, subir el presupuesto de una campaña rentable, o avisar de que faltan datos o seguimiento de conversiones.</li>
+  </ul>
+  <p>Botones: <span class="ui">Aprobar: crear borradores</span>, <span class="ui">Aprobar y publicar</span>, <span class="ui">Aprobar</span>, <span class="ui">Editar</span> o <span class="ui">Rechazar</span>. Al aprobar se usan créditos solo para crear borradores: no se publica ni se gasta nada hasta que apruebes esos borradores.</p>
+
+  <h2><span class="eyebrow">Rutina</span>Tareas recurrentes</h2>
+  <ol class="steps">
+    <li>En <span class="ui">Nueva tarea recurrente</span>, escribe un <span class="ui">Nombre</span> (por ejemplo, «Publicación semanal en Instagram»).</li>
+    <li>Elige el <span class="ui">Tipo</span>: Publicación social, Artículo SEO, Email, Revisión de anuncios o Informe semanal.</li>
+    <li>Elige la <span class="ui">Frecuencia</span> (Diaria o Semanal), los días y la <span class="ui">Hora (tu zona horaria)</span>.</li>
+    <li>Opcional: <span class="ui">Indicaciones</span> y <span class="ui">Publicar en</span>.</li>
+    <li>Pulsa <span class="ui">Crear tarea (admin)</span>. Puedes <span class="ui">Pausar</span> y <span class="ui">Reanudar</span> cada tarea.</li>
+  </ol>
+  <h2><span class="eyebrow">Cada lunes</span>El informe semanal</h2>
+  <p>Cada lunes desde las 08:00 (hora de la marca), JAGU guarda el informe de la semana anterior: lo que produjo, los resultados frente a la semana previa por red y por pieza, las mejores versiones de anuncios y las propuestas abiertas. Lo ves en <span class="ui">Inicio</span> › <span class="ui">Informe semanal</span> (o lo pides con <span class="ui">Generar el informe de la semana pasada</span>) y llega como notificación a propietarios y administradores.</p>
+  <div class="note setup"><p>El envío del informe por email necesita <code>RESEND_API_KEY</code>. Sin ella, el informe se guarda igualmente y se muestra en Inicio.</p></div>
+</section>
+
+<!-- ============ 15 ANALÍTICA ============ -->
+<section class="ch" id="c15" style="page:c15"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 15</span><span class="op-part">Crecer</span></div><div class="op-num">15</div><img class="op-pose" src="img/phone-honey.jpg" alt=""><h1 class="op-title">Analítica</h1><div class="op-route">/app/analytics</div>
+  <div class="op-body">
+    <p class="lead">Resultados por red, por campaña y por pieza, calculados con lo que informan las plataformas conectadas. Compara con el periodo anterior y descubre qué versión de anuncio gana.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Elegir el periodo y comparar</li><li>Por canal</li><li>Por publicación, campaña y anuncio</li><li>La mejor versión del anuncio</li><li>Exportar</li></ul></div>
+  </div></div>
+
+  <figure class="shot" data-fig="analytics"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/analytics</div><div class="pic" style="aspect-ratio:1900/937"><img src="fig/analytics.jpg" alt=""></div></div>
+    <figcaption><b>Analítica</b>Sin datos todavía: aparecen cuando las plataformas conectadas los informan</figcaption>
+  </figure>
+  <ol class="steps">
+    <li>Elige el periodo con <span class="ui">Desde</span> y <span class="ui">Hasta</span>, o con los atajos <span class="ui">7 d</span>, <span class="ui">30 d</span> y <span class="ui">90 d</span>.</li>
+    <li>Marca <span class="ui">Comparar con el periodo anterior</span>. Verás <span class="ui">Comparado con … → …</span>.</li>
+    <li>Revisa los totales: Impresiones, Alcance, Clics, CTR, Gasto, CPC, Conversiones, CPA y ROAS.</li>
+    <li>Baja a <span class="ui">Por canal</span>, <span class="ui">Por publicación, campaña y anuncio</span> y <span class="ui">Qué versión del anuncio funciona mejor</span>.</li>
+    <li>Usa los atajos <span class="ui">informe diario</span>, <span class="ui">informe semanal</span> o <span class="ui">informe mensual</span>, o <span class="ui">Exportar CSV</span>.</li>
+  </ol>
+  <ul class="dots">
+    <li><b>«—» no es cero:</b> significa que la fuente no lo informó.</li>
+    <li><b>Comparación.</b> Las campañas y versiones de anuncios se comparan con su propio periodo anterior. Las publicaciones y artículos, con la pieza media de la misma red en el periodo anterior.</li>
+    <li><b>Conversiones.</b> Si eliges una fuente de conversiones, se suman sin contar dos veces; si no, los valores por red pueden solaparse.</li>
+    <li><b>Datos de demostración.</b> <span class="ui">Incluir datos de demostración</span> añade datos de ejemplo, marcados como tales. No son resultados reales.</li>
+  </ul>
+  <div class="note warn"><p>El historial depende del plan: Gratis 7 días, Starter 90 días, Scale 1 año, Agencia 2 años.</p></div>
+  <div class="note setup"><p>Las métricas llegan de las cuentas conectadas: Facebook e Instagram, páginas de empresa de LinkedIn (los perfiles personales no tienen API de métricas y muestran «—»), TikTok (solo videos públicos), X, Pinterest, YouTube y Threads; las campañas de Meta y Google; los envíos de email; y tu web propia si informa visitas y clics.</p></div>
+</section>
+
+<!-- ============ 16 INTEGRACIONES ============ -->
+<section class="ch" id="c16" style="page:c16"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 16</span><span class="op-part">Tu cuenta</span></div><div class="op-num">16</div><img class="op-pose" src="img/operador-honey.jpg" alt=""><h1 class="op-title">Integraciones</h1><div class="op-route">/app/integrations</div>
+  <div class="op-body">
+    <p class="lead">Conecta tus redes, tus cuentas de anuncios, tu web y tu email. Cada marca publica con sus propias cuentas, y JAGU vigila cada día que las conexiones sigan funcionando.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Los estados de una conexión</li><li>Conectar y reconectar</li><li>Shopify: importar productos</li><li>Tu web propia (webhook)</li></ul></div>
+    <div class="op-flag">Esta pantalla aparece en inglés en la versión actual</div>
+  </div></div>
+
+  <div class="note warn"><p>La pantalla <span class="ui">Integraciones</span> se muestra en inglés aunque la app esté en español. En este capítulo citamos los botones tal como aparecen, con su traducción.</p></div>
+  <figure class="shot" data-fig="integ1"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/integrations</div><div class="pic" style="aspect-ratio:1900/2052"><img src="fig/integ1.jpg" alt=""><span class="cm" style="left:37.91%;top:13.85%">1</span><span class="cm" style="left:3.33%;top:23.81%">2</span><span class="cm" style="left:3.33%;top:18.53%">3</span></div></div>
+    <figcaption><b>Integrations</b>Redes y anuncios en un servidor sin claves de las redes</figcaption>
+    <ol class="legend">
+      <li>Estado de la red: <span class="pill warn">needs setup</span> (falta configurar).</li>
+      <li>Qué falta: <span class="ui">Ajustes del servidor necesarios</span>, <span class="ui">Aprobaciones de la plataforma</span> y la guía.</li>
+      <li>Aviso: las claves de la app de esta red no están en el servidor.</li>
+    </ol>
+  </figure>
+  <h2><span class="eyebrow">Estados</span>Qué significa cada etiqueta</h2>
+  <table class="tbl">
+    <thead><tr><th>Etiqueta</th><th>Significa</th><th>Qué hacer</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pill ok">connected</span></td><td>Conectada y funcionando.</td><td>Nada.</td></tr>
+      <tr><td><span class="pill warn">expiring soon</span></td><td>El acceso caduca pronto («access expires in N days»).</td><td><span class="ui">Reconnect</span> (reconectar) para renovarlo.</td></tr>
+      <tr><td><span class="pill bad">needs reconnect</span></td><td>La red rechazó el permiso. Lo programado para esa cuenta queda en espera.</td><td><span class="ui">Reconnect</span> y después <span class="ui">Reintentar</span> en Redes sociales.</td></tr>
+      <tr><td><span class="pill warn">needs setup</span></td><td>El servidor no tiene las claves de esa red.</td><td>Avisa al administrador (capítulo 22).</td></tr>
+      <tr><td><span class="pill">not connected</span></td><td>Lista para conectar.</td><td><span class="ui">Connect</span> (conectar).</td></tr>
+    </tbody>
+  </table>
+  <p>Si alguna conexión necesita atención, un aviso arriba lo resume: «… needs your attention… Reconnect below so publishing keeps working».</p>
+
+  <h2><span class="eyebrow">Conectar</span>Paso a paso</h2>
+  <figure class="shot" data-fig="integ2"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/integrations</div><div class="pic" style="aspect-ratio:1900/1235"><img src="fig/integ2.jpg" alt=""><span class="cm" style="left:37.06%;top:10.50%">1</span><span class="cm" style="left:4.69%;top:19.28%">2</span><span class="cm" style="left:49.75%;top:21.44%">3</span></div></div>
+    <figcaption><b>Integrations</b>Web y email, listos para conectar</figcaption>
+    <ol class="legend"><li><span class="pill">not connected</span>: sin conectar.</li><li><span class="ui">Connect</span>: conectar.</li><li>Shopify: blog y productos.</li></ol>
+  </figure>
+  <ol class="steps">
+    <li>Asegúrate de tener seleccionada la marca correcta en el menú.</li>
+    <li>Pulsa <span class="ui">Connect</span> en la red o servicio.</li>
+    <li><b>Redes y anuncios:</b> inicias sesión en la plataforma y das permiso. Al volver, en <span class="ui">Choose accounts</span> marca las páginas o cuentas (las que no se pueden usar muestran el motivo) y pulsa <span class="ui">Connect selected</span>. En LinkedIn eliges un único destino: tu perfil o una página de empresa.</li>
+    <li><b>WordPress, Shopify, tu web, Resend, Mailchimp y Klaviyo:</b> se abre un formulario con sus credenciales. Al pulsar <span class="ui">Connect</span> verás <span class="ui">Testing connection…</span>: solo se guarda si la prueba funciona.</li>
+    <li>Para quitar una conexión, <span class="ui">Disconnect</span> (borra los permisos guardados). Con <span class="ui">Connect another</span> añades otra cuenta de la misma red.</li>
+  </ol>
+  <div class="note tip"><p>Las credenciales se guardan cifradas y solo se usan para publicar en esta marca. JAGU revisa cada conexión una vez al día: renueva el acceso cuando la red lo permite y, si no, avisa a propietarios y administradores antes de que caduque.</p></div>
+
+  <h2><span class="eyebrow">Tienda</span>Shopify: blog y productos</h2>
+  <ol class="steps">
+    <li>En Shopify, crea una app personalizada con token de la API de administración y los permisos <code>write_content</code> (blog) y <code>read_products</code> (productos).</li>
+    <li>En JAGU, <span class="ui">Connect</span> en <b>Shopify (blog &amp; products)</b> y pega los datos.</li>
+    <li>Pulsa <span class="ui">Sync products</span> para importar ahora. Recibirás <span class="ui">Se importaron N productos de…</span>. También se importan solos cada día.</li>
+  </ol>
+  <p>Se importan los productos activos (título, descripción, precio, hasta 3 imágenes y enlace), con un máximo de los 250 actualizados más recientemente. Los que dejan de estar activos en Shopify se quitan del catálogo.</p>
+
+  <h2><span class="eyebrow">A medida</span>Tu web propia (webhook)</h2>
+  <p>Si tu web no es WordPress ni Shopify, conecta <b>Custom website (webhook)</b>:</p>
+  <ol class="steps">
+    <li>Pulsa <span class="ui">Connect</span> y escribe la URL de tu receptor. JAGU propone un secreto de firma (al menos 24 caracteres).</li>
+    <li>JAGU envía un aviso de prueba firmado. Tu receptor debe responder con éxito y un identificador; solo entonces se guarda la conexión.</li>
+    <li>Guarda el secreto que se muestra: <b>no se vuelve a enseñar</b>.</li>
+  </ol>
+  <p>Desde entonces, cada publicación y cada artículo se envían firmados a tu receptor, que puede informar de visitas y clics para la Analítica. Hay un receptor de ejemplo en el repositorio (<code>examples/custom-site-receiver</code>) y la especificación está en <code>docs/integrations.md</code>.</p>
+</section>
+
+<!-- ============ 17 EQUIPO / AJUSTES ============ -->
+<section class="ch" id="c17" style="page:c17"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 17</span><span class="op-part">Tu cuenta</span></div><div class="op-num">17</div><img class="op-pose wide" src="img/asoma-honey.jpg" alt=""><h1 class="op-title">Equipo, ajustes y notificaciones</h1><div class="op-route">/app/team · /app/settings</div>
+  <div class="op-body">
+    <p class="lead">Invita a tu equipo con el rol justo, limita qué marcas ve cada persona y controla tu cuenta: idioma, sesiones, datos, claves de API y el registro de todo lo que pasa.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Roles y acceso por marca</li><li>Invitaciones</li><li>Cuenta: idioma, contraseña, sesiones, espacios</li><li>Exportar y borrar tus datos</li><li>Claves de API, registro de actividad y notificaciones</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Equipo</span>Roles</h2>
+  <table class="tbl">
+    <thead><tr><th>Rol</th><th>Puede</th><th>Ve</th></tr></thead>
+    <tbody>
+      <tr><td>Propietario</td><td>Facturación, límites de gasto y todo lo demás.</td><td>Todas las marcas</td></tr>
+      <tr><td>Administrador</td><td>Conexiones, equipo y aprobación de anuncios. Enviar emails.</td><td>Todas las marcas</td></tr>
+      <tr><td>Editor</td><td>Crear, editar, aprobar y programar contenido.</td><td>Todas o solo algunas</td></tr>
+      <tr><td>Lector</td><td>Solo lectura.</td><td>Todas o solo algunas</td></tr>
+    </tbody>
+  </table>
+  <figure class="shot" data-fig="team"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/team</div><div class="pic" style="aspect-ratio:1900/700"><img src="fig/team.jpg" alt=""><span class="cm" style="left:4.64%;top:46.89%">1</span><span class="cm" style="left:64.69%;top:88.20%">2</span><span class="cm" style="left:74.85%;top:88.20%">3</span></div></div>
+    <figcaption><b>Equipo</b>Como invitado, primero hay que guardar la cuenta</figcaption>
+    <ol class="legend"><li><span class="ui">Primero guarda tu cuenta</span>: los invitados no pueden invitar.</li><li><span class="ui">Rol</span> de cada miembro.</li><li><span class="ui">Marcas</span> que ve cada miembro.</li></ol>
+  </figure>
+  <h3>Invitar a alguien</h3>
+  <ol class="steps">
+    <li>En <span class="ui">Equipo</span> › <span class="ui">Invitar</span>, escribe el <span class="ui">Email</span> (p. ej., <code>nombre@empresa.com</code>) y elige el <span class="ui">Rol</span>.</li>
+    <li>Para editores y lectores, elige las <span class="ui">Marcas que puede ver esta persona</span>; por ejemplo, un cliente que solo debe ver la suya.</li>
+    <li>Pulsa <span class="ui">Enviar invitación</span>. Aparece en <span class="ui">Invitaciones pendientes</span> con su fecha de caducidad.</li>
+  </ol>
+  <p>En <span class="ui">Miembros</span> cambias el rol y las marcas de cada persona, o la quitas. El número de plazas depende del plan.</p>
+  <div class="note setup"><p>Sin envío de emails configurado (<code>RESEND_API_KEY</code>, <code>MAIL_FROM</code>), JAGU muestra <span class="ui">El envío de emails no está configurado. Comparte este enlace:</span> con el enlace de invitación para que lo envíes tú.</p></div>
+
+  <h2><span class="eyebrow">Cuenta</span>Ajustes de tu cuenta</h2>
+  <figure class="shot" data-fig="settings"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/settings</div><div class="pic" style="aspect-ratio:1900/1817"><img src="fig/settings.jpg" alt=""><span class="cm" style="left:23.17%;top:29.52%">1</span><span class="cm" style="left:75.17%;top:24.28%">2</span><span class="cm" style="left:23.17%;top:46.76%">3</span><span class="cm" style="left:3.64%;top:53.52%">4</span><span class="cm" style="left:50.59%;top:44.00%">5</span><span class="cm" style="left:50.59%;top:61.93%">6</span><span class="cm" style="left:46.27%;top:81.93%">7</span><span class="cm" style="left:6.17%;top:88.97%">8</span></div></div>
+    <figcaption><b>Cuenta</b>Ajustes personales y del espacio de trabajo</figcaption>
+    <ol class="legend">
+      <li><span class="ui">Idioma de la aplicación</span>.</li>
+      <li><span class="ui">Sesiones</span> y <span class="ui">Cerrar las demás sesiones</span>.</li>
+      <li><span class="ui">Espacios de trabajo</span>: crear uno nuevo (p. ej., para un cliente).</li>
+      <li><span class="ui">¿Quién puede aprobar contenido en este espacio de trabajo?</span></li>
+      <li><span class="ui">Exportar mis datos (ZIP)</span>.</li>
+      <li><span class="ui">Eliminar mi cuenta</span>.</li>
+      <li><span class="ui">Claves de API</span>: nombre de la clave y marca.</li>
+      <li><span class="ui">Permisos</span> de la clave.</li>
+    </ol>
+  </figure>
+  <ul class="dots">
+    <li><b>Contraseña.</b> <span class="ui">Contraseña actual</span>, <span class="ui">Contraseña nueva</span> (al menos 10 caracteres) y <span class="ui">Cambiar contraseña</span>. Se cierran las demás sesiones.</li>
+    <li><b>Exportar tus datos.</b> El ZIP incluye marcas, contenido y archivos, calendario, publicaciones, campañas, emails y contactos, chats, analítica y el registro de actividad. Editores y lectores reciben lo que crearon.</li>
+    <li><b>Eliminar cuenta.</b> Borra tu usuario y los espacios de trabajo en los que eres el único miembro. Antes se cancelan sus suscripciones de pago. En los espacios compartidos, primero hay que transferir la propiedad. Escribe tu contraseña y confirma <span class="ui">¿Eliminar tu cuenta para siempre?</span></li>
+  </ul>
+  <div class="note warn"><p>Eliminar la cuenta no se puede deshacer. Exporta tus datos antes.</p></div>
+  <h3>Claves de API</h3>
+  <p>Para conectar otras herramientas y asistentes de IA a la Caza de clientes (capítulo 19). Solo administradores y propietarios.</p>
+  <ol class="steps">
+    <li>Escribe el <span class="ui">Nombre de la clave</span> (p. ej., «Conector de Claude») y elige la <span class="ui">Marca</span> o <span class="ui">Cualquier marca</span>.</li>
+    <li>Marca los <span class="ui">Permisos</span>: <code>hunt:read</code> (leer cazas y presas) y, si hace falta, <code>hunt:write</code> (crear y empezar cazas, que gasta créditos; exportar; actualizar presas).</li>
+    <li>Pulsa <span class="ui">Crear clave</span> y <span class="ui">Copiar clave</span>. <b>Solo se muestra esta vez</b>; JAGU guarda únicamente un resumen cifrado.</li>
+    <li>Para anularla: <span class="ui">Revocar</span>. Todo lo que la use deja de funcionar al instante.</li>
+  </ol>
+  <h3>Registro de actividad</h3>
+  <figure class="shot" data-fig="activity"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/settings</div><div class="pic" style="aspect-ratio:1900/922"><img src="fig/activity.jpg" alt=""><span class="cm" style="left:2.27%;top:5.98%">1</span><span class="cm" style="left:46.38%;top:18.48%">2</span></div></div>
+    <figcaption><b>Registro de actividad (administradores)</b>Cada acción, con quién y cuándo</figcaption>
+    <ol class="legend"><li>Filtros: <span class="ui">Quién</span>, <span class="ui">Marca</span> y <span class="ui">Acción</span> (p. ej., <code>post.</code>, <code>billing.</code>).</li><li><span class="ui">Quién</span>: Persona, Chat, Piloto automático o Sistema.</li></ol>
+  </figure>
+
+  <h2><span class="eyebrow">Avisos</span>Notificaciones</h2>
+  <div class="duo">
+    <figure class="shot" data-fig="bell"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app</div><div class="pic" style="aspect-ratio:1280/840"><img src="fig/bell.jpg" alt=""></div></div><figcaption><b>Campana</b>Últimas notificaciones</figcaption></figure>
+    <div>
+      <p>La campana de arriba muestra las notificaciones sin leer. <span class="ui">Ver todas las notificaciones</span> abre la página completa, con <span class="ui">Ver todas</span>, <span class="ui">Solo sin leer</span>, <span class="ui">Marcar todo como leído</span> y <span class="ui">Abrir</span> en cada aviso.</p>
+      <p>Te avisamos de:</p>
+      <ul class="dots">
+        <li>Publicaciones que fallaron o salieron en parte.</li>
+        <li>Conexiones que caducan o hay que reconectar.</li>
+        <li>Productos importados de Shopify.</li>
+        <li>Artículos SEO listos o que no se pudieron redactar.</li>
+        <li>Campañas pausadas por su tope de gasto.</li>
+        <li>Cazas repetidas, con o sin presas nuevas.</li>
+        <li>El informe semanal.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note setup"><p>Los avisos importantes también llegan por email a administradores y propietarios si el servidor tiene <code>RESEND_API_KEY</code>. Sin ella, quedan solo en la app.</p></div>
+</section>
+
+<!-- ============ 18 CRÉDITOS ============ -->
+<section class="ch" id="c18" style="page:c18"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 18</span><span class="op-part">Tu cuenta</span></div><div class="op-num">18</div><img class="op-pose" src="img/yagu-3d-900-honey.jpg" alt=""><h1 class="op-title">Créditos y planes</h1><div class="op-route">/app/billing</div>
+  <div class="op-body">
+    <p class="lead">Precios claros, en créditos. Empiezas gratis y, cuando quieras más, eliges un plan. Siempre ves cuántos créditos cuesta algo antes de crearlo.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Cuánto cuesta cada cosa</li><li>Los planes y lo que incluyen</li><li>Créditos diarios, reservas y devoluciones</li><li>Acumulación, recargas y cancelación</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Costes</span>Cuánto cuesta cada cosa</h2>
+  <table class="tbl">
+    <thead><tr><th>Acción</th><th class="num">Créditos</th><th>Notas</th></tr></thead>
+    <tbody>
+      <tr><td>Texto de anuncio, publicación o email</td><td class="num">1</td><td>Por variante.</td></tr>
+      <tr><td>Imagen o anuncio estático</td><td class="num">2</td><td>Por variante.</td></tr>
+      <tr><td>Artículo para Google</td><td class="num">3</td><td>También los de la publicación automática.</td></tr>
+      <tr><td>Carrusel</td><td class="num">4</td><td>Por variante.</td></tr>
+      <tr><td>Estrategia y calendario del mes</td><td class="num">2</td><td>En la configuración inicial y en <span class="ui">Nuevo plan</span>.</td></tr>
+      <tr><td>Video de 10 segundos</td><td class="num">17</td><td>Por cada 10 s, redondeando hacia arriba (15 s = 26).</td></tr>
+      <tr><td>Video con presentador (UGC), 10 s</td><td class="num">17</td><td>Necesita proveedor (capítulo 5).</td></tr>
+      <tr><td>Presa de la Caza de clientes</td><td class="num">1</td><td>Solo las que se quedan. Leer y filtrar es gratis.</td></tr>
+      <tr><td>Leer tu web y armar tu marca</td><td class="num">0</td><td>Gratis.</td></tr>
+      <tr><td>Conversar con Jagu</td><td class="num">0</td><td>Gratis. Pagas solo lo que confirmas.</td></tr>
+    </tbody>
+  </table>
+  <p>Los cambios en la Biblioteca muestran su coste antes de crear la versión; un cambio que no modifica nada es gratis. Analizar a la competencia no cuesta créditos.</p>
+
+  <h2><span class="eyebrow">Planes</span>Qué incluye cada plan</h2>
+  <table class="tbl plans">
+    <thead><tr><th>&nbsp;</th><th>Gratis</th><th>Starter</th><th>Scale</th><th>Agencia</th></tr></thead>
+    <tbody>
+      <tr><td>Créditos al mes</td><td>0</td><td>100</td><td>500</td><td>2.000</td></tr>
+      <tr><td>Créditos por día de uso (valen 24 h)</td><td>5</td><td>5</td><td>5</td><td>5</td></tr>
+      <tr><td>Marcas</td><td>1</td><td>1</td><td>5</td><td>50</td></tr>
+      <tr><td>Personas del equipo</td><td>1</td><td>2</td><td>10</td><td>50</td></tr>
+      <tr><td>Creaciones a la vez</td><td>1</td><td>2</td><td>5</td><td>10</td></tr>
+      <tr><td>Créditos sin usar pasan al mes siguiente</td><td class="no">No</td><td class="no">No</td><td class="yes">Hasta 500</td><td class="yes">Hasta 2.000</td></tr>
+      <tr><td>Historial de analítica</td><td>7 días</td><td>90 días</td><td>1 año</td><td>2 años</td></tr>
+      <tr><td>Piloto automático</td><td class="no">No</td><td class="yes">Sí</td><td class="yes">Sí</td><td class="yes">Sí</td></tr>
+      <tr><td>Anuncios en Meta y Google</td><td class="no">No</td><td class="yes">Sí</td><td class="yes">Sí</td><td class="yes">Sí</td></tr>
+      <tr><td>Videos con presentador (UGC)</td><td class="no">No</td><td class="yes">Sí*</td><td class="yes">Sí*</td><td class="yes">Sí*</td></tr>
+      <tr><td>Precio</td><td>Gratis</td><td>Al suscribirte</td><td>Al suscribirte</td><td>A medida</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:8pt;color:var(--muted)">* Con un proveedor de UGC conectado. Los precios de Starter y Scale se muestran al suscribirte. El plan Agencia se contrata con <span class="ui">Contáctanos</span> y puede llevar límites a medida.</p>
+
+  <figure class="shot" data-fig="billing"><div class="frame"><div class="bar"><span class="host">jagu.vercel.app</span>/app/billing</div><div class="pic" style="aspect-ratio:1900/1137"><img src="fig/billing.jpg" alt=""><span class="cm" style="left:1.80%;top:14.75%">1</span><span class="cm" style="left:2.91%;top:26.26%">2</span><span class="cm" style="left:2.33%;top:37.58%">3</span><span class="cm" style="left:49.43%;top:43.43%">4</span><span class="cm" style="left:67.59%;top:55.96%">5</span><span class="cm" style="left:26.01%;top:84.24%">6</span></div></div>
+    <figcaption><b>Facturación y créditos</b>Plan Starter, como invitado y sin pagos configurados</figcaption>
+    <ol class="legend">
+      <li>Aviso: los pagos aún no están configurados en este servidor.</li>
+      <li><span class="ui">Primero guarda tu cuenta</span> para comprar o cambiar de plan.</li>
+      <li><span class="ui">Plan</span>, estado, renovación y uso (marcas, plazas, generaciones a la vez).</li>
+      <li><span class="ui">Créditos</span>: saldo, reservados y caducidad de cada bolsa.</li>
+      <li><span class="ui">Costes habituales</span>, siempre a mano.</li>
+      <li><span class="ui">Planes</span>: <span class="ui">Cambiar</span>, <span class="ui">Elegir</span> o <span class="ui">Contáctanos</span>.</li>
+    </ol>
+  </figure>
+
+  <h2><span class="eyebrow">Cómo funcionan</span>Reservas, devoluciones y caducidad</h2>
+  <ul class="dots">
+    <li><b>Créditos diarios.</b> Todos los planes, también el Gratis, reciben <b>5 créditos cada día que inicias sesión</b>. Valen 24 horas.</li>
+    <li><b>Reserva.</b> Al confirmar, los créditos se reservan (verás <span class="ui">N reservados por tareas en curso</span>) y se cobran cuando la pieza está lista.</li>
+    <li><b>Devolución.</b> Si una creación falla o la cancelas, los créditos vuelven a tu saldo automáticamente. En la Caza, lo no usado de la reserva vuelve al terminar.</li>
+    <li><b>Caducidad.</b> Cada bolsa muestra su origen (<span class="ui">plan</span>, <span class="ui">acceso diario</span>, <span class="ui">recarga</span>, <span class="ui">créditos acumulados</span>…) y cuándo caduca. Los créditos del plan duran el periodo de facturación; las recargas no caducan.</li>
+    <li><b>Acumulación (Scale y Agencia).</b> Los créditos del plan que no uses pasan al periodo siguiente, hasta 500 en Scale y 2.000 en Agencia.</li>
+    <li><b>Historial de uso.</b> Cada movimiento: abono, reserva, cargo, liberación, caducidad o ajuste.</li>
+  </ul>
+  <h3>Comprar más créditos</h3>
+  <p>Pulsa <span class="ui">Comprar 100 créditos</span>: un paquete de 100 créditos extra sin cambiar de plan.</p>
+  <h3>Cambiar o cancelar tu plan</h3>
+  <ol class="steps">
+    <li>En <span class="ui">Planes</span>, pulsa <span class="ui">Elegir</span> o <span class="ui">Cambiar</span> en el plan que quieras.</li>
+    <li>Para cancelar: <span class="ui">Cancelar suscripción</span> y confirma <span class="ui">¿Cancelar tu suscripción al final de este periodo de facturación?</span>. Mantienes el plan y sus créditos hasta el final del periodo; después pasas al plan Gratis y no se te vuelve a cobrar.</li>
+    <li>¿Cambias de idea? <span class="ui">Reanudar suscripción</span>. Facturas y datos de pago: <span class="ui">Gestionar facturación y facturas</span> o <span class="ui">Abrir el portal de facturación</span>.</li>
+  </ol>
+  <div class="note warn"><p>El gasto en anuncios no está incluido: Meta y Google lo cobran directamente en tu cuenta publicitaria. Si superas los límites del plan (por ejemplo, tras bajar de plan), puedes seguir trabajando, pero no añadir más hasta mejorar el plan o quitar algo.</p></div>
+  <div class="note setup"><p>Los pagos necesitan Stripe en el servidor (<code>STRIPE_SECRET_KEY</code>, <code>STRIPE_WEBHOOK_SECRET</code> y los precios de cada plan y de la recarga). Sin Stripe, la pantalla muestra lo que incluye cada plan pero no permite pagar. Los invitados deben guardar su cuenta antes de comprar.</p></div>
+</section>
+
+<!-- ============ 19 API ============ -->
+<section class="ch" id="c19" style="page:c19"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 19</span><span class="op-part">Tu cuenta</span></div><div class="op-num">19</div><img class="op-pose" src="img/operador-honey.jpg" alt=""><h1 class="op-title">API y MCP para asistentes de IA</h1><div class="op-route">/api/v1/hunt · /api/mcp</div>
+  <div class="op-body">
+    <p class="lead">La Caza de clientes también se usa desde otras herramientas (scripts, Zapier, Make, tu CRM) y desde asistentes de IA como Claude o ChatGPT. Dos puertas, el mismo motor, los mismos créditos y la misma regla: confirmar antes de gastar.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Crear una clave de API</li><li>La API REST, en resumen</li><li>Conectar un asistente de IA por MCP</li><li>Límites y seguridad</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Paso 1</span>Tu clave</h2>
+  <p>Créala en <span class="ui">Cuenta</span> › <span class="ui">Claves de API</span> (capítulo 17). Empieza por <code>jagu_sk_</code> y solo se muestra una vez. Envíala como <code>Authorization: Bearer &lt;clave&gt;</code>.</p>
+  <ul class="dots">
+    <li>La clave actúa en nombre de quien la creó, con como máximo el rol que permiten sus permisos (<code>hunt:read</code> = lector, <code>hunt:write</code> = editor). Todo queda en el registro de actividad a su nombre.</li>
+    <li>Si esa persona deja el espacio de trabajo, la clave deja de funcionar.</li>
+    <li>Límite: 120 peticiones por minuto por clave.</li>
+  </ul>
+
+  <h2><span class="eyebrow">Paso 2a</span>API REST</h2>
+  <p>Dirección base: <code>https://jagu.vercel.app/api/v1/hunt</code> (o la de tu servidor).</p>
+  <table class="tbl">
+    <thead><tr><th>Petición</th><th>Permiso</th><th>Qué hace</th></tr></thead>
+    <tbody>
+      <tr><td><code>GET /api/v1/hunt</code></td><td>read</td><td>Cazas guardadas de la marca.</td></tr>
+      <tr><td><code>POST /api/v1/hunt</code></td><td>write</td><td>Prepara una caza: criterios y presupuesto. No gasta nada.</td></tr>
+      <tr><td><code>GET /…/:id/quote</code></td><td>read</td><td>Créditos que reservaría una ejecución.</td></tr>
+      <tr><td><code>POST /…/:id/start</code></td><td>write</td><td>Empieza la caza. Exige <code>{"confirm": true}</code>.</td></tr>
+      <tr><td><code>GET /…/:id/progress</code></td><td>read</td><td>Progreso: leídos, presas, créditos.</td></tr>
+      <tr><td><code>POST /…/:id/cancel</code></td><td>write</td><td>Detiene la caza; lo no usado vuelve.</td></tr>
+      <tr><td><code>GET /…/:id/catches</code></td><td>read</td><td>Presas, con filtros y orden.</td></tr>
+      <tr><td><code>GET /…/catches/:catchId</code></td><td>read</td><td>Ficha completa de una presa.</td></tr>
+      <tr><td><code>PATCH /…/catches/:catchId</code></td><td>write</td><td>Cambia el estado o añade una nota.</td></tr>
+      <tr><td><code>GET /…/:id/export</code></td><td>write</td><td>CSV de las presas (hasta 500).</td></tr>
+    </tbody>
+  </table>
+
+  <h2><span class="eyebrow">Paso 2b</span>MCP: tu asistente de IA</h2>
+  <p>Dirección del conector: <code>https://jagu.vercel.app/api/mcp</code>. Herramientas que verá tu asistente:</p>
+  <ul class="dots">
+    <li><code>find_customers</code>: prepara una caza y enseña criterios y coste; solo la empieza cuando tú lo aceptas.</li>
+    <li><code>hunt_status</code>: progreso de una caza o lista de cazas guardadas.</li>
+    <li><code>list_catches</code>: presas, mejores primero, con la cita literal y su fuente.</li>
+    <li><code>get_catch</code>: una presa completa, con los primeros mensajes para que los envíes tú.</li>
+  </ul>
+  <h3>Conectarlo en Claude Code</h3>
+  <p><code style="white-space:normal">claude mcp add --transport http jagu https://jagu.vercel.app/api/mcp --header "Authorization: Bearer jagu_sk_..."</code></p>
+  <p>Cualquier cliente MCP que acepte una configuración JSON con cabeceras usa la misma dirección y la cabecera <code>Authorization</code>. Los clientes que solo aceptan conectores con OAuth aún no pueden usar claves de API.</p>
+  <div class="note tip"><p>La documentación completa, con ejemplos, está en el repositorio: <code>docs/api.md</code> (API y MCP) y <code>docs/hunt.md</code> (motor de la caza). Los agentes de IA pueden leer <code>jagu.vercel.app/llms.txt</code>.</p></div>
+  <div class="note warn"><p>Empezar una caza gasta créditos. Da el permiso <code>hunt:write</code> solo a herramientas en las que confíes. Los invitados no pueden crear claves.</p></div>
+</section>
+
+<!-- ============ 20 FAQ ============ -->
+<section class="ch" id="c20" style="page:c20"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 20</span><span class="op-part">Ayuda</span></div><div class="op-num">20</div><img class="op-pose wide" src="img/asoma-honey.jpg" alt=""><h1 class="op-title">Preguntas frecuentes y solución de problemas</h1>
+  <div class="op-body">
+    <p class="lead">Las dudas más habituales y qué hacer cuando algo no sale como esperabas.</p>
+    <div><div class="learn-h">Temas</div><ul><li>Cuenta y acceso</li><li>Créditos</li><li>Contenido y publicación</li><li>Funciones que «no aparecen»</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Cuenta</span>Acceso</h2>
+  <div class="qa"><h3>Entré como invitado y ahora no veo mi trabajo.</h3><p>El trabajo de un invitado vive en el navegador donde lo creaste. Vuelve a ese navegador. Si borraste las cookies sin guardar la cuenta, ese espacio no se puede recuperar. Guarda tu cuenta cuanto antes (capítulo 2).</p></div>
+  <div class="qa"><h3>¿Cómo vuelvo a entrar con mi cuenta guardada?</h3><p>Abre <code>jagu.vercel.app/login?account=1</code> o pulsa <span class="ui">Ya guardé mi cuenta</span>.</p></div>
+  <div class="qa"><h3>No me llega el email para restablecer la contraseña.</h3><p>Revisa el correo no deseado. Si el servidor no tiene configurado el envío de emails, la app lo indica junto al mensaje: avisa al administrador.</p></div>
+  <div class="qa"><h3>Veo «Primero guarda tu cuenta».</h3><p>Esa acción (invitar, comprar, cambiar contraseña, gasto real en anuncios o claves de API) necesita una cuenta guardada.</p></div>
+
+  <h2><span class="eyebrow">Créditos</span>Saldo y cobros</h2>
+  <div class="qa"><h3>El botón dice «no tienes créditos suficientes».</h3><p>Baja el número de variantes o la duración del video, espera a tus 5 créditos diarios, compra una recarga o mejora tu plan.</p></div>
+  <div class="qa"><h3>Una creación falló. ¿Perdí los créditos?</h3><p>No. Los créditos se devuelven automáticamente: verás «se devolvieron los créditos».</p></div>
+  <div class="qa"><h3>¿Por qué tengo créditos «reservados»?</h3><p>Son de tareas en curso. Se cobran al terminar o vuelven si fallan o las cancelas.</p></div>
+  <div class="qa"><h3>¿Cuesta algo preparar una caza?</h3><p>No. Solo pagas 1 crédito por presa que JAGU se queda.</p></div>
+
+  <h2><span class="eyebrow">Contenido</span>Crear y publicar</h2>
+  <div class="qa"><h3>Mis textos parecen genéricos.</h3><p>Completa bien el ADN de marca (propuestas de valor, públicos, voz) y escribe indicaciones concretas. Sin clave de IA, JAGU usa su motor de plantillas; con <code>ANTHROPIC_API_KEY</code>, los textos los redacta Claude.</p></div>
+  <div class="qa"><h3>Quiero usar mis propias fotos.</h3><p>Súbelas a la Biblioteca o añádelas como productos, y márcalas en <span class="ui">Fotos de referencia</span> o elige el <span class="ui">Producto</span> en el Estudio.</p></div>
+  <div class="qa"><h3>Una publicación sale como «publicado en parte».</h3><p>Una de las redes falló. Mira el error en <span class="ui">Destinos</span>, soluciónalo (a menudo, reconectar la cuenta) y pulsa <span class="ui">Reintentar</span>: solo se reenvían los destinos fallidos.</p></div>
+  <div class="qa"><h3>Mi campaña se pausó sola.</h3><p>Llegó a su tope mensual o al límite del espacio. Sube el tope con <span class="ui">Cambiar tope</span> y reanúdala, o déjala hasta el mes que viene.</p></div>
+  <div class="qa"><h3>Publiqué un artículo pero no aparece en Google.</h3><p>Publicar no es lo mismo que estar indexado. Google tarda en descubrir las páginas nuevas.</p></div>
+  <div class="qa"><h3>Analítica muestra «—».</h3><p>La plataforma no informó ese dato. No significa cero.</p></div>
+
+  <h2><span class="eyebrow">Configuración</span>«No me aparece…»</h2>
+  <table class="tbl">
+    <thead><tr><th>Ves esto</th><th>Por qué</th><th>Qué hacer</th></tr></thead>
+    <tbody>
+      <tr><td>Red con <span class="pill warn">needs setup</span></td><td>El servidor no tiene la app de esa red.</td><td>Pide al administrador sus claves (capítulo 22).</td></tr>
+      <tr><td>«La caza de clientes necesita configuración»</td><td>Falta <code>GOOGLE_PLACES_API_KEY</code>.</td><td>Administrador.</td></tr>
+      <tr><td>«Video con presentador — requiere configuración»</td><td>No hay proveedor UGC.</td><td>Administrador.</td></tr>
+      <tr><td><span class="pill warn">modo comandos</span> en el chat</td><td>No hay clave de IA.</td><td>Usa frases como las del capítulo 7 o pide <code>ANTHROPIC_API_KEY</code>.</td></tr>
+      <tr><td>«Modo solo en pausa» en Anuncios</td><td><code>ADS_LIVE_SPEND_ENABLED</code> está desactivado.</td><td>Administrador.</td></tr>
+      <tr><td>«Los pagos aún no están configurados»</td><td>Faltan las claves de Stripe.</td><td>Administrador.</td></tr>
+      <tr><td>«El envío de emails no está configurado»</td><td>Faltan <code>RESEND_API_KEY</code> y <code>MAIL_FROM</code>.</td><td>Comparte el enlace a mano o pide la configuración.</td></tr>
+      <tr><td>«No hay destinos de publicación conectados»</td><td>Esta marca no tiene cuentas conectadas.</td><td>Integraciones (con la marca correcta seleccionada).</td></tr>
+      <tr><td>No puedo enviar un email</td><td>No está aprobado, falta el remitente o no eres administrador.</td><td>Aprueba, configura el remitente o pide el rol.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 21 GLOSARIO ============ -->
+<section class="ch" id="c21" style="page:c21"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 21</span><span class="op-part">Ayuda</span></div><div class="op-num">21</div><img class="op-pose" src="img/lupa-honey.jpg" alt=""><h1 class="op-title">Glosario</h1>
+  <div class="op-body">
+    <p class="lead">Las palabras de JAGU, explicadas en una línea.</p>
+    <div><div class="learn-h">Consulta rápida</div><ul><li>De «ADN de marca» a «Versión»</li></ul></div>
+  </div></div>
+  <dl class="gloss">
+    <div><dt>ADN de marca</dt><dd>El perfil de tu marca: nombre, eslogan, públicos, propuestas de valor, voz, colores, tipografías, idiomas y perfiles.</dd></div>
+    <div><dt>Aprobar</dt><dd>Dar el visto bueno a una pieza para que pueda publicarse o enviarse.</dd></div>
+    <div><dt>Borrador</dt><dd>Pieza creada que espera tu revisión.</dd></div>
+    <div><dt>Caza</dt><dd>Una búsqueda de clientes con sus criterios, su zona y su programación.</dd></div>
+    <div><dt>Confianza</dt><dd>Qué seguro está JAGU de un dato encontrado en tu web, en porcentaje.</dd></div>
+    <div><dt>Consentimiento</dt><dd>Constancia de que un contacto aceptó recibir emails de marketing.</dd></div>
+    <div><dt>Crédito</dt><dd>La unidad con la que pagas lo que JAGU crea.</dd></div>
+    <div><dt>Disparador</dt><dd>El hecho que inicia una secuencia de emails (contacto nuevo, etiqueta, pedido…).</dd></div>
+    <div><dt>Espacio de trabajo</dt><dd>Tu empresa o agencia: plan, créditos, equipo y marcas.</dd></div>
+    <div><dt>Fecha especial</dt><dd>Festivo o temporada de ventas que el plan tiene en cuenta (etiqueta «fecha»).</dd></div>
+    <div><dt>Hilo</dt><dd>En X, un texto largo dividido en respuestas numeradas.</dd></div>
+    <div><dt>Historia</dt><dd>Publicación efímera de Instagram o Facebook: una imagen o un video, sin texto.</dd></div>
+    <div><dt>Integración</dt><dd>Una conexión con una red, cuenta de anuncios, web o servicio de email.</dd></div>
+    <div><dt>Invitado</dt><dd>Quien usa JAGU sin cuenta guardada; su trabajo vive en su navegador.</dd></div>
+    <div><dt>MCP</dt><dd>Protocolo con el que los asistentes de IA usan herramientas externas, como la Caza de clientes.</dd></div>
+    <div><dt>Modo comandos</dt><dd>El chat sin clave de IA: entiende peticiones habituales.</dd></div>
+    <div><dt>Motor de plantillas</dt><dd>Cómo crea JAGU textos y planes sin proveedor de IA, con los datos de tu marca.</dd></div>
+    <div><dt>Parada de emergencia</dt><dd>Botón que pausa todas las campañas activas del espacio.</dd></div>
+    <div><dt>Pilar de contenido</dt><dd>Tema que se repite en tu plan (educación, producto, prueba social, marca).</dd></div>
+    <div><dt>Por qué ahora</dt><dd>Señal de que un negocio puede necesitarte hoy (contrata, acaba de abrir…).</dd></div>
+    <div><dt>Presa</dt><dd>Negocio que la caza se queda porque demuestra, con sus palabras, que necesita lo que vendes.</dd></div>
+    <div><dt>Propuesta</dt><dd>Idea del Piloto automático con su evidencia, que tú apruebas o rechazas.</dd></div>
+    <div><dt>Prospecto</dt><dd>Contacto añadido desde la caza, sin consentimiento; nunca recibe campañas.</dd></div>
+    <div><dt>Prueba</dt><dd>Cita literal de la web o el perfil de un negocio, con su fuente y fecha.</dd></div>
+    <div><dt>Reserva</dt><dd>Créditos apartados al empezar una tarea; se cobran al terminar o vuelven.</dd></div>
+    <div><dt>Segmento</dt><dd>Grupo de contactos que cumplen unas condiciones.</dd></div>
+    <div><dt>Secuencia</dt><dd>Serie de emails automáticos tras un disparador.</dd></div>
+    <div><dt>Tope mensual</dt><dd>Gasto máximo de una campaña en el mes; JAGU la pausa antes de pasarlo.</dd></div>
+    <div><dt>Variante</dt><dd>Una de las versiones de una pieza o de un anuncio.</dd></div>
+    <div><dt>Versión</dt><dd>Cada estado guardado de una pieza; editar crea una nueva y conserva las anteriores.</dd></div>
+  </dl>
+</section>
+
+<!-- ============ 22 ADMIN ============ -->
+<section class="ch" id="c22" style="page:c22"><div class="opener"><div class="op-top"><span class="op-eyebrow">CAPÍTULO 22</span><span class="op-part">Ayuda</span></div><div class="op-num">22</div><img class="op-pose" src="img/operador-ok-honey.jpg" alt=""><h1 class="op-title">Para el administrador: claves y servicios</h1><div class="op-route">Variables de entorno</div>
+  <div class="op-body">
+    <p class="lead">Qué configura quien instala JAGU y qué función activa cada variable. Sin ellas, la app funciona y marca cada función como «necesita configuración», sin cobrar nada.</p>
+    <div><div class="learn-h">En este capítulo</div><ul><li>Lo imprescindible</li><li>IA, video y caza de clientes</li><li>Redes y anuncios</li><li>Pagos, email y modo invitado</li></ul></div>
+  </div></div>
+
+  <h2><span class="eyebrow">Base</span>Imprescindible</h2>
+  <table class="tbl env">
+    <thead><tr><th>Variable</th><th>Qué activa</th></tr></thead>
+    <tbody>
+      <tr><td>DATABASE_URL</td><td>La base de datos PostgreSQL.</td></tr>
+      <tr><td>APP_URL</td><td>La dirección pública HTTPS. Necesaria para conectar redes y para que Instagram, Threads, Pinterest y TikTok descarguen los archivos.</td></tr>
+      <tr><td>TOKEN_ENCRYPTION_KEY</td><td>Cifra los permisos de las cuentas conectadas y firma los enlaces (32 bytes en base64).</td></tr>
+      <tr><td>STORAGE_DRIVER y sus claves</td><td>Dónde se guardan fotos y videos: local, S3 (<code>S3_*</code>) o Vercel Blob (<code>BLOB_READ_WRITE_TOKEN</code>, para subir archivos grandes).</td></tr>
+    </tbody>
+  </table>
+  <h2><span class="eyebrow">Inteligencia</span>IA, video y caza</h2>
+  <table class="tbl env">
+    <thead><tr><th>Variable</th><th>Qué activa</th></tr></thead>
+    <tbody>
+      <tr><td>ANTHROPIC_API_KEY</td><td>Textos, planes, chat conversacional, análisis de competencia y criterios de caza con Claude. Sin ella: motor de plantillas y modo comandos.</td></tr>
+      <tr><td>UGC_PROVIDER_URL, UGC_PROVIDER_API_KEY</td><td>Videos con presentador (UGC).</td></tr>
+      <tr><td>GOOGLE_PLACES_API_KEY</td><td>Caza de clientes (obligatoria). Activa «Places API (New)».</td></tr>
+      <tr><td>SERP_PROVIDER, SERPAPI_API_KEY</td><td>Señales «Anuncia en Google», «Reseña negativa sin respuesta» y Google Empleos.</td></tr>
+      <tr><td>DATAFORSEO_LOGIN, DATAFORSEO_PASSWORD</td><td>Alternativa a SerpApi (sin señal de empleos).</td></tr>
+      <tr><td>HUNT_SAMPLE_DAILY_CAP</td><td>Muestras gratuitas de caza en la web pública por día (100 por defecto).</td></tr>
+    </tbody>
+  </table>
+  <h2><span class="eyebrow">Canales</span>Redes y anuncios</h2>
+  <table class="tbl env">
+    <thead><tr><th>Variable</th><th>Qué activa</th><th>Aprobación de la plataforma</th></tr></thead>
+    <tbody>
+      <tr><td>META_APP_ID, META_APP_SECRET</td><td>Facebook, Instagram y Meta Ads.</td><td>Revisión de Meta y verificación del negocio</td></tr>
+      <tr><td>THREADS_APP_ID, THREADS_APP_SECRET</td><td>Threads.</td><td>Revisión de Meta</td></tr>
+      <tr><td>LINKEDIN_CLIENT_ID, LINKEDIN_CLIENT_SECRET</td><td>LinkedIn.</td><td>«Share on LinkedIn»; páginas: Community Management API</td></tr>
+      <tr><td>TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET</td><td>TikTok.</td><td>Auditoría de TikTok para publicar en público</td></tr>
+      <tr><td>X_CLIENT_ID, X_CLIENT_SECRET</td><td>X.</td><td>Plan de pago de la API de X</td></tr>
+      <tr><td>PINTEREST_APP_ID, PINTEREST_APP_SECRET</td><td>Pinterest.</td><td>Acceso estándar</td></tr>
+      <tr><td>GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET</td><td>YouTube y Google Ads.</td><td>Verificación OAuth; auditoría de YouTube</td></tr>
+      <tr><td>GOOGLE_ADS_DEVELOPER_TOKEN</td><td>Google Ads (campañas de búsqueda).</td><td>Token Basic o superior</td></tr>
+      <tr><td>ADS_LIVE_SPEND_ENABLED</td><td><code>true</code> permite lanzar campañas en real. Por defecto, todo se crea en pausa.</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p>WordPress, Shopify, tu web propia, Resend, Mailchimp y Klaviyo de cada marca se conectan con sus credenciales desde Integraciones; no necesitan variables del servidor.</p>
+  <h2><span class="eyebrow">Cuenta</span>Pagos, email y acceso</h2>
+  <table class="tbl env">
+    <thead><tr><th>Variable</th><th>Qué activa</th></tr></thead>
+    <tbody>
+      <tr><td>STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET</td><td>Pagos, suscripciones y portal de facturación.</td></tr>
+      <tr><td>STRIPE_PRICE_STARTER, STRIPE_PRICE_SCALE, STRIPE_PRICE_TOPUP_100</td><td>Precios de los planes y de la recarga de 100 créditos (<code>STRIPE_PRICE_AGENCY</code>, opcional).</td></tr>
+      <tr><td>RESEND_API_KEY, MAIL_FROM</td><td>Emails de JAGU: restablecer contraseña, invitaciones, avisos e informe semanal por email, confirmación del boletín.</td></tr>
+      <tr><td>GUEST_MODE</td><td><code>true</code> (por defecto): se entra sin registro. <code>false</code>: vuelven los formularios de alta e inicio de sesión.</td></tr>
+      <tr><td>GUEST_DAILY_PER_IP</td><td>Sesiones de invitado nuevas por dirección IP y día (5 por defecto).</td></tr>
+      <tr><td>PLATFORM_ADMIN_EMAILS</td><td>Quién administra el sitio: blog, empleo, boletín, solicitudes de contacto y planes a medida (Agencia).</td></tr>
+    </tbody>
+  </table>
+  <div class="note tip"><p>Más detalle técnico en el repositorio: <code>.env.example</code>, <code>docs/deploy.md</code> (despliegue, Stripe, modo invitado) y <code>docs/integrations.md</code> (cada conector y sus permisos).</p></div>
+  <div class="endnote"><img src="img/operador-ok-espresso.jpg" alt=""><div><h3>¿Listo para cazar?</h3><p>Abre <b>jagu.vercel.app</b>, pega tu web y deja que Jagu prepare tu primera semana. Tú eliges qué sale.</p></div></div>
+</section>
+
+</body>
+</html>
