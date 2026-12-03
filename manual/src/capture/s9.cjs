@@ -1,0 +1,30 @@
+const { open } = require('./lib.cjs');
+const HUNT = process.argv[2];
+(async () => {
+  const { browser, page, save, shot, dshot, go } = await open();
+  await go('/app/hunt/' + HUNT);
+  for (const v of ['sirvan', 'artesano']) await page.getByRole('button', { name: `Quitar ${v}` }).click();
+  const inputs = page.locator('input[placeholder="Escribe y pulsa Intro"]');
+  console.log('chip inputs', await inputs.count());
+  for (const v of ['pan artesano', 'masa madre', 'pan del día', 'pan recién horneado']) { await inputs.nth(1).fill(v); await inputs.nth(1).press('Enter'); }
+  await inputs.nth(2).fill('franquicia'); await inputs.nth(2).press('Enter');
+  await page.getByLabel('Máximo de presas').fill('20');
+  await page.getByRole('button', { name: 'Guardar criterios' }).click();
+  await page.waitForTimeout(1500);
+  await shot('43-hunt-criteria-edited', { full: true, max: 2200 });
+  await page.getByRole('button', { name: /Empezar la caza/ }).click();
+  await page.waitForTimeout(800);
+  await shot('44-hunt-confirm');
+  if (await page.locator('dialog[open]').count()) await dshot('44b-hunt-confirm-dialog');
+  await page.getByRole('button', { name: 'Confirmar y empezar' }).click();
+  await page.waitForTimeout(1500);
+  await shot('45-hunt-running', { full: true, max: 2200 });
+  await page.getByText(/Terminada:/).first().waitFor({ timeout: 180000 }).catch(e => console.log('wait', e.message.slice(0, 80)));
+  await page.waitForTimeout(2500);
+  await go('/app/hunt/' + HUNT);
+  await page.waitForTimeout(2000);
+  await shot('46-hunt-results', { full: true, max: 4000 });
+  await save();
+  console.log((await page.locator('main').innerText()).slice(-3500));
+  await browser.close();
+})();
